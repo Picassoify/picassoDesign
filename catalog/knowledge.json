@@ -1,0 +1,135 @@
+[
+  {
+    "id": "knowledge:color-theory-constrats-of-saturation-2",
+    "kind": "knowledge",
+    "name": "color-theory-constrats-of-saturation-2.jpg",
+    "path": "knowledge/color-theory-constrats-of-saturation-2.jpg",
+    "description": "Tint, tone, shade, chroma, and value range from pure color to gray."
+  },
+  {
+    "id": "knowledge:color-theory",
+    "kind": "knowledge",
+    "name": "color-theory.webp",
+    "path": "knowledge/color-theory.webp",
+    "description": "Color mixing models, meanings, properties, and relationship diagrams."
+  },
+  {
+    "id": "knowledge:color",
+    "kind": "knowledge",
+    "name": "color.md",
+    "path": "knowledge/color.md",
+    "description": "design knowledge note"
+  },
+  {
+    "id": "knowledge:composition-guide",
+    "kind": "knowledge",
+    "name": "composition-guide.jpg",
+    "path": "knowledge/composition-guide.jpg",
+    "description": "Composition scaffolds: thirds, golden section, triangles, spiral, focal mass, diagonal, radial, pyramid, circular."
+  },
+  {
+    "id": "knowledge:composition-theory",
+    "kind": "knowledge",
+    "name": "composition-theory.jpg",
+    "path": "knowledge/composition-theory.jpg",
+    "description": "design knowledge diagram"
+  },
+  {
+    "id": "knowledge:composition",
+    "kind": "knowledge",
+    "name": "composition.md",
+    "path": "knowledge/composition.md",
+    "description": "design knowledge note"
+  },
+  {
+    "id": "knowledge:gestalt-principles",
+    "kind": "knowledge",
+    "name": "gestalt-principles.png",
+    "path": "knowledge/gestalt-principles.png",
+    "description": "Gestalt grouping: pragnanz, similarity, proximity, closure, continuity, figure/ground, focal point, common region, common fate."
+  },
+  {
+    "id": "knowledge:gestalt",
+    "kind": "knowledge",
+    "name": "gestalt.md",
+    "path": "knowledge/gestalt.md",
+    "description": "design knowledge note"
+  },
+  {
+    "id": "knowledge:light",
+    "kind": "knowledge",
+    "name": "light.md",
+    "path": "knowledge/light.md",
+    "description": "design knowledge note"
+  },
+  {
+    "id": "knowledge:negative-space-example",
+    "kind": "knowledge",
+    "name": "negative-space-example.webp",
+    "path": "knowledge/negative-space-example.webp",
+    "description": "Painted pear: subject mass against a quieter field. Empty space is part of the composition."
+  },
+  {
+    "id": "knowledge:negative-space-example2",
+    "kind": "knowledge",
+    "name": "negative-space-example2.webp",
+    "path": "knowledge/negative-space-example2.webp",
+    "description": "design knowledge diagram"
+  },
+  {
+    "id": "knowledge:proportion-scale",
+    "kind": "knowledge",
+    "name": "proportion-scale.jpg",
+    "path": "knowledge/proportion-scale.jpg",
+    "description": "Human head proportions: eyes at midline, nose and mouth fractions."
+  },
+  {
+    "id": "knowledge:proportion-theory",
+    "kind": "knowledge",
+    "name": "proportion-theory.jpg",
+    "path": "knowledge/proportion-theory.jpg",
+    "description": "design knowledge diagram"
+  },
+  {
+    "id": "knowledge:proportion",
+    "kind": "knowledge",
+    "name": "proportion.md",
+    "path": "knowledge/proportion.md",
+    "description": "design knowledge note"
+  },
+  {
+    "id": "knowledge:readme",
+    "kind": "knowledge",
+    "name": "README.md",
+    "path": "knowledge/README.md",
+    "description": "design knowledge note"
+  },
+  {
+    "id": "knowledge:rhythm",
+    "kind": "knowledge",
+    "name": "rhythm.md",
+    "path": "knowledge/rhythm.md",
+    "description": "design knowledge note"
+  },
+  {
+    "id": "knowledge:shadow-theory",
+    "kind": "knowledge",
+    "name": "shadow-theory.webp",
+    "path": "knowledge/shadow-theory.webp",
+    "description": "Light on a sphere: highlight, direct light, halftone, reflected light, core shadow, cast shadow."
+  },
+  {
+    "id": "knowledge:space",
+    "kind": "knowledge",
+    "name": "space.md",
+    "path": "knowledge/space.md",
+    "description": "design knowledge note"
+  },
+  {
+    "id": "knowledge:visual-rhythm",
+    "kind": "knowledge",
+    "name": "visual-rhythm.png",
+    "path": "knowledge/visual-rhythm.png",
+    "description": "Repetition is identical repeats, pattern is a regular combination, rhythm is repeated elements with variation."
+  }
+]

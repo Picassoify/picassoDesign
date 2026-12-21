@@ -1,0 +1,1768 @@
+[
+  {
+    "id": "snippet:ui:3d-optical-lens-card-carousel-threejs",
+    "kind": "ui",
+    "name": "3d-optical-lens-card-carousel-threejs",
+    "title": "3D Optical Lens Card Carousel (threejs)",
+    "path": "uiSnippets/ui/3d-optical-lens-card-carousel-threejs",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a2701b-d051-74bb-8d3f-4b719aa714ea",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/dist/index.html",
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/dist/script.js",
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/dist/style.css",
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/README.md",
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/.codepen/pen.config.json",
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/babel.config.json",
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/index.html",
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/package.json",
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/prettier.config.json",
+      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:a-keyboard-key-in-pure-css",
+    "kind": "ui",
+    "name": "a-keyboard-key-in-pure-css",
+    "title": "A keyboard key in pure CSS",
+    "path": "uiSnippets/ui/a-keyboard-key-in-pure-css",
+    "source": "https://codepen.io/diegohaz/pen/EamrLez",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/a-keyboard-key-in-pure-css/dist/index.html",
+      "uiSnippets/ui/a-keyboard-key-in-pure-css/dist/style.css",
+      "uiSnippets/ui/a-keyboard-key-in-pure-css/README.md",
+      "uiSnippets/ui/a-keyboard-key-in-pure-css/src/index.html",
+      "uiSnippets/ui/a-keyboard-key-in-pure-css/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:add-to-cart-rainbow-border",
+    "kind": "ui",
+    "name": "add-to-cart-rainbow-border",
+    "title": "add to cart rainbow border 🛒",
+    "path": "uiSnippets/ui/add-to-cart-rainbow-border",
+    "source": "https://codepen.io/jh3y/pen/ByKVWeg",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/dist/index.html",
+      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/dist/script.js",
+      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/dist/style.css",
+      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/README.md",
+      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/src/index.html",
+      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/src/script.js",
+      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/src/style.css",
+      "uiSnippets/ui/add-to-cart-rainbow-border/dist/index.html",
+      "uiSnippets/ui/add-to-cart-rainbow-border/dist/script.js",
+      "uiSnippets/ui/add-to-cart-rainbow-border/dist/style.css",
+      "uiSnippets/ui/add-to-cart-rainbow-border/README.md",
+      "uiSnippets/ui/add-to-cart-rainbow-border/src/index.html",
+      "uiSnippets/ui/add-to-cart-rainbow-border/src/script.js",
+      "uiSnippets/ui/add-to-cart-rainbow-border/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:anchor-positioning-hover-cards",
+    "kind": "ui",
+    "name": "anchor-positioning-hover-cards",
+    "title": "Anchor Positioning :hover Cards",
+    "path": "uiSnippets/ui/anchor-positioning-hover-cards",
+    "source": "https://codepen.io/jh3y/pen/MWLyGxo",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/anchor-positioning-hover-cards/dist/index.html",
+      "uiSnippets/ui/anchor-positioning-hover-cards/dist/script.js",
+      "uiSnippets/ui/anchor-positioning-hover-cards/dist/style.css",
+      "uiSnippets/ui/anchor-positioning-hover-cards/README.md",
+      "uiSnippets/ui/anchor-positioning-hover-cards/src/index.html",
+      "uiSnippets/ui/anchor-positioning-hover-cards/src/script.js",
+      "uiSnippets/ui/anchor-positioning-hover-cards/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:animated-hover-disclosures",
+    "kind": "ui",
+    "name": "animated-hover-disclosures",
+    "title": "Animated Hover Disclosures",
+    "path": "uiSnippets/ui/animated-hover-disclosures",
+    "source": "https://codepen.io/jh3y/pen/XJWNMOO",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/animated-hover-disclosures/dist/index.html",
+      "uiSnippets/ui/animated-hover-disclosures/dist/script.js",
+      "uiSnippets/ui/animated-hover-disclosures/dist/style.css",
+      "uiSnippets/ui/animated-hover-disclosures/README.md",
+      "uiSnippets/ui/animated-hover-disclosures/src/index.html",
+      "uiSnippets/ui/animated-hover-disclosures/src/script.js",
+      "uiSnippets/ui/animated-hover-disclosures/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:ascii-image-loader",
+    "kind": "ui",
+    "name": "ascii-image-loader",
+    "title": "ASCII Image Loader",
+    "path": "uiSnippets/ui/ascii-image-loader",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/019dcda7-adff-79b4-9468-8e84a7d0a7d5",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/ascii-image-loader/dist/index.html",
+      "uiSnippets/ui/ascii-image-loader/dist/script.js",
+      "uiSnippets/ui/ascii-image-loader/dist/style.css",
+      "uiSnippets/ui/ascii-image-loader/README.md",
+      "uiSnippets/ui/ascii-image-loader/src/.codepen/pen.config.json",
+      "uiSnippets/ui/ascii-image-loader/src/index.html",
+      "uiSnippets/ui/ascii-image-loader/src/script.js",
+      "uiSnippets/ui/ascii-image-loader/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:auto-resizing-text-input-with-form-sizing-content-chrome-120",
+    "kind": "ui",
+    "name": "auto-resizing-text-input-with-form-sizing-content-chrome-120",
+    "title": "Auto-resizing text input with form-sizing: content [Chrome 120]",
+    "path": "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120",
+    "source": "https://codepen.io/jh3y/pen/yLGQwBV",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120/dist/index.html",
+      "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120/dist/script.js",
+      "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120/dist/style.css",
+      "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120/README.md",
+      "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120/src/index.html",
+      "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120/src/script.js",
+      "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:booking-button-w-mask-image-and-container-queries",
+    "kind": "ui",
+    "name": "booking-button-w-mask-image-and-container-queries",
+    "title": "Booking Button w/ mask-image and container queries ⭐️",
+    "path": "uiSnippets/ui/booking-button-w-mask-image-and-container-queries",
+    "source": "https://codepen.io/jh3y/pen/abMpvzo",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/booking-button-w-mask-image-and-container-queries/dist/index.html",
+      "uiSnippets/ui/booking-button-w-mask-image-and-container-queries/dist/script.js",
+      "uiSnippets/ui/booking-button-w-mask-image-and-container-queries/dist/style.css",
+      "uiSnippets/ui/booking-button-w-mask-image-and-container-queries/README.md",
+      "uiSnippets/ui/booking-button-w-mask-image-and-container-queries/src/index.html",
+      "uiSnippets/ui/booking-button-w-mask-image-and-container-queries/src/script.js",
+      "uiSnippets/ui/booking-button-w-mask-image-and-container-queries/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:border-punch-outs-w-mask-composite",
+    "kind": "ui",
+    "name": "border-punch-outs-w-mask-composite",
+    "title": "border punch outs w/ mask-composite 👊",
+    "path": "uiSnippets/ui/border-punch-outs-w-mask-composite",
+    "source": "https://codepen.io/jh3y/pen/GgJYjXW",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/dist/index.html",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/dist/script.js",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/dist/style.css",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/README.md",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/src/index.html",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/src/script.js",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/src/style.css",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/dist/index.html",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/dist/script.js",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/dist/style.css",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/README.md",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/src/index.html",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/src/script.js",
+      "uiSnippets/ui/border-punch-outs-w-mask-composite/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:bricks-darkcss-doodle",
+    "kind": "ui",
+    "name": "bricks-darkcss-doodle",
+    "title": "Bricks(dark) - CSS Doodle",
+    "path": "uiSnippets/ui/bricks-darkcss-doodle",
+    "source": "https://codepen.io/aragakey/pen/YMvPRd",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/bricks-darkcss-doodle/dist/index.html",
+      "uiSnippets/ui/bricks-darkcss-doodle/dist/script.js",
+      "uiSnippets/ui/bricks-darkcss-doodle/dist/style.css",
+      "uiSnippets/ui/bricks-darkcss-doodle/README.md",
+      "uiSnippets/ui/bricks-darkcss-doodle/src/index.html",
+      "uiSnippets/ui/bricks-darkcss-doodle/src/script.js",
+      "uiSnippets/ui/bricks-darkcss-doodle/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:bricks-iohomepage",
+    "kind": "ui",
+    "name": "bricks-iohomepage",
+    "title": "Bricks.io - Homepage",
+    "path": "uiSnippets/ui/bricks-iohomepage",
+    "source": "https://codepen.io/veronicadev/pen/YYvjzO",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/bricks-iohomepage/dist/index.html",
+      "uiSnippets/ui/bricks-iohomepage/dist/script.js",
+      "uiSnippets/ui/bricks-iohomepage/dist/style.css",
+      "uiSnippets/ui/bricks-iohomepage/README.md",
+      "uiSnippets/ui/bricks-iohomepage/src/index.html",
+      "uiSnippets/ui/bricks-iohomepage/src/script.js",
+      "uiSnippets/ui/bricks-iohomepage/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:bubblegum-on-hover",
+    "kind": "ui",
+    "name": "bubblegum-on-hover",
+    "title": "Bubblegum on hover",
+    "path": "uiSnippets/ui/bubblegum-on-hover",
+    "source": "https://codepen.io/natszafraniec/pen/oNGmoOa",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/bubblegum-on-hover/dist/index.html",
+      "uiSnippets/ui/bubblegum-on-hover/dist/script.js",
+      "uiSnippets/ui/bubblegum-on-hover/dist/style.css",
+      "uiSnippets/ui/bubblegum-on-hover/README.md",
+      "uiSnippets/ui/bubblegum-on-hover/src/index.html",
+      "uiSnippets/ui/bubblegum-on-hover/src/script.js",
+      "uiSnippets/ui/bubblegum-on-hover/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:building-text-with-svg",
+    "kind": "ui",
+    "name": "building-text-with-svg",
+    "title": "building text with SVG",
+    "path": "uiSnippets/ui/building-text-with-svg",
+    "source": "https://codepen.io/jh3y/pen/PwYRWRJ",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/building-text-with-svg/dist/index.html",
+      "uiSnippets/ui/building-text-with-svg/dist/script.js",
+      "uiSnippets/ui/building-text-with-svg/dist/style.css",
+      "uiSnippets/ui/building-text-with-svg/README.md",
+      "uiSnippets/ui/building-text-with-svg/src/index.html",
+      "uiSnippets/ui/building-text-with-svg/src/script.js",
+      "uiSnippets/ui/building-text-with-svg/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:buttons",
+    "kind": "ui",
+    "name": "buttons",
+    "title": "Untitled",
+    "path": "uiSnippets/ui/buttons",
+    "source": "https://codepen.io/nicholasxdavis/pen/ByzRJKa",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/buttons/dist/index.html",
+      "uiSnippets/ui/buttons/README.md",
+      "uiSnippets/ui/buttons/src/index.html"
+    ]
+  },
+  {
+    "id": "snippet:ui:cards",
+    "kind": "ui",
+    "name": "cards",
+    "title": "Cards",
+    "path": "uiSnippets/ui/cards",
+    "source": "https://codepen.io/natszafraniec/pen/ExGyGgz",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/cards/dist/index.html",
+      "uiSnippets/ui/cards/dist/style.css",
+      "uiSnippets/ui/cards/README.md",
+      "uiSnippets/ui/cards/src/index.html",
+      "uiSnippets/ui/cards/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:cardstack-animation",
+    "kind": "ui",
+    "name": "cardstack-animation",
+    "title": "CardStack animation",
+    "path": "uiSnippets/ui/cardstack-animation",
+    "source": "https://codepen.io/sumit011/pen/pvoaeMO",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/cardstack-animation/dist/index.html",
+      "uiSnippets/ui/cardstack-animation/dist/script.js",
+      "uiSnippets/ui/cardstack-animation/dist/style.css",
+      "uiSnippets/ui/cardstack-animation/README.md",
+      "uiSnippets/ui/cardstack-animation/src/index.html",
+      "uiSnippets/ui/cardstack-animation/src/script.js",
+      "uiSnippets/ui/cardstack-animation/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:configurable-add-to-cart",
+    "kind": "ui",
+    "name": "configurable-add-to-cart",
+    "title": "configurable add to cart ☑︎",
+    "path": "uiSnippets/ui/configurable-add-to-cart",
+    "source": "https://codepen.io/jh3y/pen/emJdWYE",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/configurable-add-to-cart/dist/index.html",
+      "uiSnippets/ui/configurable-add-to-cart/dist/script.js",
+      "uiSnippets/ui/configurable-add-to-cart/dist/style.css",
+      "uiSnippets/ui/configurable-add-to-cart/README.md",
+      "uiSnippets/ui/configurable-add-to-cart/src/index.html",
+      "uiSnippets/ui/configurable-add-to-cart/src/script.js",
+      "uiSnippets/ui/configurable-add-to-cart/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:configurable-scroll-driven-sine-wave",
+    "kind": "ui",
+    "name": "configurable-scroll-driven-sine-wave",
+    "title": "configurable scroll-driven sine wave 🌊",
+    "path": "uiSnippets/ui/configurable-scroll-driven-sine-wave",
+    "source": "https://codepen.io/jh3y/pen/xbRmRWR",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/configurable-scroll-driven-sine-wave/dist/index.html",
+      "uiSnippets/ui/configurable-scroll-driven-sine-wave/dist/script.js",
+      "uiSnippets/ui/configurable-scroll-driven-sine-wave/dist/style.css",
+      "uiSnippets/ui/configurable-scroll-driven-sine-wave/README.md",
+      "uiSnippets/ui/configurable-scroll-driven-sine-wave/src/index.html",
+      "uiSnippets/ui/configurable-scroll-driven-sine-wave/src/script.js",
+      "uiSnippets/ui/configurable-scroll-driven-sine-wave/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:cross-browser-liquid-toggle-drag-tap",
+    "kind": "ui",
+    "name": "cross-browser-liquid-toggle-drag-tap",
+    "title": "cross-browser liquid toggle— drag/tap 🤙",
+    "path": "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap",
+    "source": "https://codepen.io/jh3y/pen/bNVWoBW",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap/dist/index.html",
+      "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap/dist/script.js",
+      "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap/dist/style.css",
+      "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap/README.md",
+      "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap/src/index.html",
+      "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap/src/script.js",
+      "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:css-crossfade-carousel-w-scrollchrome",
+    "kind": "ui",
+    "name": "css-crossfade-carousel-w-scrollchrome",
+    "title": "css crossfade carousel w/ scroll-* [Chrome]",
+    "path": "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome",
+    "source": "https://codepen.io/jh3y/pen/LERgZQQ",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome/dist/index.html",
+      "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome/dist/style.css",
+      "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome/README.md",
+      "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome/src/index.html",
+      "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome/src/script.js",
+      "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:css-doodle",
+    "kind": "ui",
+    "name": "css-doodle",
+    "title": "日本·中国の文樣事典 - CSS Doodle",
+    "path": "uiSnippets/ui/css-doodle",
+    "source": "https://codepen.io/aragakey/pen/EzaePe",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/css-doodle/dist/index.html",
+      "uiSnippets/ui/css-doodle/dist/script.js",
+      "uiSnippets/ui/css-doodle/dist/style.css",
+      "uiSnippets/ui/css-doodle/README.md",
+      "uiSnippets/ui/css-doodle/src/index.html",
+      "uiSnippets/ui/css-doodle/src/script.js",
+      "uiSnippets/ui/css-doodle/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:css-doodlestarlight",
+    "kind": "ui",
+    "name": "css-doodlestarlight",
+    "title": "CSS Doodle - Starlight",
+    "path": "uiSnippets/ui/css-doodlestarlight",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a27ce2-7ec1-77ce-ac96-aaf0bc529cca",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/css-doodlestarlight/dist/index.html",
+      "uiSnippets/ui/css-doodlestarlight/dist/script.js",
+      "uiSnippets/ui/css-doodlestarlight/dist/style.css",
+      "uiSnippets/ui/css-doodlestarlight/README.md",
+      "uiSnippets/ui/css-doodlestarlight/src/.codepen/pen.config.json",
+      "uiSnippets/ui/css-doodlestarlight/src/index.html",
+      "uiSnippets/ui/css-doodlestarlight/src/script.js",
+      "uiSnippets/ui/css-doodlestarlight/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:css-loaders",
+    "kind": "ui",
+    "name": "css-loaders",
+    "title": "CSS Loaders",
+    "path": "uiSnippets/ui/css-loaders",
+    "source": "https://codepen.io/RRoberts/pen/pEXWEp",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/css-loaders/dist/index.html",
+      "uiSnippets/ui/css-loaders/dist/style.css",
+      "uiSnippets/ui/css-loaders/README.md",
+      "uiSnippets/ui/css-loaders/src/index.html",
+      "uiSnippets/ui/css-loaders/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:css-scoped-custom-property-trail-grid",
+    "kind": "ui",
+    "name": "css-scoped-custom-property-trail-grid",
+    "title": "CSS scoped custom property trail grid 👨‍🍳",
+    "path": "uiSnippets/ui/css-scoped-custom-property-trail-grid",
+    "source": "https://codepen.io/jh3y/pen/wBMXOVz",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/css-scoped-custom-property-trail-grid/dist/index.html",
+      "uiSnippets/ui/css-scoped-custom-property-trail-grid/dist/script.js",
+      "uiSnippets/ui/css-scoped-custom-property-trail-grid/dist/style.css",
+      "uiSnippets/ui/css-scoped-custom-property-trail-grid/README.md",
+      "uiSnippets/ui/css-scoped-custom-property-trail-grid/src/index.html",
+      "uiSnippets/ui/css-scoped-custom-property-trail-grid/src/script.js",
+      "uiSnippets/ui/css-scoped-custom-property-trail-grid/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:css-scroll-driven-knockout-text",
+    "kind": "ui",
+    "name": "css-scroll-driven-knockout-text",
+    "title": "CSS Scroll Driven Knockout Text",
+    "path": "uiSnippets/ui/css-scroll-driven-knockout-text",
+    "source": "https://codepen.io/jh3y/pen/WNVbGmM",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/css-scroll-driven-knockout-text/dist/index.html",
+      "uiSnippets/ui/css-scroll-driven-knockout-text/dist/script.js",
+      "uiSnippets/ui/css-scroll-driven-knockout-text/dist/style.css",
+      "uiSnippets/ui/css-scroll-driven-knockout-text/README.md",
+      "uiSnippets/ui/css-scroll-driven-knockout-text/src/index.html",
+      "uiSnippets/ui/css-scroll-driven-knockout-text/src/script.js",
+      "uiSnippets/ui/css-scroll-driven-knockout-text/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:css-sticky-progressive-blur-on-scroll",
+    "kind": "ui",
+    "name": "css-sticky-progressive-blur-on-scroll",
+    "title": "CSS Sticky Progressive Blur on Scroll 🤙",
+    "path": "uiSnippets/ui/css-sticky-progressive-blur-on-scroll",
+    "source": "https://codepen.io/jh3y/pen/wBBYprw",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/css-sticky-progressive-blur-on-scroll/dist/index.html",
+      "uiSnippets/ui/css-sticky-progressive-blur-on-scroll/dist/script.js",
+      "uiSnippets/ui/css-sticky-progressive-blur-on-scroll/dist/style.css",
+      "uiSnippets/ui/css-sticky-progressive-blur-on-scroll/README.md",
+      "uiSnippets/ui/css-sticky-progressive-blur-on-scroll/src/index.html",
+      "uiSnippets/ui/css-sticky-progressive-blur-on-scroll/src/script.js",
+      "uiSnippets/ui/css-sticky-progressive-blur-on-scroll/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:depth-perception-transition",
+    "kind": "ui",
+    "name": "depth-perception-transition",
+    "title": "Depth Perception Transition",
+    "path": "uiSnippets/ui/depth-perception-transition",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a264fb-d6ca-7c45-8e2e-0d2f8620d02e",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/depth-perception-transition/dist/index.html",
+      "uiSnippets/ui/depth-perception-transition/dist/script.js",
+      "uiSnippets/ui/depth-perception-transition/dist/style.css",
+      "uiSnippets/ui/depth-perception-transition/README.md",
+      "uiSnippets/ui/depth-perception-transition/src/.codepen/pen.config.json",
+      "uiSnippets/ui/depth-perception-transition/src/babel.config.json",
+      "uiSnippets/ui/depth-perception-transition/src/index.html",
+      "uiSnippets/ui/depth-perception-transition/src/package.json",
+      "uiSnippets/ui/depth-perception-transition/src/prettier.config.json",
+      "uiSnippets/ui/depth-perception-transition/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:don-t-touch",
+    "kind": "ui",
+    "name": "don-t-touch",
+    "title": "don't touch",
+    "path": "uiSnippets/ui/don-t-touch",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a049a2-78e7-7ce7-a06e-2c2b6dc33f48",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/don-t-touch/dist/index.html",
+      "uiSnippets/ui/don-t-touch/dist/script.js",
+      "uiSnippets/ui/don-t-touch/dist/style.css",
+      "uiSnippets/ui/don-t-touch/README.md",
+      "uiSnippets/ui/don-t-touch/src/.codepen/pen.config.json",
+      "uiSnippets/ui/don-t-touch/src/index.html",
+      "uiSnippets/ui/don-t-touch/src/package.json",
+      "uiSnippets/ui/don-t-touch/src/script.js",
+      "uiSnippets/ui/don-t-touch/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:dynamic-anchor-links-anchor-mix-blend-mode",
+    "kind": "ui",
+    "name": "dynamic-anchor-links-anchor-mix-blend-mode",
+    "title": "dynamic anchor links [anchor + mix-blend-mode]",
+    "path": "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode",
+    "source": "https://codepen.io/jh3y/pen/gbPgbqd",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode/dist/index.html",
+      "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode/dist/script.js",
+      "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode/dist/style.css",
+      "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode/README.md",
+      "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode/src/index.html",
+      "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode/src/script.js",
+      "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:dynamic-toggle-with-type-radio-has",
+    "kind": "ui",
+    "name": "dynamic-toggle-with-type-radio-has",
+    "title": "Dynamic Toggle with [type=radio] + :has()",
+    "path": "uiSnippets/ui/dynamic-toggle-with-type-radio-has",
+    "source": "https://codepen.io/jh3y/pen/vEEZxOM",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/dynamic-toggle-with-type-radio-has/dist/index.html",
+      "uiSnippets/ui/dynamic-toggle-with-type-radio-has/dist/script.js",
+      "uiSnippets/ui/dynamic-toggle-with-type-radio-has/dist/style.css",
+      "uiSnippets/ui/dynamic-toggle-with-type-radio-has/README.md",
+      "uiSnippets/ui/dynamic-toggle-with-type-radio-has/src/index.html",
+      "uiSnippets/ui/dynamic-toggle-with-type-radio-has/src/script.js",
+      "uiSnippets/ui/dynamic-toggle-with-type-radio-has/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:elastic-carousel",
+    "kind": "ui",
+    "name": "elastic-carousel",
+    "title": "Elastic Carousel",
+    "path": "uiSnippets/ui/elastic-carousel",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a1f4e9-f9a6-7ede-bb49-7797751400a7",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/elastic-carousel/dist/index.html",
+      "uiSnippets/ui/elastic-carousel/dist/script.js",
+      "uiSnippets/ui/elastic-carousel/dist/style.css",
+      "uiSnippets/ui/elastic-carousel/README.md",
+      "uiSnippets/ui/elastic-carousel/src/.codepen/pen.config.json",
+      "uiSnippets/ui/elastic-carousel/src/index.html",
+      "uiSnippets/ui/elastic-carousel/src/script.js",
+      "uiSnippets/ui/elastic-carousel/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:enable-disable-toggle",
+    "kind": "ui",
+    "name": "enable-disable-toggle",
+    "title": "Enable/Disable Toggle",
+    "path": "uiSnippets/ui/enable-disable-toggle",
+    "source": "https://codepen.io/nicholasxdavis/pen/xbObZLM",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/enable-disable-toggle/dist/index.html",
+      "uiSnippets/ui/enable-disable-toggle/dist/script.js",
+      "uiSnippets/ui/enable-disable-toggle/dist/style.css",
+      "uiSnippets/ui/enable-disable-toggle/README.md",
+      "uiSnippets/ui/enable-disable-toggle/src/index.html",
+      "uiSnippets/ui/enable-disable-toggle/src/script.js",
+      "uiSnippets/ui/enable-disable-toggle/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:exclusive-morphing-disclosure-w-details",
+    "kind": "ui",
+    "name": "exclusive-morphing-disclosure-w-details",
+    "title": "exclusive morphing disclosure w/ <details> 🧑‍🍳",
+    "path": "uiSnippets/ui/exclusive-morphing-disclosure-w-details",
+    "source": "https://codepen.io/jh3y/pen/QwyYoVr",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/exclusive-morphing-disclosure-w-details/dist/index.html",
+      "uiSnippets/ui/exclusive-morphing-disclosure-w-details/dist/script.js",
+      "uiSnippets/ui/exclusive-morphing-disclosure-w-details/dist/style.css",
+      "uiSnippets/ui/exclusive-morphing-disclosure-w-details/README.md",
+      "uiSnippets/ui/exclusive-morphing-disclosure-w-details/src/index.html",
+      "uiSnippets/ui/exclusive-morphing-disclosure-w-details/src/script.js",
+      "uiSnippets/ui/exclusive-morphing-disclosure-w-details/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:falling-flowerscss-doodle",
+    "kind": "ui",
+    "name": "falling-flowerscss-doodle",
+    "title": "Falling Flowers - CSS Doodle",
+    "path": "uiSnippets/ui/falling-flowerscss-doodle",
+    "source": "https://codepen.io/aragakey/pen/gOJYwEq",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/falling-flowerscss-doodle/dist/index.html",
+      "uiSnippets/ui/falling-flowerscss-doodle/dist/script.js",
+      "uiSnippets/ui/falling-flowerscss-doodle/dist/style.css",
+      "uiSnippets/ui/falling-flowerscss-doodle/README.md",
+      "uiSnippets/ui/falling-flowerscss-doodle/src/index.html",
+      "uiSnippets/ui/falling-flowerscss-doodle/src/script.js",
+      "uiSnippets/ui/falling-flowerscss-doodle/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:faq-two-column-accordion-color-panel",
+    "kind": "ui",
+    "name": "faq-two-column-accordion-color-panel",
+    "title": "faq-two-column-accordion-color-panel",
+    "path": "uiSnippets/ui/faq-two-column-accordion-color-panel",
+    "source": "https://www.unsection.com/blocks",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/faq-two-column-accordion-color-panel/dist/index.html",
+      "uiSnippets/ui/faq-two-column-accordion-color-panel/README.md"
+    ]
+  },
+  {
+    "id": "snippet:ui:feature-projects",
+    "kind": "ui",
+    "name": "feature-projects",
+    "title": "Feature Projects",
+    "path": "uiSnippets/ui/feature-projects",
+    "source": "https://codepen.io/sumit011/pen/VYmvdeG",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/feature-projects/dist/index.html",
+      "uiSnippets/ui/feature-projects/dist/script.js",
+      "uiSnippets/ui/feature-projects/dist/style.css",
+      "uiSnippets/ui/feature-projects/README.md",
+      "uiSnippets/ui/feature-projects/src/index.html",
+      "uiSnippets/ui/feature-projects/src/script.js",
+      "uiSnippets/ui/feature-projects/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:flip-flap-cards",
+    "kind": "ui",
+    "name": "flip-flap-cards",
+    "title": "Flip Flap Cards",
+    "path": "uiSnippets/ui/flip-flap-cards",
+    "source": "https://codepen.io/jh3y/pen/rNQQjBV",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/flip-flap-cards/dist/index.html",
+      "uiSnippets/ui/flip-flap-cards/dist/style.css",
+      "uiSnippets/ui/flip-flap-cards/README.md",
+      "uiSnippets/ui/flip-flap-cards/src/index.html",
+      "uiSnippets/ui/flip-flap-cards/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:flower-of-heartscss-doodle",
+    "kind": "ui",
+    "name": "flower-of-heartscss-doodle",
+    "title": "Flower of Hearts - CSS Doodle",
+    "path": "uiSnippets/ui/flower-of-heartscss-doodle",
+    "source": "https://codepen.io/aragakey/pen/dyxWBzZ",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/flower-of-heartscss-doodle/dist/index.html",
+      "uiSnippets/ui/flower-of-heartscss-doodle/dist/script.js",
+      "uiSnippets/ui/flower-of-heartscss-doodle/dist/style.css",
+      "uiSnippets/ui/flower-of-heartscss-doodle/README.md",
+      "uiSnippets/ui/flower-of-heartscss-doodle/src/index.html",
+      "uiSnippets/ui/flower-of-heartscss-doodle/src/script.js",
+      "uiSnippets/ui/flower-of-heartscss-doodle/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:folder-tabs-in-plain-css",
+    "kind": "ui",
+    "name": "folder-tabs-in-plain-css",
+    "title": "Folder tabs in plain CSS",
+    "path": "uiSnippets/ui/folder-tabs-in-plain-css",
+    "source": "https://codepen.io/diegohaz/pen/vEmPKzv",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/folder-tabs-in-plain-css/dist/index.html",
+      "uiSnippets/ui/folder-tabs-in-plain-css/dist/script.js",
+      "uiSnippets/ui/folder-tabs-in-plain-css/dist/style.css",
+      "uiSnippets/ui/folder-tabs-in-plain-css/README.md",
+      "uiSnippets/ui/folder-tabs-in-plain-css/src/index.html",
+      "uiSnippets/ui/folder-tabs-in-plain-css/src/script.js",
+      "uiSnippets/ui/folder-tabs-in-plain-css/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:footer-dark-oversized-brand",
+    "kind": "ui",
+    "name": "footer-dark-oversized-brand",
+    "title": "footer-dark-oversized-brand",
+    "path": "uiSnippets/ui/footer-dark-oversized-brand",
+    "source": "https://www.unsection.com/blocks",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/footer-dark-oversized-brand/dist/index.html",
+      "uiSnippets/ui/footer-dark-oversized-brand/README.md"
+    ]
+  },
+  {
+    "id": "snippet:ui:glitter-mix",
+    "kind": "ui",
+    "name": "glitter-mix",
+    "title": "Glitter Mix",
+    "path": "uiSnippets/ui/glitter-mix",
+    "source": "https://codepen.io/jh3y/pen/gOZEzpV",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/glitter-mix/dist/index.html",
+      "uiSnippets/ui/glitter-mix/dist/script.js",
+      "uiSnippets/ui/glitter-mix/dist/style.css",
+      "uiSnippets/ui/glitter-mix/README.md",
+      "uiSnippets/ui/glitter-mix/src/index.html",
+      "uiSnippets/ui/glitter-mix/src/script.js",
+      "uiSnippets/ui/glitter-mix/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:glitter-thumb",
+    "kind": "ui",
+    "name": "glitter-thumb",
+    "title": "Glitter Thumb!",
+    "path": "uiSnippets/ui/glitter-thumb",
+    "source": "https://codepen.io/jh3y/pen/QWzoQEr",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/glitter-thumb/dist/index.html",
+      "uiSnippets/ui/glitter-thumb/dist/script.js",
+      "uiSnippets/ui/glitter-thumb/dist/style.css",
+      "uiSnippets/ui/glitter-thumb/README.md",
+      "uiSnippets/ui/glitter-thumb/src/index.html",
+      "uiSnippets/ui/glitter-thumb/src/script.js",
+      "uiSnippets/ui/glitter-thumb/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:glowy-border-shimmer-button-w-container-queries",
+    "kind": "ui",
+    "name": "glowy-border-shimmer-button-w-container-queries",
+    "title": "Glowy Border Shimmer Button? 😅 (w/ Container Queries)",
+    "path": "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries",
+    "source": "https://codepen.io/jh3y/pen/vYbyKeL",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries/dist/index.html",
+      "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries/dist/script.js",
+      "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries/dist/style.css",
+      "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries/README.md",
+      "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries/src/index.html",
+      "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries/src/script.js",
+      "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:gridscss-doodle",
+    "kind": "ui",
+    "name": "gridscss-doodle",
+    "title": "Grids - CSS Doodle",
+    "path": "uiSnippets/ui/gridscss-doodle",
+    "source": "https://codepen.io/aragakey/pen/RwjegqQ",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/gridscss-doodle/dist/index.html",
+      "uiSnippets/ui/gridscss-doodle/dist/style.css",
+      "uiSnippets/ui/gridscss-doodle/README.md",
+      "uiSnippets/ui/gridscss-doodle/src/index.html",
+      "uiSnippets/ui/gridscss-doodle/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:hero-centered-oversized-dark",
+    "kind": "ui",
+    "name": "hero-centered-oversized-dark",
+    "title": "hero-centered-oversized-dark",
+    "path": "uiSnippets/ui/hero-centered-oversized-dark",
+    "source": "https://www.unsection.com/blocks",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/hero-centered-oversized-dark/dist/index.html",
+      "uiSnippets/ui/hero-centered-oversized-dark/README.md"
+    ]
+  },
+  {
+    "id": "snippet:ui:image-scrolling",
+    "kind": "ui",
+    "name": "image-scrolling",
+    "title": "Image Scrolling",
+    "path": "uiSnippets/ui/image-scrolling",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a2180d-d5b7-7767-be17-d2a984759dca",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/image-scrolling/dist/index.html",
+      "uiSnippets/ui/image-scrolling/dist/script.js",
+      "uiSnippets/ui/image-scrolling/dist/style.css",
+      "uiSnippets/ui/image-scrolling/README.md",
+      "uiSnippets/ui/image-scrolling/src/.codepen/pen.config.json",
+      "uiSnippets/ui/image-scrolling/src/index.html",
+      "uiSnippets/ui/image-scrolling/src/script.js",
+      "uiSnippets/ui/image-scrolling/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:images-scroll-effect",
+    "kind": "ui",
+    "name": "images-scroll-effect",
+    "title": "Images Scroll Effect",
+    "path": "uiSnippets/ui/images-scroll-effect",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a187aa-c88f-72f4-98ce-dd6dc38e8955",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/images-scroll-effect/dist/index.html",
+      "uiSnippets/ui/images-scroll-effect/dist/script.js",
+      "uiSnippets/ui/images-scroll-effect/dist/style.css",
+      "uiSnippets/ui/images-scroll-effect/README.md",
+      "uiSnippets/ui/images-scroll-effect/src/.codepen/pen.config.json",
+      "uiSnippets/ui/images-scroll-effect/src/index.html",
+      "uiSnippets/ui/images-scroll-effect/src/script.js",
+      "uiSnippets/ui/images-scroll-effect/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:impossible-checkbox-v2",
+    "kind": "ui",
+    "name": "impossible-checkbox-v2",
+    "title": "Impossible Checkbox v2 🐻",
+    "path": "uiSnippets/ui/impossible-checkbox-v2",
+    "source": "https://codepen.io/jh3y/pen/LYNZwGm",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/impossible-checkbox-v2/dist/index.html",
+      "uiSnippets/ui/impossible-checkbox-v2/dist/script.js",
+      "uiSnippets/ui/impossible-checkbox-v2/dist/style.css",
+      "uiSnippets/ui/impossible-checkbox-v2/README.md",
+      "uiSnippets/ui/impossible-checkbox-v2/src/script.js"
+    ]
+  },
+  {
+    "id": "snippet:ui:infinite-css-logo-marquee",
+    "kind": "ui",
+    "name": "infinite-css-logo-marquee",
+    "title": "Infinite CSS Logo Marquee",
+    "path": "uiSnippets/ui/infinite-css-logo-marquee",
+    "source": "https://codepen.io/jh3y/pen/RNwyqpL",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/infinite-css-logo-marquee/dist/index.html",
+      "uiSnippets/ui/infinite-css-logo-marquee/dist/script.js",
+      "uiSnippets/ui/infinite-css-logo-marquee/dist/style.css",
+      "uiSnippets/ui/infinite-css-logo-marquee/README.md",
+      "uiSnippets/ui/infinite-css-logo-marquee/src/index.html",
+      "uiSnippets/ui/infinite-css-logo-marquee/src/script.js",
+      "uiSnippets/ui/infinite-css-logo-marquee/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:infinite-perspective-image-slider",
+    "kind": "ui",
+    "name": "infinite-perspective-image-slider",
+    "title": "Infinite Perspective Image Slider",
+    "path": "uiSnippets/ui/infinite-perspective-image-slider",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a1f422-b113-7aca-9097-d4c255bf9501",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/infinite-perspective-image-slider/dist/index.html",
+      "uiSnippets/ui/infinite-perspective-image-slider/dist/script.js",
+      "uiSnippets/ui/infinite-perspective-image-slider/dist/style.css",
+      "uiSnippets/ui/infinite-perspective-image-slider/README.md",
+      "uiSnippets/ui/infinite-perspective-image-slider/src/.codepen/pen.config.json",
+      "uiSnippets/ui/infinite-perspective-image-slider/src/index.html",
+      "uiSnippets/ui/infinite-perspective-image-slider/src/script.js",
+      "uiSnippets/ui/infinite-perspective-image-slider/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:inifinite-circlescss-doodle",
+    "kind": "ui",
+    "name": "inifinite-circlescss-doodle",
+    "title": "Inifinite Circles - CSS Doodle",
+    "path": "uiSnippets/ui/inifinite-circlescss-doodle",
+    "source": "https://codepen.io/aragakey/pen/LowQdY",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/inifinite-circlescss-doodle/dist/index.html",
+      "uiSnippets/ui/inifinite-circlescss-doodle/dist/style.css",
+      "uiSnippets/ui/inifinite-circlescss-doodle/README.md",
+      "uiSnippets/ui/inifinite-circlescss-doodle/src/index.html",
+      "uiSnippets/ui/inifinite-circlescss-doodle/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:interactive-3d-expressive-avatarreact-three-js-shaders",
+    "kind": "ui",
+    "name": "interactive-3d-expressive-avatarreact-three-js-shaders",
+    "title": "Interactive 3D Expressive Avatar - React + Three.js Shaders",
+    "path": "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a2668b-2482-7048-a0e0-7dc76b813782",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/dist/index.html",
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/dist/script.js",
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/dist/style.css",
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/README.md",
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/.codepen/pen.config.json",
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/babel.config.json",
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/index.html",
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/package.json",
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/prettier.config.json",
+      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:interactive-image-gallery",
+    "kind": "ui",
+    "name": "interactive-image-gallery",
+    "title": "Interactive image gallery",
+    "path": "uiSnippets/ui/interactive-image-gallery",
+    "source": "https://codepen.io/sumit011/pen/jEPWGXE",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/interactive-image-gallery/dist/index.html",
+      "uiSnippets/ui/interactive-image-gallery/dist/script.js",
+      "uiSnippets/ui/interactive-image-gallery/dist/style.css",
+      "uiSnippets/ui/interactive-image-gallery/README.md",
+      "uiSnippets/ui/interactive-image-gallery/src/index.html",
+      "uiSnippets/ui/interactive-image-gallery/src/script.js",
+      "uiSnippets/ui/interactive-image-gallery/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:ios-alarm-barrel-time-input",
+    "kind": "ui",
+    "name": "ios-alarm-barrel-time-input",
+    "title": "iOS Alarm Barrel Time Input ⏰",
+    "path": "uiSnippets/ui/ios-alarm-barrel-time-input",
+    "source": "https://codepen.io/jh3y/pen/zxrGKEX",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/ios-alarm-barrel-time-input/dist/index.html",
+      "uiSnippets/ui/ios-alarm-barrel-time-input/dist/script.js",
+      "uiSnippets/ui/ios-alarm-barrel-time-input/dist/style.css",
+      "uiSnippets/ui/ios-alarm-barrel-time-input/README.md",
+      "uiSnippets/ui/ios-alarm-barrel-time-input/src/index.html",
+      "uiSnippets/ui/ios-alarm-barrel-time-input/src/script.js",
+      "uiSnippets/ui/ios-alarm-barrel-time-input/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:liquid-glass-scroll-drag-configure-chromium",
+    "kind": "ui",
+    "name": "liquid-glass-scroll-drag-configure-chromium",
+    "title": "\"liquid glass\" — scroll, drag, configure [Chromium]",
+    "path": "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium",
+    "source": "https://codepen.io/jh3y/pen/EajLxJV",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium/dist/index.html",
+      "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium/dist/script.js",
+      "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium/dist/style.css",
+      "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium/README.md",
+      "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium/src/index.html",
+      "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium/src/script.js",
+      "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:make-it-pop",
+    "kind": "ui",
+    "name": "make-it-pop",
+    "title": "make it pop™",
+    "path": "uiSnippets/ui/make-it-pop",
+    "source": "https://codepen.io/jh3y/pen/YzgroZO",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/make-it-pop/dist/index.html",
+      "uiSnippets/ui/make-it-pop/dist/script.js",
+      "uiSnippets/ui/make-it-pop/dist/style.css",
+      "uiSnippets/ui/make-it-pop/README.md",
+      "uiSnippets/ui/make-it-pop/src/index.html",
+      "uiSnippets/ui/make-it-pop/src/script.js",
+      "uiSnippets/ui/make-it-pop/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:masked-glitter-icons-w-canvas",
+    "kind": "ui",
+    "name": "masked-glitter-icons-w-canvas",
+    "title": "Masked Glitter Icons w/ canvas",
+    "path": "uiSnippets/ui/masked-glitter-icons-w-canvas",
+    "source": "https://codepen.io/jh3y/pen/RwEdgQe",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/masked-glitter-icons-w-canvas/dist/index.html",
+      "uiSnippets/ui/masked-glitter-icons-w-canvas/dist/script.js",
+      "uiSnippets/ui/masked-glitter-icons-w-canvas/dist/style.css",
+      "uiSnippets/ui/masked-glitter-icons-w-canvas/README.md",
+      "uiSnippets/ui/masked-glitter-icons-w-canvas/src/index.html",
+      "uiSnippets/ui/masked-glitter-icons-w-canvas/src/script.js",
+      "uiSnippets/ui/masked-glitter-icons-w-canvas/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:masked-svg-loader-w-css",
+    "kind": "ui",
+    "name": "masked-svg-loader-w-css",
+    "title": "Masked SVG Loader w/ CSS",
+    "path": "uiSnippets/ui/masked-svg-loader-w-css",
+    "source": "https://codepen.io/jh3y/pen/xxvVoXK",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/masked-svg-loader-w-css/dist/index.html",
+      "uiSnippets/ui/masked-svg-loader-w-css/dist/script.js",
+      "uiSnippets/ui/masked-svg-loader-w-css/dist/style.css",
+      "uiSnippets/ui/masked-svg-loader-w-css/README.md",
+      "uiSnippets/ui/masked-svg-loader-w-css/src/index.html",
+      "uiSnippets/ui/masked-svg-loader-w-css/src/script.js",
+      "uiSnippets/ui/masked-svg-loader-w-css/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:matter-js-responsive-navigation-links",
+    "kind": "ui",
+    "name": "matter-js-responsive-navigation-links",
+    "title": "Matter.js responsive navigation links",
+    "path": "uiSnippets/ui/matter-js-responsive-navigation-links",
+    "source": "https://codepen.io/natszafraniec/pen/yLmoKMw",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/matter-js-responsive-navigation-links/dist/index.html",
+      "uiSnippets/ui/matter-js-responsive-navigation-links/dist/script.js",
+      "uiSnippets/ui/matter-js-responsive-navigation-links/dist/style.css",
+      "uiSnippets/ui/matter-js-responsive-navigation-links/README.md",
+      "uiSnippets/ui/matter-js-responsive-navigation-links/src/index.html",
+      "uiSnippets/ui/matter-js-responsive-navigation-links/src/script.js",
+      "uiSnippets/ui/matter-js-responsive-navigation-links/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:melancholy",
+    "kind": "ui",
+    "name": "melancholy",
+    "title": "Melancholy",
+    "path": "uiSnippets/ui/melancholy",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a27b47-8324-7a2d-9cc9-1b3102695d70",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/melancholy/dist/index.html",
+      "uiSnippets/ui/melancholy/dist/script.js",
+      "uiSnippets/ui/melancholy/dist/style.css",
+      "uiSnippets/ui/melancholy/README.md",
+      "uiSnippets/ui/melancholy/src/.codepen/pen.config.json",
+      "uiSnippets/ui/melancholy/src/index.html",
+      "uiSnippets/ui/melancholy/src/script.js",
+      "uiSnippets/ui/melancholy/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:mi-fa-cacare-un-attimo-code-moonymel",
+    "kind": "ui",
+    "name": "mi-fa-cacare-un-attimo-code-moonymel",
+    "title": "mi fa cacare un attimo (code: moonymel)",
+    "path": "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a27fbf-82d4-7036-98fb-5fab54ff0993",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/dist/index.html",
+      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/dist/script.js",
+      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/dist/style.css",
+      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/README.md",
+      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/.codepen/classic.config.json",
+      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/.codepen/pen.config.json",
+      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/index.pen.html",
+      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/script.js",
+      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:mobile-menu-icon-animations",
+    "kind": "ui",
+    "name": "mobile-menu-icon-animations",
+    "title": "Mobile menu icon animations",
+    "path": "uiSnippets/ui/mobile-menu-icon-animations",
+    "source": "https://codepen.io/pedrocampos/pen/nKRKLW",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/mobile-menu-icon-animations/dist/index.html",
+      "uiSnippets/ui/mobile-menu-icon-animations/dist/script.js",
+      "uiSnippets/ui/mobile-menu-icon-animations/dist/style.css",
+      "uiSnippets/ui/mobile-menu-icon-animations/README.md",
+      "uiSnippets/ui/mobile-menu-icon-animations/src/index.html",
+      "uiSnippets/ui/mobile-menu-icon-animations/src/script.js",
+      "uiSnippets/ui/mobile-menu-icon-animations/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:mobile-navigation-concept",
+    "kind": "ui",
+    "name": "mobile-navigation-concept",
+    "title": "mobile navigation concept",
+    "path": "uiSnippets/ui/mobile-navigation-concept",
+    "source": "https://codepen.io/tobiasglaus/pen/qQLjYZ",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/mobile-navigation-concept/dist/index.html",
+      "uiSnippets/ui/mobile-navigation-concept/dist/script.js",
+      "uiSnippets/ui/mobile-navigation-concept/dist/style.css",
+      "uiSnippets/ui/mobile-navigation-concept/README.md",
+      "uiSnippets/ui/mobile-navigation-concept/src/index.html",
+      "uiSnippets/ui/mobile-navigation-concept/src/script.js",
+      "uiSnippets/ui/mobile-navigation-concept/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:navbar-megamenu-dropdown",
+    "kind": "ui",
+    "name": "navbar-megamenu-dropdown",
+    "title": "navbar-megamenu-dropdown",
+    "path": "uiSnippets/ui/navbar-megamenu-dropdown",
+    "source": "https://www.unsection.com/blocks",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/navbar-megamenu-dropdown/dist/index.html",
+      "uiSnippets/ui/navbar-megamenu-dropdown/README.md"
+    ]
+  },
+  {
+    "id": "snippet:ui:noise-webgl-button-for-web",
+    "kind": "ui",
+    "name": "noise-webgl-button-for-web",
+    "title": "\"noise\" webgl button for web",
+    "path": "uiSnippets/ui/noise-webgl-button-for-web",
+    "source": "https://codepen.io/jh3y/pen/PwzeRwy",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/noise-webgl-button-for-web/dist/index.html",
+      "uiSnippets/ui/noise-webgl-button-for-web/dist/script.js",
+      "uiSnippets/ui/noise-webgl-button-for-web/dist/style.css",
+      "uiSnippets/ui/noise-webgl-button-for-web/README.md",
+      "uiSnippets/ui/noise-webgl-button-for-web/src/index.html",
+      "uiSnippets/ui/noise-webgl-button-for-web/src/script.js",
+      "uiSnippets/ui/noise-webgl-button-for-web/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:partial-distortion-logo",
+    "kind": "ui",
+    "name": "partial-distortion-logo",
+    "title": "Partial Distortion Logo",
+    "path": "uiSnippets/ui/partial-distortion-logo",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a1d888-1134-7367-914c-f9ea4e4a8b98",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/partial-distortion-logo/dist/index.html",
+      "uiSnippets/ui/partial-distortion-logo/dist/script.js",
+      "uiSnippets/ui/partial-distortion-logo/dist/style.css",
+      "uiSnippets/ui/partial-distortion-logo/README.md",
+      "uiSnippets/ui/partial-distortion-logo/src/.codepen/pen.config.json",
+      "uiSnippets/ui/partial-distortion-logo/src/index.html",
+      "uiSnippets/ui/partial-distortion-logo/src/script.js",
+      "uiSnippets/ui/partial-distortion-logo/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:pen-export-MWRegye",
+    "kind": "ui",
+    "name": "pen-export-MWRegye",
+    "title": "A Pen created on CodePen.",
+    "path": "uiSnippets/ui/pen-export-MWRegye",
+    "source": "https://codepen.io/jh3y/pen/MWRegye",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/pen-export-MWRegye/dist/index.html",
+      "uiSnippets/ui/pen-export-MWRegye/dist/style.css",
+      "uiSnippets/ui/pen-export-MWRegye/README.md",
+      "uiSnippets/ui/pen-export-MWRegye/src/index.html",
+      "uiSnippets/ui/pen-export-MWRegye/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:pricing-table-full-dark",
+    "kind": "ui",
+    "name": "pricing-table-full-dark",
+    "title": "pricing-table-full-dark",
+    "path": "uiSnippets/ui/pricing-table-full-dark",
+    "source": "https://www.unsection.com/blocks",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/pricing-table-full-dark/dist/index.html",
+      "uiSnippets/ui/pricing-table-full-dark/README.md"
+    ]
+  },
+  {
+    "id": "snippet:ui:product-spotlight-cards",
+    "kind": "ui",
+    "name": "product-spotlight-cards",
+    "title": "product spotlight cards 💎",
+    "path": "uiSnippets/ui/product-spotlight-cards",
+    "source": "https://codepen.io/jh3y/pen/gbLMWYv",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/product-spotlight-cards/dist/index.html",
+      "uiSnippets/ui/product-spotlight-cards/dist/script.js",
+      "uiSnippets/ui/product-spotlight-cards/dist/style.css",
+      "uiSnippets/ui/product-spotlight-cards/README.md",
+      "uiSnippets/ui/product-spotlight-cards/src/index.html",
+      "uiSnippets/ui/product-spotlight-cards/src/script.js",
+      "uiSnippets/ui/product-spotlight-cards/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:progressive-scroll-tricks",
+    "kind": "ui",
+    "name": "progressive-scroll-tricks",
+    "title": "progressive scroll tricks 🤙",
+    "path": "uiSnippets/ui/progressive-scroll-tricks",
+    "source": "https://codepen.io/jh3y/pen/EaavNVr",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/progressive-scroll-tricks/dist/index.html",
+      "uiSnippets/ui/progressive-scroll-tricks/dist/script.js",
+      "uiSnippets/ui/progressive-scroll-tricks/dist/style.css",
+      "uiSnippets/ui/progressive-scroll-tricks/README.md",
+      "uiSnippets/ui/progressive-scroll-tricks/src/index.html",
+      "uiSnippets/ui/progressive-scroll-tricks/src/script.js",
+      "uiSnippets/ui/progressive-scroll-tricks/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:pure-css-radio-button-tiles",
+    "kind": "ui",
+    "name": "pure-css-radio-button-tiles",
+    "title": "Pure CSS Radio Button Tiles",
+    "path": "uiSnippets/ui/pure-css-radio-button-tiles",
+    "source": "https://codepen.io/caseycallow/pen/yaGQMo",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/pure-css-radio-button-tiles/dist/index.html",
+      "uiSnippets/ui/pure-css-radio-button-tiles/dist/style.css",
+      "uiSnippets/ui/pure-css-radio-button-tiles/README.md",
+      "uiSnippets/ui/pure-css-radio-button-tiles/src/index.html",
+      "uiSnippets/ui/pure-css-radio-button-tiles/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:pure-svg-loader-animation",
+    "kind": "ui",
+    "name": "pure-svg-loader-animation",
+    "title": "Pure SVG Loader Animation",
+    "path": "uiSnippets/ui/pure-svg-loader-animation",
+    "source": "https://codepen.io/nikhil8krishnan/pen/rVoXJa",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/pure-svg-loader-animation/dist/index.html",
+      "uiSnippets/ui/pure-svg-loader-animation/dist/style.css",
+      "uiSnippets/ui/pure-svg-loader-animation/README.md",
+      "uiSnippets/ui/pure-svg-loader-animation/src/index.html",
+      "uiSnippets/ui/pure-svg-loader-animation/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:quantity-picker-w-type-number",
+    "kind": "ui",
+    "name": "quantity-picker-w-type-number",
+    "title": "quantity picker w/ [type=number] 👨‍🍳",
+    "path": "uiSnippets/ui/quantity-picker-w-type-number",
+    "source": "https://codepen.io/jh3y/pen/vEGobqb",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/quantity-picker-w-type-number/dist/index.html",
+      "uiSnippets/ui/quantity-picker-w-type-number/dist/script.js",
+      "uiSnippets/ui/quantity-picker-w-type-number/dist/style.css",
+      "uiSnippets/ui/quantity-picker-w-type-number/README.md",
+      "uiSnippets/ui/quantity-picker-w-type-number/src/index.html",
+      "uiSnippets/ui/quantity-picker-w-type-number/src/script.js",
+      "uiSnippets/ui/quantity-picker-w-type-number/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:rainbow-button-longer-hue-animation-composition",
+    "kind": "ui",
+    "name": "rainbow-button-longer-hue-animation-composition",
+    "title": "Rainbow button [longer hue + animation-composition]",
+    "path": "uiSnippets/ui/rainbow-button-longer-hue-animation-composition",
+    "source": "https://codepen.io/jh3y/pen/GgKdeZJ",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/rainbow-button-longer-hue-animation-composition/dist/index.html",
+      "uiSnippets/ui/rainbow-button-longer-hue-animation-composition/dist/script.js",
+      "uiSnippets/ui/rainbow-button-longer-hue-animation-composition/dist/style.css",
+      "uiSnippets/ui/rainbow-button-longer-hue-animation-composition/README.md",
+      "uiSnippets/ui/rainbow-button-longer-hue-animation-composition/src/index.html",
+      "uiSnippets/ui/rainbow-button-longer-hue-animation-composition/src/script.js",
+      "uiSnippets/ui/rainbow-button-longer-hue-animation-composition/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:react-dailyui003landing-page",
+    "kind": "ui",
+    "name": "react-dailyui003landing-page",
+    "title": "React DailyUI - 003 - Landing Page",
+    "path": "uiSnippets/ui/react-dailyui003landing-page",
+    "source": "https://codepen.io/studiojvla/pen/zBQrWo",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/react-dailyui003landing-page/dist/index.html",
+      "uiSnippets/ui/react-dailyui003landing-page/dist/script.js",
+      "uiSnippets/ui/react-dailyui003landing-page/dist/style.css",
+      "uiSnippets/ui/react-dailyui003landing-page/README.md",
+      "uiSnippets/ui/react-dailyui003landing-page/src/index.html",
+      "uiSnippets/ui/react-dailyui003landing-page/src/script.js",
+      "uiSnippets/ui/react-dailyui003landing-page/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:resizable-slide-panels",
+    "kind": "ui",
+    "name": "resizable-slide-panels",
+    "title": "resizable slide panels 🤙",
+    "path": "uiSnippets/ui/resizable-slide-panels",
+    "source": "https://codepen.io/jh3y/pen/NPxxawM",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/resizable-slide-panels/dist/index.html",
+      "uiSnippets/ui/resizable-slide-panels/dist/script.js",
+      "uiSnippets/ui/resizable-slide-panels/dist/style.css",
+      "uiSnippets/ui/resizable-slide-panels/README.md",
+      "uiSnippets/ui/resizable-slide-panels/src/index.html",
+      "uiSnippets/ui/resizable-slide-panels/src/script.js",
+      "uiSnippets/ui/resizable-slide-panels/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:responsive-youtube-video-background",
+    "kind": "ui",
+    "name": "responsive-youtube-video-background",
+    "title": "Responsive YouTube video background",
+    "path": "uiSnippets/ui/responsive-youtube-video-background",
+    "source": "https://codepen.io/ccrch/pen/GgPLVW",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/responsive-youtube-video-background/dist/index.html",
+      "uiSnippets/ui/responsive-youtube-video-background/dist/script.js",
+      "uiSnippets/ui/responsive-youtube-video-background/dist/style.css",
+      "uiSnippets/ui/responsive-youtube-video-background/README.md",
+      "uiSnippets/ui/responsive-youtube-video-background/src/index.html",
+      "uiSnippets/ui/responsive-youtube-video-background/src/script.js",
+      "uiSnippets/ui/responsive-youtube-video-background/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:reveal-loader",
+    "kind": "ui",
+    "name": "reveal-loader",
+    "title": "Reveal Loader",
+    "path": "uiSnippets/ui/reveal-loader",
+    "source": "https://codepen.io/sumit011/pen/MYbeabm",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/reveal-loader/dist/index.html",
+      "uiSnippets/ui/reveal-loader/dist/style.css",
+      "uiSnippets/ui/reveal-loader/README.md",
+      "uiSnippets/ui/reveal-loader/src/index.html",
+      "uiSnippets/ui/reveal-loader/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:rotating-links-buttons-with-text-placed-on-a-circular-path",
+    "kind": "ui",
+    "name": "rotating-links-buttons-with-text-placed-on-a-circular-path",
+    "title": "Rotating links/buttons with text placed on a circular path",
+    "path": "uiSnippets/ui/rotating-links-buttons-with-text-placed-on-a-circular-path",
+    "source": "https://codepen.io/natszafraniec/pen/eYMPEaM",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/rotating-links-buttons-with-text-placed-on-a-circular-path/dist/index.html",
+      "uiSnippets/ui/rotating-links-buttons-with-text-placed-on-a-circular-path/dist/style.css",
+      "uiSnippets/ui/rotating-links-buttons-with-text-placed-on-a-circular-path/README.md",
+      "uiSnippets/ui/rotating-links-buttons-with-text-placed-on-a-circular-path/src/index.html",
+      "uiSnippets/ui/rotating-links-buttons-with-text-placed-on-a-circular-path/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:scroll-driven-layouts-w-shape-outside",
+    "kind": "ui",
+    "name": "scroll-driven-layouts-w-shape-outside",
+    "title": "Scroll-Driven Layouts w/ shape-outside 🎈",
+    "path": "uiSnippets/ui/scroll-driven-layouts-w-shape-outside",
+    "source": "https://codepen.io/jh3y/pen/MWRpOva",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/scroll-driven-layouts-w-shape-outside/dist/index.html",
+      "uiSnippets/ui/scroll-driven-layouts-w-shape-outside/dist/script.js",
+      "uiSnippets/ui/scroll-driven-layouts-w-shape-outside/dist/style.css",
+      "uiSnippets/ui/scroll-driven-layouts-w-shape-outside/README.md",
+      "uiSnippets/ui/scroll-driven-layouts-w-shape-outside/src/index.html",
+      "uiSnippets/ui/scroll-driven-layouts-w-shape-outside/src/script.js",
+      "uiSnippets/ui/scroll-driven-layouts-w-shape-outside/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:section-color-crossfade-with-opacity-sda",
+    "kind": "ui",
+    "name": "section-color-crossfade-with-opacity-sda",
+    "title": "section color crossfade with opacity + SDA",
+    "path": "uiSnippets/ui/section-color-crossfade-with-opacity-sda",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a10c28-ad7b-7b25-8f78-364cdaab683c",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/section-color-crossfade-with-opacity-sda/dist/index.html",
+      "uiSnippets/ui/section-color-crossfade-with-opacity-sda/dist/script.js",
+      "uiSnippets/ui/section-color-crossfade-with-opacity-sda/dist/style.css",
+      "uiSnippets/ui/section-color-crossfade-with-opacity-sda/README.md",
+      "uiSnippets/ui/section-color-crossfade-with-opacity-sda/src/.codepen/pen.config.json",
+      "uiSnippets/ui/section-color-crossfade-with-opacity-sda/src/index.html",
+      "uiSnippets/ui/section-color-crossfade-with-opacity-sda/src/script.js",
+      "uiSnippets/ui/section-color-crossfade-with-opacity-sda/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:share-widget",
+    "kind": "ui",
+    "name": "share-widget",
+    "title": "Share Widget",
+    "path": "uiSnippets/ui/share-widget",
+    "source": "https://codepen.io/quinlo/pen/NWdMGmq",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/share-widget/dist/index.html",
+      "uiSnippets/ui/share-widget/dist/script.js",
+      "uiSnippets/ui/share-widget/dist/style.css",
+      "uiSnippets/ui/share-widget/README.md",
+      "uiSnippets/ui/share-widget/src/index.html",
+      "uiSnippets/ui/share-widget/src/script.js",
+      "uiSnippets/ui/share-widget/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:simple-404-page",
+    "kind": "ui",
+    "name": "simple-404-page",
+    "title": "Simple 404 Page",
+    "path": "uiSnippets/ui/simple-404-page",
+    "source": "https://codepen.io/akashrajendra/pen/JKKRvQ",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/simple-404-page/dist/index.html",
+      "uiSnippets/ui/simple-404-page/dist/script.js",
+      "uiSnippets/ui/simple-404-page/dist/style.css",
+      "uiSnippets/ui/simple-404-page/README.md",
+      "uiSnippets/ui/simple-404-page/src/index.html",
+      "uiSnippets/ui/simple-404-page/src/script.js",
+      "uiSnippets/ui/simple-404-page/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:simple-css-waves-mobile-full-width",
+    "kind": "ui",
+    "name": "simple-css-waves-mobile-full-width",
+    "title": "Simple CSS Waves | Mobile & Full width",
+    "path": "uiSnippets/ui/simple-css-waves-mobile-full-width",
+    "source": "https://codepen.io/goodkatz/pen/LYPGxQz",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/simple-css-waves-mobile-full-width/dist/index.html",
+      "uiSnippets/ui/simple-css-waves-mobile-full-width/dist/style.css",
+      "uiSnippets/ui/simple-css-waves-mobile-full-width/README.md",
+      "uiSnippets/ui/simple-css-waves-mobile-full-width/src/index.html",
+      "uiSnippets/ui/simple-css-waves-mobile-full-width/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:slicecraft_material_pattern_pie_chart_studio",
+    "kind": "ui",
+    "name": "slicecraft_material_pattern_pie_chart_studio",
+    "title": "slicecraft_material_pattern_pie_chart_studio",
+    "path": "uiSnippets/ui/slicecraft_material_pattern_pie_chart_studio",
+    "source": "https://www.unsection.com/blocks",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/slicecraft_material_pattern_pie_chart_studio/dist/index.html",
+      "uiSnippets/ui/slicecraft_material_pattern_pie_chart_studio/README.md"
+    ]
+  },
+  {
+    "id": "snippet:ui:social-media-icons-with-popups-html-pure-css-only",
+    "kind": "ui",
+    "name": "social-media-icons-with-popups-html-pure-css-only",
+    "title": "Social Media Icons with Popups (HTML + Pure  CSS Only)",
+    "path": "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only",
+    "source": "https://codepen.io/abdelrhmansaid/pen/OJRNOpQ",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only/dist/index.html",
+      "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only/dist/script.js",
+      "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only/dist/style.css",
+      "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only/README.md",
+      "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only/src/index.html",
+      "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only/src/script.js",
+      "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:sticky-window-scroller-w-3d-view",
+    "kind": "ui",
+    "name": "sticky-window-scroller-w-3d-view",
+    "title": "sticky window scroller w/ 3D view 🧑‍🍳",
+    "path": "uiSnippets/ui/sticky-window-scroller-w-3d-view",
+    "source": "https://codepen.io/jh3y/pen/bNpjYar",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/sticky-window-scroller-w-3d-view/dist/index.html",
+      "uiSnippets/ui/sticky-window-scroller-w-3d-view/dist/script.js",
+      "uiSnippets/ui/sticky-window-scroller-w-3d-view/dist/style.css",
+      "uiSnippets/ui/sticky-window-scroller-w-3d-view/README.md",
+      "uiSnippets/ui/sticky-window-scroller-w-3d-view/src/index.html",
+      "uiSnippets/ui/sticky-window-scroller-w-3d-view/src/script.js",
+      "uiSnippets/ui/sticky-window-scroller-w-3d-view/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:stripe-landing-page-with-css-grid",
+    "kind": "ui",
+    "name": "stripe-landing-page-with-css-grid",
+    "title": "Stripe Landing Page with CSS Grid",
+    "path": "uiSnippets/ui/stripe-landing-page-with-css-grid",
+    "source": "https://codepen.io/deadcoder0904/pen/MrLBwG",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/stripe-landing-page-with-css-grid/dist/index.html",
+      "uiSnippets/ui/stripe-landing-page-with-css-grid/dist/style.css",
+      "uiSnippets/ui/stripe-landing-page-with-css-grid/README.md",
+      "uiSnippets/ui/stripe-landing-page-with-css-grid/src/index.html",
+      "uiSnippets/ui/stripe-landing-page-with-css-grid/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:stripe-s-testimonial-widget-in-tailwind-css",
+    "kind": "ui",
+    "name": "stripe-s-testimonial-widget-in-tailwind-css",
+    "title": "Stripe's Testimonial Widget in Tailwind CSS",
+    "path": "uiSnippets/ui/stripe-s-testimonial-widget-in-tailwind-css",
+    "source": "https://codepen.io/adamwathan/pen/QWLEJGr",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/stripe-s-testimonial-widget-in-tailwind-css/dist/index.html",
+      "uiSnippets/ui/stripe-s-testimonial-widget-in-tailwind-css/README.md",
+      "uiSnippets/ui/stripe-s-testimonial-widget-in-tailwind-css/src/index.html"
+    ]
+  },
+  {
+    "id": "snippet:ui:sunrise-to-starry-night",
+    "kind": "ui",
+    "name": "sunrise-to-starry-night",
+    "title": "Sunrise to Starry Night",
+    "path": "uiSnippets/ui/sunrise-to-starry-night",
+    "source": "https://codepen.io/-ljf/pen/VYbNzvV",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/sunrise-to-starry-night/dist/index.html",
+      "uiSnippets/ui/sunrise-to-starry-night/dist/style.css",
+      "uiSnippets/ui/sunrise-to-starry-night/README.md",
+      "uiSnippets/ui/sunrise-to-starry-night/src/index.html",
+      "uiSnippets/ui/sunrise-to-starry-night/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties",
+    "kind": "ui",
+    "name": "svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties",
+    "title": "SVG Menu Toggle Button with linear(), stroke-box, and individual transform properties 🚀",
+    "path": "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties",
+    "source": "https://codepen.io/jh3y/pen/poGJowE",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties/dist/index.html",
+      "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties/dist/script.js",
+      "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties/dist/style.css",
+      "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties/README.md",
+      "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties/src/index.html",
+      "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties/src/script.js",
+      "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:swatch-hover-w-css-gsap",
+    "kind": "ui",
+    "name": "swatch-hover-w-css-gsap",
+    "title": "Swatch Hover w/ CSS + GSAP",
+    "path": "uiSnippets/ui/swatch-hover-w-css-gsap",
+    "source": "https://codepen.io/jh3y/pen/mybQbMW",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/swatch-hover-w-css-gsap/dist/index.html",
+      "uiSnippets/ui/swatch-hover-w-css-gsap/dist/script.js",
+      "uiSnippets/ui/swatch-hover-w-css-gsap/dist/style.css",
+      "uiSnippets/ui/swatch-hover-w-css-gsap/README.md",
+      "uiSnippets/ui/swatch-hover-w-css-gsap/src/index.html",
+      "uiSnippets/ui/swatch-hover-w-css-gsap/src/script.js",
+      "uiSnippets/ui/swatch-hover-w-css-gsap/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:tab-bar-navigation",
+    "kind": "ui",
+    "name": "tab-bar-navigation",
+    "title": "Tab Bar Navigation",
+    "path": "uiSnippets/ui/tab-bar-navigation",
+    "source": "https://codepen.io/borntofrappe/pen/qwqPwq",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/tab-bar-navigation/dist/index.html",
+      "uiSnippets/ui/tab-bar-navigation/dist/script.js",
+      "uiSnippets/ui/tab-bar-navigation/dist/style.css",
+      "uiSnippets/ui/tab-bar-navigation/README.md",
+      "uiSnippets/ui/tab-bar-navigation/src/index.html",
+      "uiSnippets/ui/tab-bar-navigation/src/script.js",
+      "uiSnippets/ui/tab-bar-navigation/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:text-intro-animation",
+    "kind": "ui",
+    "name": "text-intro-animation",
+    "title": "Text intro animation",
+    "path": "uiSnippets/ui/text-intro-animation",
+    "source": "https://codepen.io/natszafraniec/pen/poeMNMM",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/text-intro-animation/dist/index.html",
+      "uiSnippets/ui/text-intro-animation/dist/script.js",
+      "uiSnippets/ui/text-intro-animation/dist/style.css",
+      "uiSnippets/ui/text-intro-animation/README.md",
+      "uiSnippets/ui/text-intro-animation/src/index.html",
+      "uiSnippets/ui/text-intro-animation/src/script.js",
+      "uiSnippets/ui/text-intro-animation/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:trail-magnet-effect",
+    "kind": "ui",
+    "name": "trail-magnet-effect",
+    "title": "Trail magnet effect",
+    "path": "uiSnippets/ui/trail-magnet-effect",
+    "source": "https://codepen.io/editor/nicholasxdavis/pen/01a173eb-214a-7ede-8435-aba0a2e5918d",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/trail-magnet-effect/dist/index.html",
+      "uiSnippets/ui/trail-magnet-effect/dist/script.js",
+      "uiSnippets/ui/trail-magnet-effect/dist/style.css",
+      "uiSnippets/ui/trail-magnet-effect/README.md",
+      "uiSnippets/ui/trail-magnet-effect/src/.codepen/pen.config.json",
+      "uiSnippets/ui/trail-magnet-effect/src/index.html",
+      "uiSnippets/ui/trail-magnet-effect/src/script.js",
+      "uiSnippets/ui/trail-magnet-effect/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:travel",
+    "kind": "ui",
+    "name": "travel",
+    "title": "Travel",
+    "path": "uiSnippets/ui/travel",
+    "source": "https://codepen.io/kathykato/pen/MqYVOq",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/travel/dist/index.html",
+      "uiSnippets/ui/travel/dist/script.js",
+      "uiSnippets/ui/travel/dist/style.css",
+      "uiSnippets/ui/travel/README.md",
+      "uiSnippets/ui/travel/src/index.html",
+      "uiSnippets/ui/travel/src/script.js",
+      "uiSnippets/ui/travel/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:ui:untitled",
+    "kind": "ui",
+    "name": "untitled",
+    "title": "Untitled",
+    "path": "uiSnippets/ui/untitled",
+    "source": "https://codepen.io/jh3y/pen/RNGbwWG",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/untitled/dist/index.html",
+      "uiSnippets/ui/untitled/dist/script.js",
+      "uiSnippets/ui/untitled/dist/style.css",
+      "uiSnippets/ui/untitled/README.md",
+      "uiSnippets/ui/untitled/src/index.html",
+      "uiSnippets/ui/untitled/src/script.js",
+      "uiSnippets/ui/untitled/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:waapi-looping",
+    "kind": "ui",
+    "name": "waapi-looping",
+    "title": "WAAPI Looping",
+    "path": "uiSnippets/ui/waapi-looping",
+    "source": "https://codepen.io/jh3y/pen/EaxJwZr",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/waapi-looping/dist/index.html",
+      "uiSnippets/ui/waapi-looping/dist/script.js",
+      "uiSnippets/ui/waapi-looping/dist/style.css",
+      "uiSnippets/ui/waapi-looping/README.md",
+      "uiSnippets/ui/waapi-looping/src/index.html",
+      "uiSnippets/ui/waapi-looping/src/script.js",
+      "uiSnippets/ui/waapi-looping/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:webkit-animated-text-shadow-pattern",
+    "kind": "ui",
+    "name": "webkit-animated-text-shadow-pattern",
+    "title": "[webkit] Animated \"text-shadow\" pattern",
+    "path": "uiSnippets/ui/webkit-animated-text-shadow-pattern",
+    "source": "https://codepen.io/carpenumidium/pen/nVgdez",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/webkit-animated-text-shadow-pattern/dist/index.html",
+      "uiSnippets/ui/webkit-animated-text-shadow-pattern/dist/style.css",
+      "uiSnippets/ui/webkit-animated-text-shadow-pattern/README.md",
+      "uiSnippets/ui/webkit-animated-text-shadow-pattern/src/index.html",
+      "uiSnippets/ui/webkit-animated-text-shadow-pattern/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:ui:you-can-scroll",
+    "kind": "ui",
+    "name": "you-can-scroll",
+    "title": "you can scroll.",
+    "path": "uiSnippets/ui/you-can-scroll",
+    "source": "https://codepen.io/jh3y/pen/MYgaaem",
+    "hasDist": true,
+    "files": [
+      "uiSnippets/ui/you-can-scroll/dist/index.html",
+      "uiSnippets/ui/you-can-scroll/dist/script.js",
+      "uiSnippets/ui/you-can-scroll/dist/style.css",
+      "uiSnippets/ui/you-can-scroll/README.md",
+      "uiSnippets/ui/you-can-scroll/src/index.html",
+      "uiSnippets/ui/you-can-scroll/src/script.js",
+      "uiSnippets/ui/you-can-scroll/src/style.css"
+    ]
+  }
+]

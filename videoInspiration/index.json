@@ -1,0 +1,235 @@
+[
+  {
+    "id": "benkaluza-matchcut",
+    "file": "benkaluza-matchcut.mp4",
+    "source": "https://www.instagram.com/reel/Dg-kbK-tfoJ/",
+    "duration": 28.001814,
+    "width": 1080,
+    "height": 1080,
+    "fps": "25/1",
+    "sheet": "videoInspiration/refs/benkaluza-matchcut/sheet.jpg",
+    "frames": "videoInspiration/refs/benkaluza-matchcut/frames",
+    "notes": "videoInspiration/refs/benkaluza-matchcut/notes.md",
+    "kind": "match-cut",
+    "title": "Ben Kaluza archive match cut",
+    "summary": "The linked reference reel. Same language as match-cut-reel: public archive stills, circular anchors, fast cuts, title and archive credit.",
+    "steal": [
+      "Public archive sources",
+      "Locked center",
+      "Short holds"
+    ],
+    "reject": [
+      "Copying the exact image sequence"
+    ]
+  },
+  {
+    "id": "grok-bot-launch",
+    "file": "grok-bot-launch.mp4",
+    "source": "local library",
+    "duration": 79.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "sheet": "videoInspiration/refs/grok-bot-launch/sheet.jpg",
+    "frames": "videoInspiration/refs/grok-bot-launch/frames",
+    "notes": "videoInspiration/refs/grok-bot-launch/notes.md",
+    "kind": "launch",
+    "title": "Grok Bot product launch",
+    "summary": "Product film with real UI, chat, research cards, and people using the product. Mix of interface and live footage.",
+    "steal": [
+      "Show the product doing the job",
+      "Cut from UI to the person using it"
+    ],
+    "reject": [
+      "Stock montage with no product"
+    ]
+  },
+  {
+    "id": "match-cut-reel",
+    "file": "match-cut-reel.mp4",
+    "source": "local library",
+    "duration": 28.116508,
+    "width": 720,
+    "height": 720,
+    "fps": "25/1",
+    "sheet": "videoInspiration/refs/match-cut-reel/sheet.jpg",
+    "frames": "videoInspiration/refs/match-cut-reel/frames",
+    "notes": "videoInspiration/refs/match-cut-reel/notes.md",
+    "kind": "match-cut",
+    "title": "Finished archive match-cut reel",
+    "summary": "Square film. Title card, then rapid cuts between public-archive images whose circular subjects stay locked in the center: eye, sun, plate, clock, moon, rose window, dome, Girl with a Pearl Earring.",
+    "steal": [
+      "Keep one anchor shape in the same place and scale",
+      "Cut on the subject, not on a transition effect",
+      "Use public archive stills"
+    ],
+    "reject": [
+      "Random collage",
+      "Unaligned subjects",
+      "Decorative transitions between stills"
+    ]
+  },
+  {
+    "id": "match-cut-workflow-eyes",
+    "file": "match-cut-workflow-eyes.mp4",
+    "source": "local library",
+    "duration": 34.455556,
+    "width": 720,
+    "height": 1280,
+    "fps": "30/1",
+    "sheet": "videoInspiration/refs/match-cut-workflow-eyes/sheet.jpg",
+    "frames": "videoInspiration/refs/match-cut-workflow-eyes/frames",
+    "notes": "videoInspiration/refs/match-cut-workflow-eyes/notes.md",
+    "kind": "match-cut-workflow",
+    "title": "Match-cut workflow: eyes to circles",
+    "summary": "Screen recording of an agent finding archive images. Starts on Girl with a Pearl Earring, then cat eyes, butterfly markings, eclipse. Later sequence uses sun, pizza, plate, Muybridge horse, Hokusai wave, moon.",
+    "steal": [
+      "Search by subject",
+      "Inspect candidates side by side",
+      "Push in on the shared marking"
+    ],
+    "reject": [
+      "Using the chat UI as the film",
+      "Leaving subjects unaligned"
+    ]
+  },
+  {
+    "id": "match-cut-workflow-pearl",
+    "file": "match-cut-workflow-pearl.mp4",
+    "source": "local library",
+    "duration": 136.507256,
+    "width": 720,
+    "height": 1280,
+    "fps": "30/1",
+    "sheet": "videoInspiration/refs/match-cut-workflow-pearl/sheet.jpg",
+    "frames": "videoInspiration/refs/match-cut-workflow-pearl/frames",
+    "notes": "videoInspiration/refs/match-cut-workflow-pearl/notes.md",
+    "kind": "match-cut-workflow",
+    "title": "Match-cut workflow: pearl portrait chain",
+    "summary": "Longer pass through the same method: portrait, iris, citrus slice, sun, moon, archive search, then back to the portrait.",
+    "steal": [
+      "A chain can change subject family if the shape still matches",
+      "Return to the opening image to close the loop"
+    ],
+    "reject": [
+      "Holding one still too long",
+      "Letting the subject drift"
+    ]
+  },
+  {
+    "id": "match-cut-workflow-search",
+    "file": "match-cut-workflow-search.mp4",
+    "source": "local library",
+    "duration": 107.157234,
+    "width": 720,
+    "height": 1280,
+    "fps": "30/1",
+    "sheet": "videoInspiration/refs/match-cut-workflow-search/sheet.jpg",
+    "frames": "videoInspiration/refs/match-cut-workflow-search/frames",
+    "notes": "videoInspiration/refs/match-cut-workflow-search/notes.md",
+    "kind": "match-cut-workflow",
+    "title": "Match-cut workflow: archive search",
+    "summary": "Agent searches public archives for clocks, horses, plates, and circular motifs, then checks whether the subject can sit on the same center.",
+    "steal": [
+      "Query the archive with the subject name",
+      "Reject images where the subject is tiny or off-center"
+    ],
+    "reject": [
+      "Downloading a pile of images with no alignment check"
+    ]
+  },
+  {
+    "id": "motto-player",
+    "file": "motto-player.mp4",
+    "source": "local library",
+    "duration": 15,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "sheet": "videoInspiration/refs/motto-player/sheet.jpg",
+    "frames": "videoInspiration/refs/motto-player/frames",
+    "notes": "videoInspiration/refs/motto-player/notes.md",
+    "kind": "player",
+    "title": "Motto player capture",
+    "summary": "Dark player UI with a square artwork and transport controls. Useful as a media-player reference, not as a launch film.",
+    "steal": [
+      "Artwork stays the subject",
+      "Controls stay quiet"
+    ],
+    "reject": [
+      "Using this dark player chrome as the default Picasso look"
+    ]
+  },
+  {
+    "id": "muse-launch",
+    "file": "muse-launch.mp4",
+    "source": "local library",
+    "duration": 82.56,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "sheet": "videoInspiration/refs/muse-launch/sheet.jpg",
+    "frames": "videoInspiration/refs/muse-launch/frames",
+    "notes": "videoInspiration/refs/muse-launch/notes.md",
+    "kind": "launch",
+    "title": "Muse product launch",
+    "summary": "Longer product film. Soft white field, large type, real chat and calendar UI, phone mock, one claim at a time.",
+    "steal": [
+      "Readable type",
+      "Real interface",
+      "Quiet backgrounds"
+    ],
+    "reject": [
+      "Crowded frames",
+      "Hype copy"
+    ]
+  },
+  {
+    "id": "shipper-claude-gtm",
+    "file": "shipper-claude-gtm.mp4",
+    "source": "https://x.com/shipper_now/status/2118284136456847380",
+    "duration": 22.933333,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "sheet": "videoInspiration/refs/shipper-claude-gtm/sheet.jpg",
+    "frames": "videoInspiration/refs/shipper-claude-gtm/frames",
+    "notes": "videoInspiration/refs/shipper-claude-gtm/notes.md",
+    "kind": "launch",
+    "title": "Shipper Claude for GTM launch",
+    "summary": "23 second landscape launch. Soft type intro, product UI, map, chat, confetti, one offer. Clean, fast, store-ready.",
+    "steal": [
+      "One idea per beat",
+      "Real product UI",
+      "Short kinetic type",
+      "Light field"
+    ],
+    "reject": [
+      "Fake dashboards",
+      "Long logo holds",
+      "Random 3D"
+    ]
+  },
+  {
+    "id": "shipper-launch-short",
+    "file": "shipper-launch-short.mp4",
+    "source": "local library",
+    "duration": 22.933333,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "sheet": "videoInspiration/refs/shipper-launch-short/sheet.jpg",
+    "frames": "videoInspiration/refs/shipper-launch-short/frames",
+    "notes": "videoInspiration/refs/shipper-launch-short/notes.md",
+    "kind": "launch",
+    "title": "Shipper short launch",
+    "summary": "Same launch language as the GTM film: introducing line, product surfaces, map, chat, giveaway beat.",
+    "steal": [
+      "Type then product",
+      "UI as proof"
+    ],
+    "reject": [
+      "Decoration without a product beat"
+    ]
+  }
+]

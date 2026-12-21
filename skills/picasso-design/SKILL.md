@@ -1,0 +1,48 @@
+---
+name: picasso-design
+description: >-
+  Find and retrieve shared Picasso design assets from picassoDesign.
+  Use when an agent needs UI references, snippets, fonts, icons, textures,
+  design knowledge, or platform size specs, or when the user mentions
+  picassoDesign, design library, inspiration, or asset lookup.
+---
+
+# Picasso Design
+
+Use this skill to find resources. Use picassoTaste to decide how a page should look and how to build it.
+
+## Resolve
+
+```bash
+node scripts/design.mjs doctor
+node scripts/design.mjs root
+```
+
+If that fails, set `PICASSO_DESIGN` to the `picassoDesign` folder.
+
+## Search, then open a few files
+
+```bash
+node scripts/design.mjs index
+node scripts/design.mjs search "saas hero" --kind inspiration --limit 6
+node scripts/design.mjs search "toggle" --kind ui --limit 6
+node scripts/design.mjs search "whoosh" --kind sfx --limit 6
+node scripts/design.mjs font manrope
+node scripts/design.mjs spec play
+```
+
+Open 2 or 3 results. Do not read the entire catalog into context.
+
+## Retrieve
+
+```bash
+node scripts/design.mjs get inspiration/ui/food/farmish/farmish.webp
+```
+
+Copy files into the project scratch or app folder. Do not edit the library.
+
+## Read next
+
+- Library map: `README.md`
+- Knowledge notes: `knowledge/README.md`
+- Platform sizes: `specs/README.md`

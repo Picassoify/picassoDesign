@@ -1,0 +1,38 @@
+{
+  "platform": "Apple App Store",
+  "verified": "2026-12-20",
+  "sources": [
+    "https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications"
+  ],
+  "notes": "At least one screenshot is required. Up to 10 per device size. JPEG or PNG. No alpha. If UI is consistent, upload the highest required resolution and App Store Connect can scale down.",
+  "assets": [
+    {
+      "type": "iPhone screenshot, Dynamic Island medium",
+      "required": true,
+      "sizes": ["1179x2556", "1206x2622", "2556x1179", "2622x1206"]
+    },
+    {
+      "type": "iPhone screenshot, Dynamic Island large",
+      "sizes": ["1260x2736", "1290x2796", "1320x2868", "2736x1260", "2796x1290", "2868x1320"]
+    },
+    {
+      "type": "iPad 13-inch screenshot",
+      "requiredIfIPad": true,
+      "sizes": ["2064x2752", "2048x2732", "2752x2064", "2732x2048"]
+    },
+    {
+      "type": "Mac screenshot",
+      "requiredIfMac": true,
+      "sizes": ["1280x800", "1440x900", "2560x1600", "2880x1800"],
+      "aspectRatio": "16:10"
+    },
+    {
+      "type": "Apple TV screenshot",
+      "sizes": ["1920x1080", "3840x2160"]
+    },
+    {
+      "type": "Apple Vision Pro screenshot",
+      "size": "3840x2160"
+    }
+  ]
+}

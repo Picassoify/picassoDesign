@@ -1,0 +1,25 @@
+{
+  "id": "match-cut-reel",
+  "file": "match-cut-reel.mp4",
+  "source": "local library",
+  "duration": 28.116508,
+  "width": 720,
+  "height": 720,
+  "fps": "25/1",
+  "sheet": "videoInspiration/refs/match-cut-reel/sheet.jpg",
+  "frames": "videoInspiration/refs/match-cut-reel/frames",
+  "notes": "videoInspiration/refs/match-cut-reel/notes.md",
+  "kind": "match-cut",
+  "title": "Finished archive match-cut reel",
+  "summary": "Square film. Title card, then rapid cuts between public-archive images whose circular subjects stay locked in the center: eye, sun, plate, clock, moon, rose window, dome, Girl with a Pearl Earring.",
+  "steal": [
+    "Keep one anchor shape in the same place and scale",
+    "Cut on the subject, not on a transition effect",
+    "Use public archive stills"
+  ],
+  "reject": [
+    "Random collage",
+    "Unaligned subjects",
+    "Decorative transitions between stills"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "match-cut-workflow-pearl",
+  "file": "match-cut-workflow-pearl.mp4",
+  "source": "local library",
+  "duration": 136.507256,
+  "width": 720,
+  "height": 1280,
+  "fps": "30/1",
+  "sheet": "videoInspiration/refs/match-cut-workflow-pearl/sheet.jpg",
+  "frames": "videoInspiration/refs/match-cut-workflow-pearl/frames",
+  "notes": "videoInspiration/refs/match-cut-workflow-pearl/notes.md",
+  "kind": "match-cut-workflow",
+  "title": "Match-cut workflow: pearl portrait chain",
+  "summary": "Longer pass through the same method: portrait, iris, citrus slice, sun, moon, archive search, then back to the portrait.",
+  "steal": [
+    "A chain can change subject family if the shape still matches",
+    "Return to the opening image to close the loop"
+  ],
+  "reject": [
+    "Holding one still too long",
+    "Letting the subject drift"
+  ]
+}

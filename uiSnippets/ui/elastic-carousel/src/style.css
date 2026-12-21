@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+
+:root {
+  --bg: #000000;
+  --text-primary: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.55);
+  --card-w: clamp(190px, 16vw, 280px);
+  --card-h: clamp(280px, 21vh, 420px);
+  --title-gap: clamp(50px, 6vh, 72px);
+  --counter-gap: clamp(36px, 4.5vh, 56px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.svg-filters {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.carousel-app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Header & Smooth Masked Title */
+.carousel-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: var(--title-gap);
+  z-index: 2;
+}
+
+.title-mask {
+  position: relative;
+  height: clamp(2.6rem, 5vw, 3.6rem);
+  width: min(92vw, 720px);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
+}
+
+.title-item {
+  position: absolute;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  white-space: nowrap;
+  will-change: transform, opacity, filter;
+}
+
+/* Carousel Viewport & Track */
+.carousel-viewport {
+  position: relative;
+  width: 100%;
+  height: var(--card-h);
+  flex-shrink: 0;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+}
+
+.carousel-viewport.is-intro {
+  cursor: default;
+  pointer-events: none;
+}
+
+.carousel-viewport.is-dragging {
+  cursor: grabbing;
+}
+
+.carousel-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  will-change: filter;
+}
+
+.carousel-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--card-w);
+  height: var(--card-h);
+  overflow: hidden;
+  background: #111;
+  transform-origin: center center;
+  will-change: transform, opacity;
+  cursor: pointer;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+  -webkit-user-drag: none;
+  will-change: transform;
+}
+
+/* Footer & Smooth Counter */
+.carousel-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: var(--counter-gap);
+  z-index: 2;
+  opacity: 0;
+}
+
+.counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 1rem;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+.counter-current-mask {
+  position: relative;
+  display: inline-block;
+  width: 2.2ch;
+  height: 1.4em;
+  overflow: hidden;
+  text-align: right;
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
+}
+
+.counter-digit {
+  position: absolute;
+  right: 0;
+  top: 0;
+  line-height: 1.4em;
+  will-change: transform, opacity, filter;
+}

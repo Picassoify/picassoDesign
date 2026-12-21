@@ -1,0 +1,22 @@
+{
+  "id": "grok-bot-launch",
+  "file": "grok-bot-launch.mp4",
+  "source": "local library",
+  "duration": 79.1,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "sheet": "videoInspiration/refs/grok-bot-launch/sheet.jpg",
+  "frames": "videoInspiration/refs/grok-bot-launch/frames",
+  "notes": "videoInspiration/refs/grok-bot-launch/notes.md",
+  "kind": "launch",
+  "title": "Grok Bot product launch",
+  "summary": "Product film with real UI, chat, research cards, and people using the product. Mix of interface and live footage.",
+  "steal": [
+    "Show the product doing the job",
+    "Cut from UI to the person using it"
+  ],
+  "reject": [
+    "Stock montage with no product"
+  ]
+}

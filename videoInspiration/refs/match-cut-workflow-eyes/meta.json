@@ -1,0 +1,24 @@
+{
+  "id": "match-cut-workflow-eyes",
+  "file": "match-cut-workflow-eyes.mp4",
+  "source": "local library",
+  "duration": 34.455556,
+  "width": 720,
+  "height": 1280,
+  "fps": "30/1",
+  "sheet": "videoInspiration/refs/match-cut-workflow-eyes/sheet.jpg",
+  "frames": "videoInspiration/refs/match-cut-workflow-eyes/frames",
+  "notes": "videoInspiration/refs/match-cut-workflow-eyes/notes.md",
+  "kind": "match-cut-workflow",
+  "title": "Match-cut workflow: eyes to circles",
+  "summary": "Screen recording of an agent finding archive images. Starts on Girl with a Pearl Earring, then cat eyes, butterfly markings, eclipse. Later sequence uses sun, pizza, plate, Muybridge horse, Hokusai wave, moon.",
+  "steal": [
+    "Search by subject",
+    "Inspect candidates side by side",
+    "Push in on the shared marking"
+  ],
+  "reject": [
+    "Using the chat UI as the film",
+    "Leaving subjects unaligned"
+  ]
+}

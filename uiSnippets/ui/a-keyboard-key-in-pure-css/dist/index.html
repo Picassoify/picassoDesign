@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>A keyboard key in pure CSS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <main>
+<h1>A keyboard key in pure CSS</h1>
+<p>One <code>&lt;kbd&gt;</code> tag and one CSS rule. No images and no JavaScript.</p>
+
+<div class="hero"><kbd>K</kbd></div>
+
+<h2>One variable for the color</h2>
+<p>Each color sets <code>--face</code> only. The border, the gradient, and the text color come from it.</p>
+<fieldset class="faces">
+  <label title="Dark">
+    <input type="radio" name="face" value="#2f3136" checked>
+    <span class="swatch" style="background: #2f3136"></span>
+    <span class="hidden">Dark</span>
+  </label>
+  <label title="White">
+    <input type="radio" name="face" value="#eff2f8">
+    <span class="swatch" style="background: #eff2f8"></span>
+    <span class="hidden">White</span>
+  </label>
+  <label title="Yellow">
+    <input type="radio" name="face" value="#f7d22a">
+    <span class="swatch" style="background: #f7d22a"></span>
+    <span class="hidden">Yellow</span>
+  </label>
+  <label title="Green">
+    <input type="radio" name="face" value="#3fc168">
+    <span class="swatch" style="background: #3fc168"></span>
+    <span class="hidden">Green</span>
+  </label>
+  <label title="Red">
+    <input type="radio" name="face" value="#d73337">
+    <span class="swatch" style="background: #d73337"></span>
+    <span class="hidden">Red</span>
+  </label>
+  <label title="Blue">
+    <input type="radio" name="face" value="#0057a5">
+    <span class="swatch" style="background: #0057a5"></span>
+    <span class="hidden">Blue</span>
+  </label>
+</fieldset>
+
+<h2>In a sentence</h2>
+<p class="text">Press <kbd>K</kbd> to search, <kbd>Shift</kbd> <kbd>K</kbd> to filter, or <kbd>Esc</kbd> to close.</p>
+
+<h2>At any text size</h2>
+<div class="sizes">
+  <span style="font-size: 12px"><kbd>K</kbd></span><small>12px</small>
+  <span style="font-size: 16px"><kbd>K</kbd></span><small>16px</small>
+  <span style="font-size: 24px"><kbd>K</kbd></span><small>24px</small>
+  <span style="font-size: 48px"><kbd>K</kbd></span><small>48px</small>
+  <span style="font-size: 96px"><kbd>K</kbd></span><small>96px</small>
+</div>
+
+<h2>The CSS</h2>
+<p>The CSS panel has the whole code of the key. Edit it, and the keys change. With the first color selected, the keys take the <code>--face</code> of the code.</p>
+<p>The colors need relative color syntax: Chrome 122, Safari 18, Firefox 128, or later. <code>contrast-color()</code> needs Chrome 147, Safari 26, or Firefox 146. Older browsers take the fallback at the end of the code.</p>
+</main>
+
+<!-- The styles of this page. The CSS of the key is in the CSS panel. -->
+<style>
+* { box-sizing: border-box; }
+html { background: #111418; color: #e8eaee; }
+body {
+  margin: 0;
+  font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 620px; margin: 0 auto; padding: 48px 20px 72px; }
+h1 { margin: 0; font-size: 30px; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+h2 { margin: 56px 0 8px; font-size: 19px; letter-spacing: -0.01em; }
+p { margin: 8px 0 0; color: #a9aeb8; }
+code, pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+p code { color: #e8eaee; font-size: 0.9em; }
+.hero { display: grid; place-items: center; height: 240px; font-size: 128px; }
+.faces { display: flex; gap: 12px; margin: 16px 0 0; padding: 0; border: 0; }
+.faces label { position: relative; cursor: pointer; }
+.faces input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.swatch {
+  display: block; width: 36px; height: 36px; border-radius: 50%;
+  box-shadow: 0 0 0 1px #ffffff29;
+}
+.faces input:checked + .swatch { box-shadow: 0 0 0 2px #111418, 0 0 0 4px #e8eaee; }
+.faces input:focus-visible + .swatch { outline: 2px solid #6ab0ff; outline-offset: 5px; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.text { margin-top: 16px; font-size: 26px; line-height: 1.75; color: #e8eaee; }
+/* One column for each size: the keys on one baseline, the sizes on one line. */
+.sizes {
+  display: grid; grid-auto-flow: column; grid-template-rows: auto auto;
+  justify-content: start; justify-items: center; align-items: baseline;
+  gap: 14px 24px; margin-top: 20px;
+}
+.sizes small { font-size: 12px; color: #a9aeb8; }
+/* A color of the row takes the place of the face of the code. */
+main:has(input[value="#eff2f8"]:checked) kbd { --face: #eff2f8; }
+main:has(input[value="#f7d22a"]:checked) kbd { --face: #f7d22a; }
+main:has(input[value="#3fc168"]:checked) kbd { --face: #3fc168; }
+main:has(input[value="#d73337"]:checked) kbd { --face: #d73337; }
+main:has(input[value="#0057a5"]:checked) kbd { --face: #0057a5; }
+</style>
+    
+  </body>
+  
+</html>

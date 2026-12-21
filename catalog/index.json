@@ -1,0 +1,65 @@
+{
+  "name": "picassoDesign",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-21T19:27:25.589Z",
+  "resolve": [
+    "PICASSO_DESIGN environment variable",
+    "sibling folder named picassoDesign",
+    "walk parents from the current working directory"
+  ],
+  "howToSearch": "node scripts/design.mjs search \"food hero\" --kind inspiration --limit 8",
+  "howToGet": "node scripts/design.mjs get inspiration/ui/food/farmish/farmish.webp",
+  "howToDoctor": "node scripts/design.mjs doctor",
+  "collections": {
+    "inspiration": {
+      "path": "inspiration",
+      "count": 249,
+      "use": "Visual references. Study structure, do not copy the skin."
+    },
+    "uiSnippets": {
+      "path": "uiSnippets/ui",
+      "count": 100,
+      "use": "Implementation patterns. Extract the mechanism, rebuild with project tokens."
+    },
+    "svgSnippets": {
+      "path": "svgSnippets/svg",
+      "count": 31,
+      "use": "SVG and motion studies. Prefer real text and simple motion in product UI."
+    },
+    "fonts": {
+      "path": "fonts",
+      "count": 7,
+      "use": "Pinned OFL families. Load these files directly. Do not fall back to Arial."
+    },
+    "icons": {
+      "path": "icons/phosphor-thin",
+      "count": 1512,
+      "use": "Phosphor thin SVG icons. Search by name, then retrieve one file."
+    },
+    "textures": {
+      "path": "textures",
+      "count": 34,
+      "use": "Background textures. Keep contrast readable."
+    },
+    "knowledge": {
+      "path": "knowledge",
+      "count": 19,
+      "use": "Read the markdown notes first, then open the image if needed."
+    },
+    "specs": {
+      "path": "specs",
+      "count": 8,
+      "use": "Platform sizes and formats. Check verified date before shipping."
+    },
+    "videoInspiration": {
+      "path": "videoInspiration/refs",
+      "count": 10,
+      "use": "Read notes.md and sheet.jpg. Do not try to watch the MP4."
+    },
+    "videoEssentials": {
+      "path": "videoEssentials",
+      "count": 204,
+      "use": "SFX, LUTs, memes, and FX packs for video work."
+    }
+  }
+}

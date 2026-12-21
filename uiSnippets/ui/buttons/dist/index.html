@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+  /* Container - Column layout to stack buttons */
+  .body-container {
+    display: flex;
+    flex-direction: column; /* Stacks items vertically */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f3f4f6;
+    font-family: sans-serif;
+    gap: 30px; /* Space between the two buttons */
+  }
+
+  /* --- SHARED STYLES --- */
+  .pill-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 50px;
+    background-color: #e5e7eb;
+    border: 2px solid #9ca3af;
+    border-radius: 9999px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: width 0.4s ease, background-color 0.2s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  }
+
+  /* --- BUTTON 1: Social Icons --- */
+  .btn-social {
+    width: 50px;
+    justify-content: center; /* Center content initially */
+  }
+  .btn-social:hover {
+    width: 140px;
+  }
+  .plus-icon {
+    font-size: 28px;
+    color: #4b5563;
+    font-weight: bold;
+    position: absolute;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  .btn-social:hover .plus-icon {
+    opacity: 0;
+    transform: rotate(90deg) scale(0.5);
+  }
+  .menu-icons {
+    display: flex;
+    gap: 15px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease 0.1s, transform 0.3s ease 0.1s;
+    pointer-events: none;
+    align-items: center;
+  }
+  .btn-social:hover .menu-icons {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+  
+  /* Image styling for Google PNG and Dropbox SVG */
+  .menu-icon img {
+    width: 24px;
+    height: 24px;
+    display: block;
+    filter: grayscale(100%);
+    transition: filter 0.2s, transform 0.2s;
+    object-fit: contain; /* Ensures PNG fits nicely */
+  }
+  .menu-icon:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+  }
+
+  /* --- BUTTON 2: Folder Path --- */
+  .btn-folder {
+    width: 50px;
+    justify-content: flex-start; /* Align content to start */
+    padding-left: 13px; /* Center the icon visually */
+    box-sizing: border-box;
+  }
+
+  .btn-folder:hover {
+    width: 320px; /* Wider to fit path text */
+  }
+
+  /* The FontAwesome Folder Icon */
+  .fa-folder {
+    font-size: 22px; /* FontAwesome size */
+    color: #4b5563; /* Match the gray theme */
+    transition: color 0.2s;
+    flex-shrink: 0;
+  }
+  
+  .btn-folder:hover .fa-folder {
+    color: #1f2937; /* Darker gray/black on hover */
+  }
+
+  /* Container for Text and Button */
+  .folder-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    opacity: 0;
+    margin-left: 12px;
+    white-space: nowrap;
+    transition: opacity 0.3s ease 0.1s;
+    pointer-events: none;
+  }
+
+  .btn-folder:hover .folder-content {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  /* The Path Text */
+  .path-text {
+    font-size: 13px;
+    color: #4b5563;
+    font-family: monospace;
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* The Change Button */
+  .change-btn {
+    background-color: #9ca3af;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .change-btn:hover {
+    background-color: #6b7280;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="body-container">
+  
+  <button class="pill-btn btn-social">
+    <span class="plus-icon">+</span>
+    <div class="menu-icons">
+      <a href="#" class="menu-icon" title="Google">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/120px-Google_%22G%22_logo.svg.png" alt="Google">
+      </a>
+      <a href="#" class="menu-icon" title="Dropbox">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Dropbox_Icon.svg" alt="Dropbox">
+      </a>
+    </div>
+  </button>
+
+  <div class="pill-btn btn-folder">
+    <i class="fa-solid fa-folder"></i>
+    
+    <div class="folder-content">
+      <span class="path-text" id="pathDisplay">/Users/Design/Assets</span>
+      <button class="change-btn" onclick="changePath()">Change</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function changePath() {
+    const currentPath = document.getElementById('pathDisplay').innerText;
+    const newPath = prompt("Enter new folder path:", currentPath);
+    
+    if (newPath) {
+      document.getElementById('pathDisplay').innerText = newPath;
+    }
+  }
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+   <!-- GSAP CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<!-- Directional Horizontal Motion Blur SVG Filter -->
+<svg class="svg-filters" aria-hidden="true">
+  <defs>
+    <filter id="motion-blur" x="-25%" y="0%" width="150%" height="100%" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="motion-blur-node" in="SourceGraphic" stdDeviation="0 0" />
+    </filter>
+  </defs>
+</svg>
+
+<main class="carousel-app">
+  <header class="carousel-header">
+    <div class="title-mask" id="titleMask" aria-live="polite"></div>
+  </header>
+
+  <section class="carousel-viewport" id="carouselViewport" aria-label="Infinite Elastic Carousel">
+    <div class="carousel-track" id="carouselTrack"></div>
+  </section>
+
+  <footer class="carousel-footer" id="carouselFooter">
+    <div class="counter" aria-live="polite">
+      <span class="counter-current-mask" id="counterCurrent"></span>
+      <span class="counter-divider">/</span>
+      <span class="counter-total" id="counterTotal">08</span>
+    </div>
+  </footer>
+</main>
+    <script src="./script.js"></script>
+  </body>
+</html>

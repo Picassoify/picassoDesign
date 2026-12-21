@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+@property --top {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #3b3470;
+}
+
+@property --bot {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #ff9e6d;
+}
+
+@property --h {
+  syntax: '<integer>';
+  inherits: false;
+  initial-value: 5;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: #fff;
+}
+
+section {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  align-content: center;
+}
+
+.stage {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  animation: daylight linear both;
+  animation-timeline: scroll(root);
+}
+
+.sky {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--top), var(--bot));
+}
+
+@keyframes daylight {
+  0% { --top: #3b3470; --bot: #ff9e6d; }
+  25% { --top: #4ea0f0; --bot: #cfeaff; }
+  50% { --top: #2f86e8; --bot: #aee0ff; }
+  75% { --top: #4a2a6b; --bot: #ff6a3d; }
+  88% { --top: #0d1233; --bot: #2a2a63; }
+  100% { --top: #04061a; --bot: #111842; }
+}
+
+.sun {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 14vmin;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ffd27a;
+  box-shadow: 0 0 9vmin 3vmin #ffb24a88;
+  animation: sun linear both;
+  animation-timeline: scroll(root);
+}
+
+@keyframes sun {
+  0% { translate: 18vw 66vh; background: #ffb36b; }
+  25% { translate: 34vw 28vh; background: #ffe39a; }
+  50% { translate: 48vw 10vh; background: #fff6cc; }
+  75% { translate: 68vw 52vh; background: #ffb36b; }
+  90% { translate: 76vw 92vh; background: #ff6a3d; }
+  100% { translate: 78vw 110vh; }
+}
+
+.moon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 10vmin;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff, #d4dcff 60%, #9aa7e0);
+  box-shadow: 0 0 7vmin 1vmin #9aa7ff55;
+  animation: moon linear both;
+  animation-timeline: scroll(root);
+}
+
+@keyframes moon {
+  0%, 75% { translate: 14vw 145vh; }
+  85% { translate: 22vw 40vh; }
+  100% { translate: 30vw 16vh; }
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background:
+    radial-gradient(2.5px 2.5px at 20px 30px, #fff, #0000),
+    radial-gradient(2px 2px at 90px 120px, #fff, #0000),
+    radial-gradient(3px 3px at 160px 60px, #fff, #0000),
+    radial-gradient(2px 2px at 210px 180px, #fff, #0000),
+    radial-gradient(2.5px 2.5px at 70px 210px, #fff, #0000),
+    radial-gradient(2px 2px at 240px 20px, #fff, #0000);
+  background-size: 250px 220px, 337px 301px;
+  mask-image: linear-gradient(#000 45%, transparent 85%);
+  animation: stars linear both;
+  animation-timeline: scroll(root);
+}
+
+@keyframes stars {
+  0%, 70% { opacity: 0; }
+  92%, 100% { opacity: 1; }
+}
+
+.cloud {
+  position: absolute;
+  width: 30vmin;
+  height: 8vmin;
+  border-radius: 8vmin;
+  background: color-mix(in oklab, #fff 88%, var(--bot));
+  animation: drift linear both;
+  animation-timeline: scroll(root);
+}
+
+.cloud:before {
+  content: '';
+  position: absolute;
+  top: -65%;
+  left: 22%;
+  width: 46%;
+  height: 140%;
+  border-radius: 50%;
+  background: inherit;
+}
+
+.c1 { top: 16vh; left: -8vw; --dx: 70vw; }
+.c2 { top: 30vh; left: 52vw; --dx: -60vw; scale: 1.4; }
+
+@keyframes drift {
+  70% { opacity: 0; }
+  100% { translate: var(--dx) 0; opacity: .08; }
+}
+
+.mount {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 100%;
+  background: color-mix(in oklab, var(--bot), #14302a var(--depth));
+  animation: fly linear both;
+  animation-timeline: scroll(root);
+}
+
+.m1 {
+  --depth: 22%; --k: .02;
+  clip-path: polygon(0 100%, 0 64%, 12% 55%, 28% 62%, 45% 48%, 62% 60%, 80% 50%, 100% 62%, 100% 100%);
+}
+
+.m2 {
+  --depth: 42%; --k: .06;
+  clip-path: polygon(0 100%, 0 72%, 15% 60%, 33% 70%, 52% 54%, 70% 68%, 88% 58%, 100% 68%, 100% 100%);
+}
+
+.m3 {
+   --depth: 66%; --k: .12;
+  clip-path: polygon(0 100%, 0 80%, 18% 68%, 36% 78%, 58% 64%, 78% 76%, 100% 66%, 100% 100%);
+}
+
+.m4 {
+   --depth: 90%; --k: .22;
+  clip-path: polygon(0 100%, 0 88%, 22% 80%, 44% 90%, 66% 78%, 86% 88%, 100% 82%, 100% 100%);
+}
+
+@keyframes fly {
+  to { scale: calc(1 + var(--k) * 3); }
+}
+
+.clock {
+  position: absolute;
+  top: 5vh;
+  right: 6vw;
+  font: 600 5vmin/1 ui-monospace, monospace;
+  text-shadow: 0 .3vmin 2vmin #0005;
+  counter-reset: h var(--h);
+  animation: tick linear both;
+  animation-timeline: scroll(root);
+}
+
+.clock:after {
+  content: counter(h, decimal-leading-zero) ":00";
+}
+
+@keyframes tick {
+  from { --h: 5; }
+  to { --h: 24; }
+}
+
+h1 {
+  font-size: 12vmin;
+  line-height: .95;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 900;
+  text-shadow: 0 .6vmin 4vmin #0004;
+  animation: leave linear both;
+  animation-timeline: view();
+  animation-range: exit 0%, exit 80%;
+}
+
+@keyframes leave {
+  to {
+    opacity: 0;
+    letter-spacing: .25em;
+    filter: blur(2vmin);
+    translate: 0 -8vh;
+  }
+}
+
+.caption, end {
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: .04em;
+  text-shadow: 0 .5vmin 3vmin #0005;
+  animation: reveal linear both;
+  animation-timeline: view();
+}
+
+.caption {
+  font-size: 10vmin;
+}
+
+.end {
+  font-size: 3.4vmin;
+  margin-top: 2vh;
+  letter-spacing: .12em;
+}
+
+@keyframes reveal {
+  0% { opacity: 0; translate: 0 12vh; filter: blur(2vmin); }
+  35%,65% { opacity: 1; translate: 0 0; filter: blur(0); }
+  0% { opacity: 0; translate: 0 -12vh; filter: blur(2vmin); }
+}

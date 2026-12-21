@@ -1,0 +1,5 @@
+/* Custom styles to handle specific colors not in default Tailwind palette if needed, 
+           though we use inline styles for the dynamic colors to match React logic exactly. */
+        body {
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }

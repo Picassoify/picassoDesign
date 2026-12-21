@@ -1,0 +1,29 @@
+{
+  "platform": "YouTube",
+  "verified": "2026-12-20",
+  "sources": [
+    "https://support.google.com/youtube/answer/72431",
+    "https://support.google.com/google-ads/answer/13547298"
+  ],
+  "assets": [
+    {
+      "type": "video thumbnail",
+      "recommended": "3840x2160",
+      "minimumWidth": 640,
+      "aspectRatio": "16:9",
+      "formats": ["JPG", "PNG"],
+      "maxFileSizeDesktop": "50 MB",
+      "notes": "YouTube Help currently recommends 3840x2160. Ads specs still list 1280x720 as the recommended ad thumbnail. Prefer 16:9 and keep text large."
+    },
+    {
+      "type": "Shorts thumbnail",
+      "recommended": "2160x3840",
+      "minimumHeight": 640,
+      "aspectRatio": "9:16"
+    },
+    {
+      "type": "podcast playlist thumbnail",
+      "aspectRatio": "1:1"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+scratch/
+tmp/
+cdn/public/
+cdn/.wrangler/
+cdn/node_modules/
+videoEssentials/fxpacks/Tiny Tapes - Polaroid FX Pack/Tiny Tapes - Polaroid FX Pack/Tiny Tapes - Polaroid FX Pack/TINYTAPES POLAROID FX PACK/@TINYTAPES POLAROID FX PACK 4K.psd

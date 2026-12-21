@@ -1,0 +1,20 @@
+{
+  "platform": "Open Graph / Facebook sharing",
+  "verified": "2026-12-20",
+  "sources": [
+    "https://developers.facebook.com/docs/sharing/webmasters/images/",
+    "https://ogp.me/"
+  ],
+  "assets": [
+    {
+      "type": "og:image",
+      "recommended": "1200x630",
+      "minimumLargePreview": "600x315",
+      "minimumAccepted": "200x200",
+      "aspectRatio": "1.91:1",
+      "maxFileSize": "8 MB",
+      "formats": ["image/jpeg", "image/png", "image/gif"],
+      "notes": "Keep important content inside the 1.91:1 crop. Set og:image:width, og:image:height, and og:image:alt."
+    }
+  ]
+}

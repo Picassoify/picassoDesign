@@ -1,0 +1,23 @@
+{
+  "id": "benkaluza-matchcut",
+  "file": "benkaluza-matchcut.mp4",
+  "source": "https://www.instagram.com/reel/Dg-kbK-tfoJ/",
+  "duration": 28.001814,
+  "width": 1080,
+  "height": 1080,
+  "fps": "25/1",
+  "sheet": "videoInspiration/refs/benkaluza-matchcut/sheet.jpg",
+  "frames": "videoInspiration/refs/benkaluza-matchcut/frames",
+  "notes": "videoInspiration/refs/benkaluza-matchcut/notes.md",
+  "kind": "match-cut",
+  "title": "Ben Kaluza archive match cut",
+  "summary": "The linked reference reel. Same language as match-cut-reel: public archive stills, circular anchors, fast cuts, title and archive credit.",
+  "steal": [
+    "Public archive sources",
+    "Locked center",
+    "Short holds"
+  ],
+  "reject": [
+    "Copying the exact image sequence"
+  ]
+}

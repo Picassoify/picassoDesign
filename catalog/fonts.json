@@ -1,0 +1,90 @@
+[
+  {
+    "id": "font:barlowcondensed",
+    "kind": "font",
+    "family": "barlowcondensed",
+    "path": "fonts/barlowcondensed",
+    "files": [
+      "fonts/barlowcondensed/BarlowCondensed-Bold.ttf",
+      "fonts/barlowcondensed/BarlowCondensed-Regular.ttf"
+    ],
+    "license": "fonts/barlowcondensed/OFL.txt",
+    "licenseName": "OFL-1.1",
+    "description": "Condensed gothic. Useful for labels, tickets, and tight UI."
+  },
+  {
+    "id": "font:dmserifdisplay",
+    "kind": "font",
+    "family": "dmserifdisplay",
+    "path": "fonts/dmserifdisplay",
+    "files": [
+      "fonts/dmserifdisplay/DMSerifDisplay-Italic.ttf",
+      "fonts/dmserifdisplay/DMSerifDisplay-Regular.ttf"
+    ],
+    "license": "fonts/dmserifdisplay/OFL.txt",
+    "licenseName": "OFL-1.1",
+    "description": "High-contrast display serif. Headlines only."
+  },
+  {
+    "id": "font:ibmplexmono",
+    "kind": "font",
+    "family": "ibmplexmono",
+    "path": "fonts/ibmplexmono",
+    "files": [
+      "fonts/ibmplexmono/IBMPlexMono-Regular.ttf",
+      "fonts/ibmplexmono/IBMPlexMono-SemiBold.ttf"
+    ],
+    "license": "fonts/ibmplexmono/OFL.txt",
+    "licenseName": "OFL-1.1",
+    "description": "Monospace for code, IDs, and technical labels."
+  },
+  {
+    "id": "font:librefranklin",
+    "kind": "font",
+    "family": "librefranklin",
+    "path": "fonts/librefranklin",
+    "files": [
+      "fonts/librefranklin/LibreFranklin[wght].ttf"
+    ],
+    "license": "fonts/librefranklin/OFL.txt",
+    "licenseName": "OFL-1.1",
+    "description": "Franklin gothic revival. Strong for product UI and labels."
+  },
+  {
+    "id": "font:manrope",
+    "kind": "font",
+    "family": "manrope",
+    "path": "fonts/manrope",
+    "files": [
+      "fonts/manrope/Manrope[wght].ttf"
+    ],
+    "license": "fonts/manrope/OFL.txt",
+    "licenseName": "OFL-1.1",
+    "description": "Geometric sans with a variable weight axis. Good default UI family."
+  },
+  {
+    "id": "font:newsreader",
+    "kind": "font",
+    "family": "newsreader",
+    "path": "fonts/newsreader",
+    "files": [
+      "fonts/newsreader/Newsreader-Italic[opsz,wght].ttf",
+      "fonts/newsreader/Newsreader[opsz,wght].ttf"
+    ],
+    "license": "fonts/newsreader/OFL.txt",
+    "licenseName": "OFL-1.1",
+    "description": "Optical-size serif for editorial headlines and long reading."
+  },
+  {
+    "id": "font:spacegrotesk",
+    "kind": "font",
+    "family": "spacegrotesk",
+    "path": "fonts/spacegrotesk",
+    "files": [
+      "fonts/spacegrotesk/SpaceGrotesk[wght].ttf"
+    ],
+    "license": "fonts/spacegrotesk/OFL.txt",
+    "licenseName": "OFL-1.1",
+    "description": "Quirky grotesque. Use when the brand wants a sharper tech voice."
+  }
+]

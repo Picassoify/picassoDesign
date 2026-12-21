@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>日本·中国の文樣事典 - CSS Doodle</title>
+    <link rel="stylesheet" href="https://public.codepenassets.com/css/normalize-5.0.0.min.css">
+<link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="box">
+      <css-doodle>
+        :doodle {
+          @grid: 5x5 / 250px;
+          background-color: #6e85a1;
+          border-radius: 4px;
+        }
+        transition: .5s ease all;
+        @even {
+          transform: rotate(@p(90deg, 270deg));
+        }
+        @odd {
+          transform: rotate(@p(0deg, 180deg));
+        }
+        ::before,
+        ::after {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background-image: @m(2, linear-gradient(
+            calc(90deg * @n()),
+            transparent 10%,
+            #fff 10%,
+            #fff calc(10% + 2px),
+            #6e85a1 calc(10% + 2px),
+            #6e85a1 20%,
+            #fff 20%,
+            #fff calc(20% + 2px),
+            #6e85a1 calc(20% + 2px),
+            #6e85a1 30%,
+            #fff 30%,
+            #fff calc(30% + 2px),
+            #6e85a1 calc(30% + 2px),
+            #6e85a1 40%,
+            #fff 40%,
+            #fff calc(40% + 2px),
+            transparent calc(40% + 2px)
+          ));
+          clip-path: polygon(0 0, 100% 0 ,0 100%);
+        }
+        ::after {
+          transform: rotate(180deg);
+        }
+      </css-doodle>
+      <div class="title"><i>「</i>六弥太格子 <span>ろくやたごうし</span><i>」</i></div>
+    </div>
+    <div class="box">
+      <div style="width: 250px; height: 250px; overflow: hidden;">
+        <css-doodle>
+          :doodle {
+            @grid: 10x10 / 500px;
+            background-color: #3e3d3d;
+            border-radius: 4px;
+            overflow: hidden;
+          }
+          :container {
+            left: -25%;
+            transform-origin: 50% 0;
+            transform: scale(1.8);
+          }
+          ::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            width: 10%;
+            height: 10%;
+            background-color: #fff;
+            border-radius: 100%;
+            box-shadow: 0 0 0 2.2px #3e3d3d, 0 0 0 calc(2.2px * 2) #fff, 0 0 0 calc(2.2px * 3) #3e3d3d, 0 0 0 calc(2.2px * 4) #fff, 0 0 0 calc(2.2px * 5) #3e3d3d, 0 0 0 calc(2.2px * 6) #fff;
+          }
+          @row(even) {
+            transform: scale(1.8) translate3d(28%, calc(-40% * (@row() - 1)), 0);
+          }
+          @row(odd) {
+            transform: scale(1.8) translate3d(0, calc(-40% * (@row() - 1)), 0);
+          }
+        </css-doodle>
+      </div>
+      <div class="title"><i>「</i>せいかい 青海波<i>」</i></div>
+    </div>
+    <div class="box">
+      <css-doodle>
+        :doodle {
+          @grid: 18x1 / 250px;
+          background-color: #527b75;
+          border-radius: 4px;
+          font-size: 14px;
+          overflow: hidden;
+        }
+        @place-cell: center;
+        width: 100%;
+        height: 100%;
+        ::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background:
+            radial-gradient(1.15em 1.5714275em at 1.95em, rgba(255, 255, 255, 0) 47%, rgba(255, 255, 255, .9) 47%, rgba(255, 255, 255, .9) 60%, rgba(255, 255, 255, 0) 60%) calc(50% - .725em) 0,
+            radial-gradient(1.15em 1.5714275em at -0.47em, rgba(255, 255, 255, 0) 47%, rgba(255, 255, 255, .9) 47%, rgba(255, 255, 255, .9) 60%, rgba(255, 255, 255, 0) 60%) calc(50% + .725em) 1.2em;
+          background-size: 1.5em 2.4em, 1.5em 2.4em;
+          background-repeat: repeat-y;
+        }
+        @nth(1, 2, 3, 4, 5, 6, 7, 8, 9) {
+          ::before {
+            transform: scale(2.3) rotate(45deg);
+          }
+        }
+        @nth(10, 11, 12, 13, 14, 15, 16, 17, 18) {
+          ::before {
+            transform: scale(2.3) rotate(-45deg);
+          }
+        }
+        @nth(2, 10) {
+          transform: translateX(calc(-22% * 1));
+        }
+        @nth(3, 11) {
+          transform: translateX(calc(-22% * 2));
+        }
+        @nth(4, 12) {
+          transform: translateX(calc(-22% * 3));
+        }
+        @nth(5, 13) {
+          transform: translateX(calc(-22% * 4));
+        }
+        @nth(6, 14) {
+          transform: translateX(calc(22% * 1));
+        }
+        @nth(7, 15) {
+          transform: translateX(calc(22% * 2));
+        }
+        @nth(8, 16) {
+          transform: translateX(calc(22% * 3));
+        }
+        @nth(9, 17) {
+          transform: translateX(calc(22% * 4));
+        }
+      </css-doodle>
+      <div class="title"><i>「</i>分銅繋ぎ <span>ふんどうつなぎ</span><i>」</i></div>
+    </div>
+    <div class="box">
+      <css-doodle>
+        :doodle {
+          @grid: 5x5 / 250px;
+          background-color: #6e85a1;
+          border-radius: 4px;
+          color: rgba(255, 255, 255, .85);
+          overflow: hidden;
+        }
+        transform: rotate(@p(@r(70deg, 90deg), @r(-70deg, -90deg))) translate(@m(2, @r(-35%, 35%)));
+        ::before {
+          content: "(";
+          transform: rotate(60deg) skew(60deg) scale(1.8);
+          font-size: 45px;
+        }
+        ::after {
+          content: "&#8910;";
+          font-size: 18px;
+          position: absolute;
+          top: 67px;
+          left: 20px;
+          transform: rotate(1deg) skew(0deg) scale(2, 1);
+        }
+      </css-doodle>
+      <div class="title"><i>「</i>まつばちらし <span>松葉散らし</span><i>」</i></div>
+    </div>
+    <div class="box">
+      <css-doodle>
+        :doodle {
+          @grid: 1x4 / 250px;
+          background-color: #67566E;
+          border-radius: 4px;
+          font-size: 14px;
+          overflow: hidden;
+        }
+        ::before, ::after {
+          content: "C";
+          position: absolute;
+          color: #fff;
+          font-size: 30px;
+          font-family: fantasy;
+          text-shadow: 0 30px, 0 60px, 0 -30px, 0 -60px;
+        }
+        ::before {
+          top: 50%;
+          left: 1px;
+          transform: scaleX(0.8) scaleY(3);
+        }
+        ::after {
+          top: 68%;
+          left: 9px;
+          transform: scaleX(-0.8) scaleY(3);
+        }
+        background-image: linear-gradient(
+          90deg,
+          @m(4, (
+            transparent calc(60% + 6px * (@n() - 1)),
+            #fff calc(60% + 6px * (@n() - 1)),
+            #fff calc(60% + 6px * (@n() - 1) + 3px),
+            transparent calc(60% + 6px * (@n() - 1) + 3px)
+          ))
+        );
+      </css-doodle>
+      <div class="title"><i>「</i>芝翫縞 <span>しかんじま</span><i>」</i></div>
+    </div>
+    <div class="box">
+      <css-doodle>
+        :doodle {
+          @grid: 4x4 / 250px;
+          background-color: #9A5052;
+          border-radius: 4px;
+          font-size: 14px;
+          overflow: hidden;
+        }
+        opacity: .9;
+        background-image:
+          linear-gradient(
+            90deg,
+            transparent 1.5px,
+            #fff 1.5px,
+            #fff 4px,
+            transparent 4px,
+            transparent 7px,
+            #fff 7px,
+            #fff 9px,
+            transparent 9px,
+            transparent calc(100% - 9px),
+            #fff calc(100% - 9px),
+            #fff calc(100% - 7px),
+            transparent calc(100% - 7px),
+            transparent calc(100% - 4px),
+            #fff calc(100% - 4px),
+            #fff calc(100% - 1.5px),
+            transparent calc(100% - 1.5px)
+          ),
+          linear-gradient(
+            #fff 0,
+            #fff 2px,
+            transparent 2px,
+            transparent 5px,
+            #fff 5px,
+            #fff 7px,
+            transparent 7px,
+            transparent 10px,
+            #fff 10px,
+            #fff 12px,
+            transparent 12px,
+            transparent calc(100% - 11px),
+            #fff calc(100% - 11px),
+            #fff calc(100% - 9px),
+            transparent calc(100% - 9px),
+            transparent calc(100% - 6px),
+            #fff calc(100% - 6px),
+            #fff calc(100% - 4px),
+            transparent calc(100% - 4px),
+            transparent calc(100% - 1px)
+          )
+        ;
+        @nth(2, 4, 5, 7, 10, 12, 13, 15) {
+          :before {
+            content: "";
+            position: absolute;
+            top: 0;left: 0;width: 100%;height: 100%;
+            background-image:
+              linear-gradient( transparent 15%, #fff 15%, #fff 40%, transparent 40%, transparent 60%, #fff 60%, #fff 85%, transparent 85% ),
+              linear-gradient( 90deg, transparent 30%, #fff 30%, #fff 70%, transparent 70% );
+            background-size: 26px 30px;
+            background-repeat: no-repeat;
+            background-position: 50% 50%;
+          }
+        }
+        @nth(1, 3, 6, 8, 9, 11, 14, 16) {
+          :before {
+            content: "";
+            box-sizing: border-box;
+            position: absolute;
+            top: 31%;
+            left: 50%;
+            margin-left: -13px;
+            width: 26px;
+            height: 26px;
+            border: 3px solid #fff;
+          }
+          ::after {
+            content: "";
+            box-sizing: border-box;
+            position: absolute;
+            top: 32.5px;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 26px;
+            height: 10px;
+            background-image: linear-gradient(90deg, transparent 35%, #fff 35%, #fff 65%, transparent 65%);
+            border-top: 3px solid #fff;
+            border-bottom: 3px solid #fff;
+            border-left: 3px solid #9A5052;
+            border-right: 3px solid #9A5052;
+          }
+        }
+      </css-doodle>
+      <div class="title"><i>「</i>菊五郎格子 <span>きくごろうごうし</span><i>」</i></div>
+    </div>
+    <div class="box">
+      <css-doodle>
+        :doodle {
+          @grid: 10x10 / 250px;
+          background-color: #527b75;
+          border-radius: 4px;
+          color: rgba(255, 255, 255, .85);
+          overflow: hidden;
+        }
+        :container {
+          transform: scale(2) rotateX(-45deg) rotate(-45deg);
+        }
+        background-image:
+          linear-gradient(transparent 40%, rgba(255, 255, 255, .97) 40%, rgba(255, 255, 255, .97) 60%, transparent 60%),
+          linear-gradient(90deg, transparent 40%, rgba(255, 255, 255, .97) 40%, rgba(255, 255, 255, .97) 60%, transparent 60%);          
+        transform: scale(.3);
+        box-shadow: 0 0 0 5px rgba(255, 255, 255, .97), 0 0 0 15px #527b75, 0 0 0 22.5px rgba(255, 255, 255, .97), 0 0 0 30px #527b75;
+      </css-doodle>
+      <div class="title"><i>「</i>武田菱 <span>たけだびし</span><i>」</i></div>
+    </div>
+    <div class="box">
+      <css-doodle>
+        :doodle {
+          @grid: 8x1 / 250px;
+          background-color: #67566E;
+          border-radius: 4px;
+          color: rgba(255, 255, 255, .85);
+          overflow: hidden;
+        }
+        :container {
+          transform: scale(1.6) rotate(-30deg);
+        }
+        border-top: 1px solid #fff;
+        border-bottom: 1px solid #fff;
+        background-image:
+          repeating-linear-gradient( 60deg, #fff 29px, #fff 31px, transparent 31px, transparent 60px ),
+          repeating-linear-gradient( -60deg, #fff 0, #fff 2px, transparent 2px, transparent 31px ),
+          repeating-linear-gradient( 90deg, #fff 15.5px, #fff 17px, transparent 17px, transparent 51.3px ),
+          repeating-linear-gradient( 90deg, #fff 33.5px, #fff 35px, transparent 35px, transparent 69.3px ),
+          repeating-linear-gradient( 150deg, #fff 0, #fff 1px, transparent 1.5px, transparent 18px ),
+          repeating-linear-gradient( -150deg, #fff 0, #fff 1px, transparent 1.5px, transparent 18px ),
+          repeating-linear-gradient( 150deg, #fff 0, #fff 1px, transparent 1.5px, transparent 18px ),
+          repeating-linear-gradient( -150deg, #fff 0, #fff 1px, transparent 1.5px, transparent 18px )
+        ;
+        background-size: 100% 100%, 100% 100%, 100% 66.66%, 100% 66.66%, 100% 33.33%, 100% 33.33%, 100% 33.33%, 100% 33.33%;
+        background-position: top, top, top, bottom, 14px 0px, -16px 0px, 14px 100%, -16px 100%;
+        background-repeat: repeat-x;
+        @even() {
+          transform: translateX(-18px);
+        }
+      </css-doodle>
+      <div class="title"><i>「</i>麻の葉 <span>あさのは</span><i>」</i></div>
+    </div>
+    <div class="box">
+      <css-doodle>
+        :doodle {
+          @grid: 6x6 / 250px;
+          background-color: #9A5052;
+          border-radius: 4px;
+          color: rgba(255, 255, 255, .9);
+          overflow: hidden;
+        }
+        transform: rotate(90deg);
+        ::before {
+          content: "(";
+          position: absolute;
+          top: 0;left: 0;width: 100%;height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 24px;
+          font-weight: bold;
+          transform: rotate(@r(-5deg, 5deg)) translate(@m(2, (@r(-100%, 100%))));
+        }
+        ::after {
+          content: ".";
+          font-size: 24px;
+          transform: rotate(@r(-5deg, 5deg)) translate(@m(2, (@r(-100%, 100%))));
+        }
+        @random {
+          ::before {
+            text-shadow: 0 @r(16px, 18px) 0;
+          }
+        }
+      </css-doodle>
+      <div class="title"><i>「</i>草葉の露 <span>クサバノツユ</span><i>」</i></div>
+    </div>
+    <script src='https://unpkg.com/css-doodle@0.6.1/css-doodle.min.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>

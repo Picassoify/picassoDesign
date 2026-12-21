@@ -1,0 +1,26 @@
+{
+  "id": "shipper-claude-gtm",
+  "file": "shipper-claude-gtm.mp4",
+  "source": "https://x.com/shipper_now/status/2118284136456847380",
+  "duration": 22.933333,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "sheet": "videoInspiration/refs/shipper-claude-gtm/sheet.jpg",
+  "frames": "videoInspiration/refs/shipper-claude-gtm/frames",
+  "notes": "videoInspiration/refs/shipper-claude-gtm/notes.md",
+  "kind": "launch",
+  "title": "Shipper Claude for GTM launch",
+  "summary": "23 second landscape launch. Soft type intro, product UI, map, chat, confetti, one offer. Clean, fast, store-ready.",
+  "steal": [
+    "One idea per beat",
+    "Real product UI",
+    "Short kinetic type",
+    "Light field"
+  ],
+  "reject": [
+    "Fake dashboards",
+    "Long logo holds",
+    "Random 3D"
+  ]
+}

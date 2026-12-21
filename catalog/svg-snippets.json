@@ -1,0 +1,556 @@
+[
+  {
+    "id": "snippet:svg:a-christmas-loop-in-svg",
+    "kind": "svg",
+    "name": "a-christmas-loop-in-svg",
+    "title": "A christmas loop in svg",
+    "path": "svgSnippets/svg/a-christmas-loop-in-svg",
+    "source": "https://codepen.io/airnan/pen/WvaYEK",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/a-christmas-loop-in-svg/dist/index.html",
+      "svgSnippets/svg/a-christmas-loop-in-svg/dist/script.js",
+      "svgSnippets/svg/a-christmas-loop-in-svg/dist/style.css",
+      "svgSnippets/svg/a-christmas-loop-in-svg/README.md",
+      "svgSnippets/svg/a-christmas-loop-in-svg/src/index.html",
+      "svgSnippets/svg/a-christmas-loop-in-svg/src/script.js",
+      "svgSnippets/svg/a-christmas-loop-in-svg/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:a-generative-svg-poster-with-a-turbulence-filter",
+    "kind": "svg",
+    "name": "a-generative-svg-poster-with-a-turbulence-filter",
+    "title": "A generative SVG poster with a turbulence filter",
+    "path": "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter",
+    "source": "https://codepen.io/natszafraniec/pen/NWdKKKL",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter/dist/index.html",
+      "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter/dist/script.js",
+      "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter/dist/style.css",
+      "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter/README.md",
+      "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter/src/index.html",
+      "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter/src/script.js",
+      "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:svg:adventure-interactive-time-in-2-75d",
+    "kind": "svg",
+    "name": "adventure-interactive-time-in-2-75d",
+    "title": "Adventure Interactive Time in 2.75D",
+    "path": "svgSnippets/svg/adventure-interactive-time-in-2-75d",
+    "source": "https://codepen.io/airnan/pen/NjayEE",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/adventure-interactive-time-in-2-75d/dist/index.html",
+      "svgSnippets/svg/adventure-interactive-time-in-2-75d/dist/script.js",
+      "svgSnippets/svg/adventure-interactive-time-in-2-75d/dist/style.css",
+      "svgSnippets/svg/adventure-interactive-time-in-2-75d/README.md",
+      "svgSnippets/svg/adventure-interactive-time-in-2-75d/src/index.html",
+      "svgSnippets/svg/adventure-interactive-time-in-2-75d/src/script.js",
+      "svgSnippets/svg/adventure-interactive-time-in-2-75d/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:al-boardman-s-speak-up",
+    "kind": "svg",
+    "name": "al-boardman-s-speak-up",
+    "title": "Al Boardman's Speak Up",
+    "path": "svgSnippets/svg/al-boardman-s-speak-up",
+    "source": "https://codepen.io/airnan/pen/EZeNyX",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/al-boardman-s-speak-up/dist/index.html",
+      "svgSnippets/svg/al-boardman-s-speak-up/dist/script.js",
+      "svgSnippets/svg/al-boardman-s-speak-up/dist/style.css",
+      "svgSnippets/svg/al-boardman-s-speak-up/README.md",
+      "svgSnippets/svg/al-boardman-s-speak-up/src/index.html",
+      "svgSnippets/svg/al-boardman-s-speak-up/src/script.js",
+      "svgSnippets/svg/al-boardman-s-speak-up/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:al-boardman-s-the-machine",
+    "kind": "svg",
+    "name": "al-boardman-s-the-machine",
+    "title": "Al Boardman's The Machine",
+    "path": "svgSnippets/svg/al-boardman-s-the-machine",
+    "source": "https://codepen.io/airnan/pen/WJBLpJ",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/al-boardman-s-the-machine/dist/index.html",
+      "svgSnippets/svg/al-boardman-s-the-machine/dist/script.js",
+      "svgSnippets/svg/al-boardman-s-the-machine/dist/style.css",
+      "svgSnippets/svg/al-boardman-s-the-machine/README.md",
+      "svgSnippets/svg/al-boardman-s-the-machine/src/index.html",
+      "svgSnippets/svg/al-boardman-s-the-machine/src/script.js",
+      "svgSnippets/svg/al-boardman-s-the-machine/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie",
+    "kind": "svg",
+    "name": "an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie",
+    "title": "An SVG animation with audio layers exported with Bodymovin for Lottie",
+    "path": "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie",
+    "source": "https://codepen.io/airnan/pen/gOrwBqm",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie/dist/index.html",
+      "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie/dist/script.js",
+      "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie/dist/style.css",
+      "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie/README.md",
+      "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie/src/index.html",
+      "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie/src/script.js",
+      "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:animography-s-mobilo-text-editor-in-svg",
+    "kind": "svg",
+    "name": "animography-s-mobilo-text-editor-in-svg",
+    "title": "Animography's Mobilo Text Editor in SVG",
+    "path": "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg",
+    "source": "https://codepen.io/airnan/pen/JbOrbV",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg/dist/index.html",
+      "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg/dist/script.js",
+      "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg/dist/style.css",
+      "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg/README.md",
+      "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg/src/index.html",
+      "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg/src/script.js",
+      "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:articulation-pieces-by-al-boardman",
+    "kind": "svg",
+    "name": "articulation-pieces-by-al-boardman",
+    "title": "Articulation Pieces by Al Boardman",
+    "path": "svgSnippets/svg/articulation-pieces-by-al-boardman",
+    "source": "https://codepen.io/airnan/pen/GOvebO",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/articulation-pieces-by-al-boardman/dist/index.html",
+      "svgSnippets/svg/articulation-pieces-by-al-boardman/dist/script.js",
+      "svgSnippets/svg/articulation-pieces-by-al-boardman/dist/style.css",
+      "svgSnippets/svg/articulation-pieces-by-al-boardman/README.md",
+      "svgSnippets/svg/articulation-pieces-by-al-boardman/src/index.html",
+      "svgSnippets/svg/articulation-pieces-by-al-boardman/src/script.js",
+      "svgSnippets/svg/articulation-pieces-by-al-boardman/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:back2school-svg-animation-w-anime-js",
+    "kind": "svg",
+    "name": "back2school-svg-animation-w-anime-js",
+    "title": "Back2School SVG Animation w/ anime.js",
+    "path": "svgSnippets/svg/back2school-svg-animation-w-anime-js",
+    "source": "https://codepen.io/Yasio/pen/wEWyLE",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/back2school-svg-animation-w-anime-js/dist/index.html",
+      "svgSnippets/svg/back2school-svg-animation-w-anime-js/dist/script.js",
+      "svgSnippets/svg/back2school-svg-animation-w-anime-js/dist/style.css",
+      "svgSnippets/svg/back2school-svg-animation-w-anime-js/README.md",
+      "svgSnippets/svg/back2school-svg-animation-w-anime-js/src/index.html",
+      "svgSnippets/svg/back2school-svg-animation-w-anime-js/src/script.js",
+      "svgSnippets/svg/back2school-svg-animation-w-anime-js/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:svg:bacon-pancakes",
+    "kind": "svg",
+    "name": "bacon-pancakes",
+    "title": "Bacon Pancakes",
+    "path": "svgSnippets/svg/bacon-pancakes",
+    "source": "https://codepen.io/airnan/pen/RawvLB",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/bacon-pancakes/dist/index.html",
+      "svgSnippets/svg/bacon-pancakes/dist/script.js",
+      "svgSnippets/svg/bacon-pancakes/dist/style.css",
+      "svgSnippets/svg/bacon-pancakes/README.md",
+      "svgSnippets/svg/bacon-pancakes/src/index.html",
+      "svgSnippets/svg/bacon-pancakes/src/script.js",
+      "svgSnippets/svg/bacon-pancakes/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:bodymovin-editable-text-demo",
+    "kind": "svg",
+    "name": "bodymovin-editable-text-demo",
+    "title": "Bodymovin Editable Text Demo",
+    "path": "svgSnippets/svg/bodymovin-editable-text-demo",
+    "source": "https://codepen.io/airnan/pen/ZLVJmq",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/bodymovin-editable-text-demo/dist/index.html",
+      "svgSnippets/svg/bodymovin-editable-text-demo/dist/script.js",
+      "svgSnippets/svg/bodymovin-editable-text-demo/dist/style.css",
+      "svgSnippets/svg/bodymovin-editable-text-demo/README.md",
+      "svgSnippets/svg/bodymovin-editable-text-demo/src/index.html",
+      "svgSnippets/svg/bodymovin-editable-text-demo/src/script.js",
+      "svgSnippets/svg/bodymovin-editable-text-demo/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:canvas-worker-test",
+    "kind": "svg",
+    "name": "canvas-worker-test",
+    "title": "canvas worker test",
+    "path": "svgSnippets/svg/canvas-worker-test",
+    "source": "https://codepen.io/airnan/pen/GRdzdmb",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/canvas-worker-test/dist/index.html",
+      "svgSnippets/svg/canvas-worker-test/dist/script.js",
+      "svgSnippets/svg/canvas-worker-test/dist/style.css",
+      "svgSnippets/svg/canvas-worker-test/README.md",
+      "svgSnippets/svg/canvas-worker-test/src/index.html",
+      "svgSnippets/svg/canvas-worker-test/src/script.js",
+      "svgSnippets/svg/canvas-worker-test/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:channel-surfing-by-markus-magnusson-in-svg",
+    "kind": "svg",
+    "name": "channel-surfing-by-markus-magnusson-in-svg",
+    "title": "Channel Surfing by Markus Magnusson (in svg)",
+    "path": "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg",
+    "source": "https://codepen.io/airnan/pen/JmOqbN",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg/dist/index.html",
+      "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg/dist/script.js",
+      "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg/dist/style.css",
+      "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg/README.md",
+      "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg/src/index.html",
+      "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg/src/script.js",
+      "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:city-illustration",
+    "kind": "svg",
+    "name": "city-illustration",
+    "title": "City Illustration",
+    "path": "svgSnippets/svg/city-illustration",
+    "source": "https://codepen.io/lisilinhart/pen/MoqMQq",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/city-illustration/dist/index.html",
+      "svgSnippets/svg/city-illustration/dist/script.js",
+      "svgSnippets/svg/city-illustration/dist/style.css",
+      "svgSnippets/svg/city-illustration/README.md",
+      "svgSnippets/svg/city-illustration/src/index.html",
+      "svgSnippets/svg/city-illustration/src/script.js",
+      "svgSnippets/svg/city-illustration/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:svg:customizable-walk-cycle-with-duik-basel",
+    "kind": "svg",
+    "name": "customizable-walk-cycle-with-duik-basel",
+    "title": "Customizable walk cycle with Duik Basel",
+    "path": "svgSnippets/svg/customizable-walk-cycle-with-duik-basel",
+    "source": "https://codepen.io/airnan/pen/bmvegP",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/customizable-walk-cycle-with-duik-basel/dist/index.html",
+      "svgSnippets/svg/customizable-walk-cycle-with-duik-basel/dist/script.js",
+      "svgSnippets/svg/customizable-walk-cycle-with-duik-basel/dist/style.css",
+      "svgSnippets/svg/customizable-walk-cycle-with-duik-basel/README.md",
+      "svgSnippets/svg/customizable-walk-cycle-with-duik-basel/src/index.html",
+      "svgSnippets/svg/customizable-walk-cycle-with-duik-basel/src/script.js",
+      "svgSnippets/svg/customizable-walk-cycle-with-duik-basel/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:generative-svg-animation-w-gsap-and-react",
+    "kind": "svg",
+    "name": "generative-svg-animation-w-gsap-and-react",
+    "title": "Generative SVG + animation w/ GSAP and React",
+    "path": "svgSnippets/svg/generative-svg-animation-w-gsap-and-react",
+    "source": "https://codepen.io/natszafraniec/pen/wvzGXMW",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/generative-svg-animation-w-gsap-and-react/dist/index.html",
+      "svgSnippets/svg/generative-svg-animation-w-gsap-and-react/dist/script.js",
+      "svgSnippets/svg/generative-svg-animation-w-gsap-and-react/dist/style.css",
+      "svgSnippets/svg/generative-svg-animation-w-gsap-and-react/README.md",
+      "svgSnippets/svg/generative-svg-animation-w-gsap-and-react/src/index.html",
+      "svgSnippets/svg/generative-svg-animation-w-gsap-and-react/src/script.js",
+      "svgSnippets/svg/generative-svg-animation-w-gsap-and-react/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:svg:i-design-with-code",
+    "kind": "svg",
+    "name": "i-design-with-code",
+    "title": "I DESIGN WITH CODE ❤",
+    "path": "svgSnippets/svg/i-design-with-code",
+    "source": "https://codepen.io/chrisgannon/pen/VjWWeO",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/i-design-with-code/dist/index.html",
+      "svgSnippets/svg/i-design-with-code/dist/script.js",
+      "svgSnippets/svg/i-design-with-code/dist/style.css",
+      "svgSnippets/svg/i-design-with-code/README.md",
+      "svgSnippets/svg/i-design-with-code/src/index.html",
+      "svgSnippets/svg/i-design-with-code/src/script.js",
+      "svgSnippets/svg/i-design-with-code/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:interactive-rive-animation",
+    "kind": "svg",
+    "name": "interactive-rive-animation",
+    "title": "interactive Rive animation",
+    "path": "svgSnippets/svg/interactive-rive-animation",
+    "source": "https://codepen.io/airnan/pen/rNRyoxa",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/interactive-rive-animation/dist/index.html",
+      "svgSnippets/svg/interactive-rive-animation/dist/script.js",
+      "svgSnippets/svg/interactive-rive-animation/dist/style.css",
+      "svgSnippets/svg/interactive-rive-animation/README.md",
+      "svgSnippets/svg/interactive-rive-animation/src/index.html",
+      "svgSnippets/svg/interactive-rive-animation/src/script.js",
+      "svgSnippets/svg/interactive-rive-animation/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:markus-magnusson-s-halloween-smashdown",
+    "kind": "svg",
+    "name": "markus-magnusson-s-halloween-smashdown",
+    "title": "Markus Magnusson's Halloween Smashdown",
+    "path": "svgSnippets/svg/markus-magnusson-s-halloween-smashdown",
+    "source": "https://codepen.io/airnan/pen/MPmQQB",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/markus-magnusson-s-halloween-smashdown/dist/index.html",
+      "svgSnippets/svg/markus-magnusson-s-halloween-smashdown/dist/script.js",
+      "svgSnippets/svg/markus-magnusson-s-halloween-smashdown/dist/style.css",
+      "svgSnippets/svg/markus-magnusson-s-halloween-smashdown/README.md",
+      "svgSnippets/svg/markus-magnusson-s-halloween-smashdown/src/index.html",
+      "svgSnippets/svg/markus-magnusson-s-halloween-smashdown/src/script.js",
+      "svgSnippets/svg/markus-magnusson-s-halloween-smashdown/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:matthew-jedrzejewski-s-pigeon-pigeoff",
+    "kind": "svg",
+    "name": "matthew-jedrzejewski-s-pigeon-pigeoff",
+    "title": "Matthew Jedrzejewski's Pigeon Pigeoff",
+    "path": "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff",
+    "source": "https://codepen.io/airnan/pen/rzwKdX",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff/dist/index.html",
+      "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff/dist/script.js",
+      "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff/dist/style.css",
+      "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff/README.md",
+      "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff/src/index.html",
+      "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff/src/script.js",
+      "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:morphing-shape-with-spinning-color-stroke-svg-canvas",
+    "kind": "svg",
+    "name": "morphing-shape-with-spinning-color-stroke-svg-canvas",
+    "title": "morphing shape with spinning color stroke (svg + canvas)",
+    "path": "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas",
+    "source": "https://codepen.io/rachsmith/pen/ONVQWv",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas/dist/index.html",
+      "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas/dist/script.js",
+      "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas/dist/style.css",
+      "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas/README.md",
+      "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas/src/index.html",
+      "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas/src/script.js",
+      "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:movin-bodymovin",
+    "kind": "svg",
+    "name": "movin-bodymovin",
+    "title": "Movin bodymovin",
+    "path": "svgSnippets/svg/movin-bodymovin",
+    "source": "https://codepen.io/airnan/pen/PqjwYM",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/movin-bodymovin/dist/index.html",
+      "svgSnippets/svg/movin-bodymovin/dist/script.js",
+      "svgSnippets/svg/movin-bodymovin/dist/style.css",
+      "svgSnippets/svg/movin-bodymovin/README.md",
+      "svgSnippets/svg/movin-bodymovin/src/index.html",
+      "svgSnippets/svg/movin-bodymovin/src/script.js",
+      "svgSnippets/svg/movin-bodymovin/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:murally",
+    "kind": "svg",
+    "name": "murally",
+    "title": "murally",
+    "path": "svgSnippets/svg/murally",
+    "source": "https://codepen.io/airnan/pen/KpyYJp",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/murally/dist/index.html",
+      "svgSnippets/svg/murally/dist/script.js",
+      "svgSnippets/svg/murally/dist/style.css",
+      "svgSnippets/svg/murally/README.md",
+      "svgSnippets/svg/murally/src/index.html",
+      "svgSnippets/svg/murally/src/script.js",
+      "svgSnippets/svg/murally/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:ouroborosvg",
+    "kind": "svg",
+    "name": "ouroborosvg",
+    "title": "Ouroborosvg",
+    "path": "svgSnippets/svg/ouroborosvg",
+    "source": "https://codepen.io/airnan/pen/YxwLEg",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/ouroborosvg/dist/index.html",
+      "svgSnippets/svg/ouroborosvg/dist/script.js",
+      "svgSnippets/svg/ouroborosvg/dist/style.css",
+      "svgSnippets/svg/ouroborosvg/README.md",
+      "svgSnippets/svg/ouroborosvg/src/index.html",
+      "svgSnippets/svg/ouroborosvg/src/script.js",
+      "svgSnippets/svg/ouroborosvg/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:repeater",
+    "kind": "svg",
+    "name": "repeater",
+    "title": "Repeater",
+    "path": "svgSnippets/svg/repeater",
+    "source": "https://codepen.io/airnan/pen/BWXLGo",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/repeater/dist/index.html",
+      "svgSnippets/svg/repeater/dist/script.js",
+      "svgSnippets/svg/repeater/dist/style.css",
+      "svgSnippets/svg/repeater/README.md",
+      "svgSnippets/svg/repeater/src/index.html",
+      "svgSnippets/svg/repeater/src/script.js",
+      "svgSnippets/svg/repeater/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:shapes",
+    "kind": "svg",
+    "name": "shapes",
+    "title": "Shapes",
+    "path": "svgSnippets/svg/shapes",
+    "source": "https://codepen.io/airnan/pen/VLvVbM",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/shapes/dist/index.html",
+      "svgSnippets/svg/shapes/dist/script.js",
+      "svgSnippets/svg/shapes/dist/style.css",
+      "svgSnippets/svg/shapes/README.md",
+      "svgSnippets/svg/shapes/src/index.html",
+      "svgSnippets/svg/shapes/src/script.js",
+      "svgSnippets/svg/shapes/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:shattering-text-animation",
+    "kind": "svg",
+    "name": "shattering-text-animation",
+    "title": "Shattering Text Animation",
+    "path": "svgSnippets/svg/shattering-text-animation",
+    "source": "https://codepen.io/ARS/pen/pjypwd",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/shattering-text-animation/dist/index.html",
+      "svgSnippets/svg/shattering-text-animation/dist/script.js",
+      "svgSnippets/svg/shattering-text-animation/dist/style.css",
+      "svgSnippets/svg/shattering-text-animation/README.md",
+      "svgSnippets/svg/shattering-text-animation/src/index.html",
+      "svgSnippets/svg/shattering-text-animation/src/script.js",
+      "svgSnippets/svg/shattering-text-animation/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:svg:svg-animated-icons",
+    "kind": "svg",
+    "name": "svg-animated-icons",
+    "title": "SVG Animated icons",
+    "path": "svgSnippets/svg/svg-animated-icons",
+    "source": "https://codepen.io/airnan/pen/RazwzX",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/svg-animated-icons/dist/index.html",
+      "svgSnippets/svg/svg-animated-icons/dist/script.js",
+      "svgSnippets/svg/svg-animated-icons/dist/style.css",
+      "svgSnippets/svg/svg-animated-icons/README.md",
+      "svgSnippets/svg/svg-animated-icons/src/index.html",
+      "svgSnippets/svg/svg-animated-icons/src/script.js",
+      "svgSnippets/svg/svg-animated-icons/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:svg-wave-animation",
+    "kind": "svg",
+    "name": "svg-wave-animation",
+    "title": "SVG wave animation",
+    "path": "svgSnippets/svg/svg-wave-animation",
+    "source": "https://codepen.io/elwinvdhazel/pen/yOmezz",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/svg-wave-animation/dist/index.html",
+      "svgSnippets/svg/svg-wave-animation/dist/style.css",
+      "svgSnippets/svg/svg-wave-animation/README.md",
+      "svgSnippets/svg/svg-wave-animation/src/index.html",
+      "svgSnippets/svg/svg-wave-animation/src/style.scss"
+    ]
+  },
+  {
+    "id": "snippet:svg:text-masking-and-feturbulencenot-for-production",
+    "kind": "svg",
+    "name": "text-masking-and-feturbulencenot-for-production",
+    "title": "Text masking and feTurbulence - not for production",
+    "path": "svgSnippets/svg/text-masking-and-feturbulencenot-for-production",
+    "source": "https://codepen.io/natszafraniec/pen/abZzaRG",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/text-masking-and-feturbulencenot-for-production/dist/index.html",
+      "svgSnippets/svg/text-masking-and-feturbulencenot-for-production/dist/style.css",
+      "svgSnippets/svg/text-masking-and-feturbulencenot-for-production/README.md",
+      "svgSnippets/svg/text-masking-and-feturbulencenot-for-production/src/index.html",
+      "svgSnippets/svg/text-masking-and-feturbulencenot-for-production/src/style.css"
+    ]
+  },
+  {
+    "id": "snippet:svg:to-loop-a-loop",
+    "kind": "svg",
+    "name": "to-loop-a-loop",
+    "title": "to loop a loop",
+    "path": "svgSnippets/svg/to-loop-a-loop",
+    "source": "https://codepen.io/airnan/pen/qdyxjE",
+    "hasDist": true,
+    "files": [
+      "svgSnippets/svg/to-loop-a-loop/dist/index.html",
+      "svgSnippets/svg/to-loop-a-loop/dist/script.js",
+      "svgSnippets/svg/to-loop-a-loop/dist/style.css",
+      "svgSnippets/svg/to-loop-a-loop/README.md",
+      "svgSnippets/svg/to-loop-a-loop/src/index.html",
+      "svgSnippets/svg/to-loop-a-loop/src/script.js",
+      "svgSnippets/svg/to-loop-a-loop/src/style.css"
+    ]
+  }
+]

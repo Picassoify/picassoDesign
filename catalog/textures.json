@@ -1,0 +1,240 @@
+[
+  {
+    "id": "texture:brickwall",
+    "kind": "texture",
+    "name": "brickwall.png",
+    "path": "textures/brickwall.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:crossline-dots",
+    "kind": "texture",
+    "name": "crossline-dots.png",
+    "path": "textures/crossline-dots.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:diagonal-striped-brick",
+    "kind": "texture",
+    "name": "diagonal-striped-brick.png",
+    "path": "textures/diagonal-striped-brick.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:diagonales-decalees",
+    "kind": "texture",
+    "name": "diagonales_decalees.png",
+    "path": "textures/diagonales_decalees.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:double-bubble",
+    "kind": "texture",
+    "name": "double-bubble.png",
+    "path": "textures/double-bubble.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:foggy-birds",
+    "kind": "texture",
+    "name": "foggy-birds.png",
+    "path": "textures/foggy-birds.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:food",
+    "kind": "texture",
+    "name": "food.png",
+    "path": "textures/food.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:gplay",
+    "kind": "texture",
+    "name": "gplay.png",
+    "path": "textures/gplay.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:gray-floral",
+    "kind": "texture",
+    "name": "gray-floral.png",
+    "path": "textures/gray-floral.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:green-dust-and-scratches",
+    "kind": "texture",
+    "name": "green-dust-and-scratches.png",
+    "path": "textures/green-dust-and-scratches.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:green-fibers",
+    "kind": "texture",
+    "name": "green-fibers.png",
+    "path": "textures/green-fibers.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:hypnotize",
+    "kind": "texture",
+    "name": "hypnotize.webp",
+    "path": "textures/hypnotize.webp",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:inspiration-geometry",
+    "kind": "texture",
+    "name": "inspiration-geometry.png",
+    "path": "textures/inspiration-geometry.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:my-little-plaid",
+    "kind": "texture",
+    "name": "my-little-plaid.png",
+    "path": "textures/my-little-plaid.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:nice-snow",
+    "kind": "texture",
+    "name": "nice_snow.webp",
+    "path": "textures/nice_snow.webp",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:padded",
+    "kind": "texture",
+    "name": "padded.png",
+    "path": "textures/padded.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:pipes",
+    "kind": "texture",
+    "name": "pipes.png",
+    "path": "textures/pipes.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:psychedelic",
+    "kind": "texture",
+    "name": "psychedelic.png",
+    "path": "textures/psychedelic.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:random-grey-variations",
+    "kind": "texture",
+    "name": "random-grey-variations.png",
+    "path": "textures/random-grey-variations.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:repeated-square",
+    "kind": "texture",
+    "name": "repeated-square.png",
+    "path": "textures/repeated-square.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:ripples",
+    "kind": "texture",
+    "name": "ripples.png",
+    "path": "textures/ripples.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:sports",
+    "kind": "texture",
+    "name": "sports.png",
+    "path": "textures/sports.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:stripes-light",
+    "kind": "texture",
+    "name": "stripes-light.png",
+    "path": "textures/stripes-light.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:subtle-white-feathers",
+    "kind": "texture",
+    "name": "subtle-white-feathers.png",
+    "path": "textures/subtle-white-feathers.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:swirl",
+    "kind": "texture",
+    "name": "swirl.png",
+    "path": "textures/swirl.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:swirl-pattern",
+    "kind": "texture",
+    "name": "swirl_pattern.png",
+    "path": "textures/swirl_pattern.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:tasky",
+    "kind": "texture",
+    "name": "tasky.png",
+    "path": "textures/tasky.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:tiny-squares",
+    "kind": "texture",
+    "name": "tiny-squares.png",
+    "path": "textures/tiny-squares.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:vichy",
+    "kind": "texture",
+    "name": "vichy.png",
+    "path": "textures/vichy.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:what-the-hex",
+    "kind": "texture",
+    "name": "what-the-hex.webp",
+    "path": "textures/what-the-hex.webp",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:white-tiles",
+    "kind": "texture",
+    "name": "white-tiles.png",
+    "path": "textures/white-tiles.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:white-waves",
+    "kind": "texture",
+    "name": "white-waves.webp",
+    "path": "textures/white-waves.webp",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:xv",
+    "kind": "texture",
+    "name": "xv.png",
+    "path": "textures/xv.png",
+    "description": "tileable or overlay texture"
+  },
+  {
+    "id": "texture:zig-zag",
+    "kind": "texture",
+    "name": "zig-zag.png",
+    "path": "textures/zig-zag.png",
+    "description": "tileable or overlay texture"
+  }
+]

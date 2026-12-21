@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Mobile App &amp; Connect With Us</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #29302f;
+      color: #ffffff;
+      font-family: "Apercu Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 2rem;
+    }
+
+    .global-footer-apps-and-social-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      max-width: 360px;
+    }
+
+    .section-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .global-footer-heading {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+
+    /* App Store / Google Play Badges */
+    .global-footer-mobile-apps {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .store-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      height: 40px;
+      padding: 0 10px;
+      background: #000000;
+      border: 1px solid #a3aeac;
+      border-radius: 6px;
+      color: #ffffff;
+      text-decoration: none;
+      flex: none;
+    }
+
+    .store-badge:hover {
+      border-color: #ffffff;
+    }
+
+    .store-badge-apple {
+      min-width: 124px;
+    }
+
+    .store-badge-google {
+      min-width: 135px;
+    }
+
+    .store-icon {
+      width: 22px;
+      height: 22px;
+      flex: none;
+      display: block;
+    }
+
+    .store-text {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      line-height: 1.05;
+    }
+
+    .store-eyebrow {
+      font-size: 8px;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      color: #e0e4e3;
+      white-space: nowrap;
+    }
+
+    .store-eyebrow-caps {
+      text-transform: uppercase;
+      font-size: 7.5px;
+      letter-spacing: 0.03em;
+    }
+
+    .store-title {
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    /* Social Icons */
+    .social-footer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .social-link a {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background-color: #e0e4e3;
+      color: #141817;
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      transition: background-color 150ms ease;
+      position: relative;
+      overflow: visible;
+    }
+
+    .social-link a:hover {
+      background-color: #ffffff;
+    }
+
+    .social-link svg {
+      display: block;
+    }
+
+    .social-link a.tiktok svg {
+      width: 20px;
+      height: 22px;
+    }
+
+    .social-link a.facebook svg {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+    }
+
+    .social-link a.youtube svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .social-link a.instagram svg {
+      width: 19px;
+      height: 19px;
+      fill: currentColor;
+    }
+
+    .social-link a.pinterest svg {
+      width: 30px;
+      height: 30px;
+      transform: translateY(2.5px);
+    }
+  </style>
+</head>
+<body>
+  <div class="global-footer-apps-and-social-stack">
+    <!-- Our Mobile App -->
+    <div class="section-group">
+      <span class="global-footer-heading">Our Mobile App</span>
+      <div class="global-footer-mobile-apps">
+        <!-- App Store -->
+        <a
+          class="store-badge store-badge-apple"
+          href="https://apps.apple.com/us/app/cars-com-new-used-cars/id353263352"
+          target="_blank"
+          rel="noopener"
+          aria-label="Download on the App Store"
+        >
+          <svg class="store-icon" viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/>
+          </svg>
+          <span class="store-text">
+            <span class="store-eyebrow">Download on the</span>
+            <span class="store-title">App Store</span>
+          </span>
+        </a>
+
+        <!-- Google Play -->
+        <a
+          class="store-badge store-badge-google"
+          href="https://play.google.com/store/apps/details?id=com.cars.android&amp;hl=en_US"
+          target="_blank"
+          rel="noopener"
+          aria-label="Get it on Google Play"
+        >
+          <svg class="store-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="#00D2FF" d="M3.609 1.814L13.792 12 3.61 22.186a1.47 1.47 0 0 1-.46-.95V2.764c0-.376.17-.712.46-.95z"/>
+            <path fill="#FFCE00" d="M17.213 8.579L13.792 12l3.421 3.421 3.86-2.2c.69-.393.69-1.449 0-1.842l-3.86-2.2z"/>
+            <path fill="#00F076" d="M17.213 8.579L4.77 1.49a1.15 1.15 0 0 0-1.161.324L13.792 12l3.421-3.421z"/>
+            <path fill="#FF3A44" d="M13.792 12L3.61 22.186c.31.26.76.39 1.16.16l12.443-6.925L13.792 12z"/>
+          </svg>
+          <span class="store-text">
+            <span class="store-eyebrow store-eyebrow-caps">Get it on</span>
+            <span class="store-title">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Connect With Us -->
+    <div class="section-group">
+      <span class="global-footer-heading">Connect With Us</span>
+      <ul class="social-footer-list">
+        <li class="social-link">
+          <a aria-label="TikTok, External link" class="tiktok" href="https://www.tiktok.com/@carsdotcom" rel="noopener" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 19 21" aria-hidden="true">
+              <path fill="currentColor" fill-rule="evenodd" d="M13.975 1.568A4.832 4.832 0 0 0 16.14 4.73v.002c.775.493 1.698.78 2.688.78v3.468a8.572 8.572 0 0 1-4.937-1.552v7.048c0 3.52-2.93 6.383-6.531 6.383a6.596 6.596 0 0 1-3.743-1.157l-.002-.001C1.932 18.546.828 16.635.828 14.476c0-3.52 2.93-6.383 6.532-6.383.299 0 .592.024.88.062V11.697a3.002 3.002 0 0 0-.88-.135c-1.645 0-2.983 1.308-2.983 2.915 0 1.12.65 2.092 1.6 2.58.413.213.883.335 1.383.335 1.607 0 2.917-1.249 2.977-2.805l.006-13.9h3.548c0 .301.03.595.084.88" clip-rule="evenodd"></path>
+            </svg>
+          </a>
+        </li>
+        <li class="social-link">
+          <a aria-label="Facebook, External link" class="facebook" href="https://www.facebook.com/CarsDotCom/" rel="noopener" target="_blank">
+            <svg viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M30 15.1C30 6.75 23.28 0 15 0 6.72 0 0 6.76 0 15.1 0 22.61 5.49 28.86 12.66 30V19.45H8.85V15.1h3.8v-3.32c0-3.79 2.25-5.87 5.67-5.87 1.64 0 3.36.29 3.36.29V9.9h-1.9c-1.86 0-2.44 1.17-2.44 2.36v2.83h4.16l-.66 4.36h-3.5V30A15.07 15.07 0 0 0 30 15.1Z" fill="#e0e4e3"/>
+              <path d="M19.86 19.45l.66-4.36h-4.16v-2.83c0-1.19.58-2.36 2.44-2.36h1.9V6.2s-1.72-.29-3.36-.29c-3.42 0-5.67 2.08-5.67 5.87v3.32H8.85v4.36h3.81V30a15.2 15.2 0 0 0 3.7 0V19.45h3.5Z" fill="#141817"/>
+            </svg>
+          </a>
+        </li>
+        <li class="social-link">
+          <a aria-label="YouTube, External link" class="youtube" href="https://www.youtube.com/user/Carscom/" rel="noopener" target="_blank">
+            <svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1525 20.4924L13.1516 12.0036L21.2572 16.2626L13.1525 20.4924ZM30.95 10.5326C30.95 10.5326 30.6566 8.45073 29.7575 7.53396C28.6166 6.33017 27.3378 6.3245 26.7519 6.25464C22.5537 5.94873 16.2566 5.94873 16.2566 5.94873H16.2434C16.2434 5.94873 9.94625 5.94873 5.74813 6.25464C5.16125 6.3245 3.88344 6.33017 2.74156 7.53396C1.8425 8.45073 1.55 10.5326 1.55 10.5326C1.55 10.5326 1.25 12.9779 1.25 15.4223V17.7147C1.25 20.1601 1.55 22.6045 1.55 22.6045C1.55 22.6045 1.8425 24.6863 2.74156 25.6031C3.88344 26.8069 5.3825 26.7691 6.05 26.8947C8.45 27.127 16.25 27.1987 16.25 27.1987C16.25 27.1987 22.5537 27.1893 26.7519 26.8834C27.3378 26.8126 28.6166 26.8069 29.7575 25.6031C30.6566 24.6863 30.95 22.6045 30.95 22.6045C30.95 22.6045 31.25 20.1601 31.25 17.7147V15.4223C31.25 12.9779 30.95 10.5326 30.95 10.5326Z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </li>
+        <li class="social-link">
+          <a aria-label="Instagram, External link" class="instagram" href="https://www.instagram.com/carsdotcom/" rel="noopener" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+              <g transform="translate(1 1)">
+                <path d="M15,-1 L5,-1 C1.6862915,-1 -1,1.6862915 -1,5 L-1,15 C-1,18.3137085 1.6862915,21 5,21 L15,21 C18.3137085,21 21,18.3137085 21,15 L21,5 C21,1.6862915 18.3137085,-1 15,-1 Z M5,1 L15,1 C17.209139,1 19,2.790861 19,5 L19,15 C19,17.209139 17.209139,19 15,19 L5,19 C2.790861,19 1,17.209139 1,15 L1,5 C1,2.790861 2.790861,1 5,1 Z"></path>
+                <path d="M5.57709117 7.70878336C4.60730452 9.63553251 4.98247016 11.9670058 6.50773217 13.4922678 8.03299419 15.0175298 10.3644675 15.3926955 12.2912166 14.4229088 14.2179658 13.4531222 15.3055865 11.357031 14.9891835 9.22331652 14.6661065 7.04459556 12.9554044 5.33389346 10.7766835 5.01081652 8.64296899 4.69441347 6.54687783 5.78203422 5.57709117 7.70878336ZM10.4833165 6.98918348C11.7905491 7.18302964 12.8169704 8.2094509 13.0108165 9.51668348 13.2006583 10.7969122 12.5480859 12.0545669 11.3920364 12.6364389 10.2359869 13.2183109 8.83710295 12.9932115 7.92194574 12.0780543 7.00678853 11.1628971 6.78168914 9.76401307 7.36356114 8.60796358 7.91633953 7.50971657 9.07901181 6.86585759 10.2915332 6.96698295L10.4833165 6.98918348ZM15.51 3.5C16.0622847 3.5 16.51 3.94771525 16.51 4.5 16.51 5.01283584 16.1239598 5.43550716 15.6266211 5.49327227L15.5 5.5C14.9477153 5.5 14.5 5.05228475 14.5 4.5 14.5 3.98716416 14.8860402 3.56449284 15.3833789 3.50672773L15.51 3.5Z"></path>
+              </g>
+            </svg>
+          </a>
+        </li>
+        <li class="social-link">
+          <a aria-label="Pinterest, External link" class="pinterest" href="https://www.pinterest.com/carsdotcom/" rel="noopener" target="_blank">
+            <svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M14.3395 21.7893C13.5522 25.9318 12.6712 29.8868 9.74708 31.9487C8.8661 25.7069 11.0404 21.0208 12.0526 16.0535C10.3282 13.1669 12.2588 7.33737 15.8015 8.78068C20.2627 10.5427 11.9402 19.54 17.526 20.6646C23.1118 21.7893 25.7923 10.5239 22.1933 6.85001C16.9824 1.54536 7.04789 6.7188 8.21004 14.329C8.50995 16.2035 10.4219 16.747 8.97856 19.315C5.64206 18.5652 4.62987 15.941 4.76108 12.4171C5.16652 6.94664 9.45933 2.56671 14.9205 2.05145C21.2186 1.33917 27.1419 4.35701 28.0416 10.299C28.8663 16.9532 25.0987 24.226 18.2945 23.7012C16.8261 23.4377 15.4581 22.7764 14.3395 21.7893Z" fill="currentColor"></path>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

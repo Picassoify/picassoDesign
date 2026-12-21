@@ -1,0 +1,252 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebGL Reveal Loader</title>
+
+  <!-- CDN Links for Three.js and GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background-color: #000;
+    }
+
+    /* Loader Container */
+    .loader-container {
+      width: 100vw;
+      height: 100dvh;
+      position: fixed;
+      inset: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 100;
+      pointer-events: auto;
+    }
+
+    /* Interaction Prompt */
+    .click-prompt {
+      color: #ffffff;
+      font-size: 1.2rem;
+      letter-spacing: 4px;
+      cursor: pointer;
+      z-index: 10;
+      text-transform: uppercase;
+      user-select: none;
+    }
+
+    /* Background Canvas */
+    .webgl-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Main Website Content (Revealed later) */
+    .hero-section {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      z-index: 0;
+      background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .main-heading {
+      color: white;
+      font-size: 6vw;
+      font-weight: bold;
+      text-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Main Loader Container -->
+  <div class="loader-container">
+    <canvas class="webgl-canvas"></canvas>
+    <div class="click-prompt">Click to Reveal</div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <h1 class="main-heading">Discover the Unseen</h1>
+  </section>
+
+  <!-- WebGL Vertex Shader -->
+  <script type="x-shader/x-vertex" id="vertexShader">
+    varying vec2 vUv;
+    void main() {
+      vUv = uv;
+      gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+    }
+  </script>
+
+  <!-- WebGL Fragment Shader -->
+  <script type="x-shader/x-fragment" id="fragmentShader">
+    varying vec2 vUv;
+    uniform float uTime;
+    uniform float uTransition;
+    uniform vec2 uResolution;
+    uniform vec3 uBorderColor;
+
+    // Pseudo-random noise generator
+    float random (in vec2 st) {
+        return fract(sin(dot(st.xy, vec2(12.9898,78.233))) * 43758.5453123);
+    }
+
+    // 2D Noise
+    float noise (in vec2 st) {
+        vec2 i = floor(st);
+        vec2 f = fract(st);
+        float a = random(i);
+        float b = random(i + vec2(1.0, 0.0));
+        float c = random(i + vec2(0.0, 1.0));
+        float d = random(i + vec2(1.0, 1.0));
+        vec2 u = f * f * (3.0 - 2.0 * f);
+        return mix(a, b, u.x) + (c - a)* u.y * (1.0 - u.x) + (d - b) * u.x * u.y;
+    }
+
+    void main() {
+      // Aspect ratio correction to prevent stretched pixels
+      vec2 aspectUv = vUv;
+      aspectUv.x *= uResolution.x / uResolution.y;
+      
+      // Pixelation setup
+      float pixelSize = 40.0;
+      vec2 pUv = floor(aspectUv * pixelSize) / pixelSize;
+      
+      // Noise driven by time
+      float n = noise(pUv * 12.0 + uTime * 0.4);
+      
+      // FIXED BOUNDS: Map transition safely so it wipes 100% cleanly off the top
+      float revealThreshold = -0.2 + (uTransition * 2.5);
+      
+      // Value mapped vertically and perturbed by noise
+      float wipeVal = n + pUv.y;
+      
+      // Smooth alpha dissolving (Prevents harsh cut-offs)
+      float edgeThickness = 0.12;
+      float alpha = smoothstep(revealThreshold - edgeThickness, revealThreshold, wipeVal);
+      
+      // Glowing edge band calculation
+      float edge = smoothstep(revealThreshold - edgeThickness, revealThreshold, wipeVal) 
+                 - smoothstep(revealThreshold, revealThreshold + edgeThickness, wipeVal);
+      
+      // Base dark color for the loader
+      vec3 baseColor = vec3(0.05, 0.05, 0.06);
+      
+      // Mix base color with the glowing border
+      vec3 finalColor = mix(baseColor, uBorderColor, edge * 3.0);
+      
+      gl_FragColor = vec4(finalColor, alpha);
+    }
+  </script>
+
+  <!-- Application Logic -->
+  <script>
+    const canvas = document.querySelector('.webgl-canvas');
+    const clickPrompt = document.querySelector('.click-prompt');
+    const loaderContainer = document.querySelector('.loader-container');
+    // 1. Scene setup
+    const scene = new THREE.Scene();
+    const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+    // 2. Renderer configuration
+    const renderer = new THREE.WebGLRenderer({
+      canvas: canvas,
+      antialias: true,
+      alpha: true // Allows the canvas to become transparent
+    });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setClearColor(0x000000, 0);
+    // 3. Shaders Data & Material Setup
+    const vertexShader = document.getElementById('vertexShader').textContent;
+    const fragmentShader = document.getElementById('fragmentShader').textContent;
+    const uniforms = {
+      uTime: {
+        value: 0
+      },
+      uTransition: {
+        value: 0
+      },
+      uResolution: {
+        value: new THREE.Vector2(window.innerWidth, window.innerHeight)
+      },
+      uBorderColor: {
+        value: new THREE.Color(0xff4400)
+      } // Orange glow
+    };
+    const material = new THREE.ShaderMaterial({
+      vertexShader,
+      fragmentShader,
+      uniforms,
+      transparent: true,
+      depthWrite: false
+    });
+    const geometry = new THREE.PlaneGeometry(2, 2);
+    const mesh = new THREE.Mesh(geometry, material);
+    scene.add(mesh);
+    // 4. Handle Window Resize
+    window.addEventListener('resize', () => {
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      uniforms.uResolution.value.set(window.innerWidth, window.innerHeight);
+    });
+    // 5. Interaction Setup
+    let isRevealed = false;
+    window.addEventListener('click', () => {
+      if (isRevealed) return;
+      isRevealed = true;
+      // Move text upward and fade out
+      gsap.to(clickPrompt, {
+        y: -40,
+        opacity: 0,
+        duration: 1,
+        ease: "power2.inOut"
+      });
+      // Animate the shader transition
+      gsap.to(uniforms.uTransition, {
+        value: 1,
+        duration: 2.2,
+        ease: "power3.inOut",
+        onComplete: () => {
+          // Disable loader container interactions
+          loaderContainer.style.pointerEvents = "none";
+          document.body.style.overflow = "auto";
+        }
+      });
+    });
+    // 6. Real-time Animation Loop
+    const clock = new THREE.Clock();
+    const tick = () => {
+      const elapsedTime = clock.getElapsedTime();
+      uniforms.uTime.value = elapsedTime;
+      renderer.render(scene, camera);
+      window.requestAnimationFrame(tick);
+    };
+    tick();
+  </script>
+</body>
+
+</html>

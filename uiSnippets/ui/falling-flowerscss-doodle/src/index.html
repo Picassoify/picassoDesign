@@ -1,0 +1,59 @@
+<graph>
+  <css-doodle click-to-update>
+    :doodle {
+      @grid: 22 / 70vmin 70vmin;
+      @max-size: 800px 800px;
+      background: #475d50;
+      border-radius: 4px;
+      overflow: visible;
+      contain: initial;
+    }
+
+    --c: @p(#e8aa3e, #d7e2eb, #dcc6f5); 
+    @place-cell: center;
+
+    @random(0.7) {
+      z-index: 1;
+
+      :after {
+        content: "";
+        transform: translate(@m2(@r(±36vmin))) rotate(@r(360deg));
+        @size: 6vmin;
+        background: @doodle(
+          @grid: 3x4 / 100% 100%;
+          @size: 20%;
+          @place-cell: center;
+          border-radius: 0 100% 0 100%;
+          background: var(--c);
+          opacity: @r(0.7, 1);
+          transform: rotate(@r(360deg));
+          transform-origin: 0 0;
+
+          @match(i > 11) {
+            :after {
+              content: "";
+              z-index: 1;
+              position: absolute;
+              top: -25%;
+              left: -25%;
+              @size: 50%;
+              background: #d4603c;
+              border: 0.5px solid rgba(0, 0, 0, 0.2);
+              border-radius: 100%;
+            }
+          }
+        );
+      }
+    }
+
+    :before {
+      content: "";
+      @size: @r(1, 2)vmin;
+      border-radius: 100% 0 100% 0;
+      background: @p(#aec58d, #7c9852);
+      transform: translate(@m2(@r(±32vmin))) rotate(@r(360deg));
+      filter: drop-shadow(0.5px 0.5px 0.5px rgba(0, 0, 0, 0.7)) blur(@p(0, 1px));
+      opacity: @r(0.6, 1);
+    }
+  </css-doodle>
+</graph>

@@ -1,0 +1,40 @@
+{
+  "platform": "Google Play",
+  "verified": "2026-12-20",
+  "sources": [
+    "https://support.google.com/googleplay/android-developer/answer/9866151",
+    "https://developer.android.com/distribute/google-play/resources/icon-design-specifications"
+  ],
+  "assets": [
+    {
+      "type": "app icon",
+      "required": true,
+      "size": "512x512",
+      "format": "32-bit PNG with alpha",
+      "maxFileSize": "1024 KB",
+      "notes": "Full square. Do not bake rounded corners or a drop shadow. Play applies those."
+    },
+    {
+      "type": "feature graphic",
+      "required": true,
+      "size": "1024x500",
+      "formats": ["JPEG", "24-bit PNG no alpha"],
+      "notes": "Keep the focal point near the center."
+    },
+    {
+      "type": "phone screenshots",
+      "required": true,
+      "count": "2 to 8",
+      "formats": ["PNG", "JPEG"],
+      "maxFileSize": "8 MB",
+      "minSide": 320,
+      "maxSide": 3840,
+      "notes": "Each side between 320 and 3840. For recommendation formats, provide at least four screenshots at 1080px or larger, 16:9 or 9:16."
+    },
+    {
+      "type": "preview video cover fallback",
+      "size": "1280x720",
+      "formats": ["JPEG", "24-bit PNG no alpha"]
+    }
+  ]
+}

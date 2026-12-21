@@ -1,0 +1,181 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0a;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+section {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.intro,
+.outro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.spotlight {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding: 4rem;
+}
+
+/* Left: Counter */
+.project-index {
+  position: relative;
+  z-index: 10;
+}
+.project-index h1 {
+  font-size: 4vw;
+  font-weight: 400;
+}
+
+/* Center: Images Stack */
+.project-images {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 35vw;
+  z-index: 5;
+}
+
+.project-image {
+  width: 100%;
+  height: 50vh;
+  margin-bottom: 20vh;
+  opacity: 0.2;
+  will-change: opacity, transform;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right: Titles */
+.project-names {
+  position: absolute;
+  bottom: 4rem;
+  right: 4rem;
+  text-align: right;
+  z-index: 10;
+}
+
+.project-name {
+  font-size: 3rem;
+  color: #444;
+  line-height: 1.2;
+  transition: color 0.3s ease;
+  will-change: color, transform;
+}
+/* Base Styles (Keep your existing resets and font imports) */
+:root {
+  --accent-color: #fff;
+  --muted-color: #444;
+}
+
+/* ... existing body and section styles ... */
+
+/* The Spotlight Container */
+.spotlight {
+  position: relative;
+  display: flex;
+  flex-direction: row; /* Default side-by-side */
+  justify-content: space-between;
+  padding: 4rem;
+  height: 100vh;
+}
+
+/* Adjusting the columns for Desktop */
+.project-index {
+  width: 20%;
+  z-index: 10;
+}
+.project-images {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30vw;
+  z-index: 5;
+}
+.project-names {
+  width: 30%;
+  text-align: right;
+  z-index: 10;
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+/* Tablet (Screens below 1024px) */
+@media (max-width: 1024px) {
+  .project-images {
+    width: 50vw; /* Make images wider */
+  }
+  .project-name {
+    font-size: 2.5rem;
+  }
+}
+
+/* Mobile (Screens below 768px) */
+@media (max-width: 768px) {
+  .spotlight {
+    flex-direction: column; /* Stack vertically */
+    padding: 2rem;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  /* Move Counter to top left */
+  .project-index {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+  .project-index h1 {
+    font-size: 2rem;
+  }
+
+  /* Centered Image Stack */
+  .project-images {
+    position: relative; /* Remove absolute positioning */
+    left: 0;
+    transform: none;
+    width: 80vw;
+    height: 50vh; /* Controlled height for mobile */
+    margin: 2rem 0;
+  }
+
+  .project-image {
+    height: 40vh; /* Slightly smaller images */
+    margin-bottom: 10vh;
+  }
+
+  /* Move Titles to the bottom */
+  .project-names {
+    width: 100%;
+    text-align: center;
+    position: relative;
+    right: 0;
+    bottom: 0;
+    margin-top: auto;
+  }
+
+  .project-name {
+    font-size: 1.8rem;
+  }
+}

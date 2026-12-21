@@ -1,0 +1,22 @@
+{
+  "id": "match-cut-workflow-search",
+  "file": "match-cut-workflow-search.mp4",
+  "source": "local library",
+  "duration": 107.157234,
+  "width": 720,
+  "height": 1280,
+  "fps": "30/1",
+  "sheet": "videoInspiration/refs/match-cut-workflow-search/sheet.jpg",
+  "frames": "videoInspiration/refs/match-cut-workflow-search/frames",
+  "notes": "videoInspiration/refs/match-cut-workflow-search/notes.md",
+  "kind": "match-cut-workflow",
+  "title": "Match-cut workflow: archive search",
+  "summary": "Agent searches public archives for clocks, horses, plates, and circular motifs, then checks whether the subject can sit on the same center.",
+  "steal": [
+    "Query the archive with the subject name",
+    "Reject images where the subject is tiny or off-center"
+  ],
+  "reject": [
+    "Downloading a pile of images with no alignment check"
+  ]
+}

@@ -1,0 +1,98 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+:root {
+  --ink: #000;
+  --light: #e8ecec;
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  overflow: hidden;
+}
+
+.stage {
+  --frame: 2.8cqw;
+  --block: 6.3em; /* 5 lines + 2 blank, line-height .9 */
+
+  position: relative;
+  width: min(100vw, 75vh);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  container-type: size;
+  background: var(--ink);
+  font-family: var(--font);
+}
+
+/* ---------- scrolling type ---------- */
+.type {
+  position: absolute;
+  inset: 0 0 auto;
+  padding-left: 4.2cqw;
+  color: #fff;
+  font-size: 7.6cqh;
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.block {
+  height: var(--block);
+}
+
+/* ---------- lens ---------- */
+.lens {
+  position: absolute;
+  inset: var(--frame);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--ink);
+  clip-path: polygon(50% 50%, 50% 50%, 50% 50%);
+}
+
+/* children of the lens re-align to the stage, so the copy sits exactly on the original */
+.lens__type,
+.numerals {
+  position: absolute;
+  inset: calc(var(--frame) * -1);
+}
+
+.lens__type {
+  filter: blur(1.1cqh);
+}
+
+.lens__tint {
+  position: absolute;
+  inset: 0;
+  background: var(--light);
+  mix-blend-mode: difference;
+}
+
+/* ---------- numerals ---------- */
+.numerals__row {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: var(--ink);
+  font-size: 47cqh;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.1em;
+  text-indent: -0.1em; /* balance the trailing letter-spacing */
+  white-space: nowrap;
+  will-change: transform;
+}

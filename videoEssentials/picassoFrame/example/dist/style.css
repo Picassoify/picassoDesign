@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: -apple-system, system-ui, sans-serif;
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+#grid {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#original {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#status {
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.6;
+}

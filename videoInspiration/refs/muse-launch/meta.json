@@ -1,0 +1,24 @@
+{
+  "id": "muse-launch",
+  "file": "muse-launch.mp4",
+  "source": "local library",
+  "duration": 82.56,
+  "width": 1920,
+  "height": 1080,
+  "fps": "24/1",
+  "sheet": "videoInspiration/refs/muse-launch/sheet.jpg",
+  "frames": "videoInspiration/refs/muse-launch/frames",
+  "notes": "videoInspiration/refs/muse-launch/notes.md",
+  "kind": "launch",
+  "title": "Muse product launch",
+  "summary": "Longer product film. Soft white field, large type, real chat and calendar UI, phone mock, one claim at a time.",
+  "steal": [
+    "Readable type",
+    "Real interface",
+    "Quiet backgrounds"
+  ],
+  "reject": [
+    "Crowded frames",
+    "Hype copy"
+  ]
+}

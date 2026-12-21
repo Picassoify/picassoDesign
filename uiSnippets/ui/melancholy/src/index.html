@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melancholy</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="stage" aria-label="deep intelligent sound #115, 19.03 22:00, 103fm">
+      <!-- sharp type on black -->
+      <div class="type" data-type aria-hidden="true"></div>
+
+      <!-- rotating lens: blurred copy of the type, inverted by a difference tint -->
+      <div class="lens" data-lens aria-hidden="true">
+        <div class="lens__type">
+          <div class="type" data-type></div>
+        </div>
+        <div class="lens__tint"></div>
+        <div class="numerals" data-numerals></div>
+      </div>
+    </main>
+
+    <template id="block">
+      <p class="block">deep<br>intelligent sound<br>#115<br>19.03_22:00<br>103fm</p>
+    </template>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

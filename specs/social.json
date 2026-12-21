@@ -1,0 +1,74 @@
+{
+  "platform": "social profiles and headers",
+  "verified": "2026-12-20",
+  "notes": "Prefer official help pages. Where a platform publishes no pixel size, this file says so.",
+  "assets": [
+    {
+      "platform": "X",
+      "type": "profile photo",
+      "size": "400x400",
+      "maxFileSize": "2 MB",
+      "formats": ["JPEG", "PNG", "GIF"],
+      "source": "https://help.x.com/"
+    },
+    {
+      "platform": "X",
+      "type": "header",
+      "size": "1500x500",
+      "aspectRatio": "3:1",
+      "notes": "Profile photo overlaps the lower left."
+    },
+    {
+      "platform": "LinkedIn",
+      "type": "profile background",
+      "size": "1584x396",
+      "aspectRatio": "4:1",
+      "maxFileSize": "8 MB",
+      "formats": ["JPG", "PNG"],
+      "notes": "Keep text to the right half. Profile photo covers lower left."
+    },
+    {
+      "platform": "LinkedIn",
+      "type": "company logo",
+      "size": "400x400",
+      "minimum": "268x268",
+      "maxFileSize": "3 MB"
+    },
+    {
+      "platform": "LinkedIn",
+      "type": "company cover",
+      "size": "1512x256",
+      "maxFileSize": "3 MB"
+    },
+    {
+      "platform": "Instagram",
+      "type": "feed portrait",
+      "recommended": "1080x1350",
+      "aspectRatio": "4:5",
+      "source": "https://help.instagram.com/"
+    },
+    {
+      "platform": "Instagram",
+      "type": "profile photo",
+      "notes": "Shown as a circle. Instagram Help does not publish a required pixel size. Upload a square larger than the display size."
+    },
+    {
+      "platform": "TikTok",
+      "type": "video cover",
+      "recommended": "1080x1920",
+      "aspectRatio": "9:16",
+      "notes": "Keep captions and UI chrome out of the bottom and right edges."
+    },
+    {
+      "platform": "TikTok",
+      "type": "profile photo",
+      "minimum": "20x20",
+      "notes": "Shown as a circle. Upload a square larger than the display size."
+    },
+    {
+      "platform": "Facebook",
+      "type": "link preview",
+      "see": "specs/open-graph.json"
+    }
+  ]
+}

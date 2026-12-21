@@ -1,0 +1,29 @@
+.animation {
+	height: 100vh;
+	background: #9ab3f5;
+}
+
+.scene {
+	height: 100%;
+	width: 100%;
+}
+
+.btn {
+	position: fixed;
+	top: 15px;
+	right: 30px;
+	padding: 0;
+	background: transparent;
+	border: none;
+	color: #2d3436;
+	font-family: "Sacramento";
+	font-size: 2rem;
+	cursor: pointer;
+	
+	&:active,
+	&:focus {
+		text-decoration: underline;
+		border: none;
+		outline: none;
+	}
+}

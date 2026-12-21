@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cursor-Driven Image Flock | Codegrid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@8..144,400..600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Google Sans Flex", "Inter", sans-serif;
+    }
+
+    .spotlight {
+      position: relative;
+      height: 100vh;
+      background-color: #0f0f0f;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .cluster-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .spotlight h1 {
+      width: 40%;
+      text-align: center;
+      font-size: clamp(3rem, 5vw, 5rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    @media (max-width: 1000px) {
+      .spotlight h1 {
+        width: 100%;
+        padding: 0 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="spotlight">
+    <h1>Be among the first to try spotlight</h1>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <script>
+    // Public stock images mapped to 1..12 so config.imagePath(i) works directly
+    const stockImages = [
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1488161628813-04466f872be2?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80"
+    ];
+
+    // Exact config from screenshot at 3:05
+    const config = {
+      imageCount: 12,
+      imagePath: (i) => stockImages[(i - 1) % stockImages.length], // Replaces `/img${i}.jpg` with public stock URLs
+      gridSizeDesktop: 0.075,
+      gridSizeMobile: 0.05,
+      gridSpacing: 0.05,
+      mobileBreakpoint: 1000,
+      cursorReach: 0.35,
+      maxImageScale: 3.5,
+      driftSpeed: 65,
+      followSpeed: 5,
+      revealDuration: 0.5,
+    };
+
+    const spotlight = document.querySelector(".spotlight");
+    const canvas = document.createElement("canvas");
+    canvas.className = "cluster-canvas";
+    spotlight.prepend(canvas);
+    const ctx = canvas.getContext("2d");
+
+    let vw = window.innerWidth;
+    let vh = window.innerHeight;
+    let cellSize = 0;
+    let spacing = 0;
+    let step = 0;
+    let cols = 0;
+    let rows = 0;
+    let cursorReachPx = 0;
+
+    function updateGrid() {
+      vw = window.innerWidth;
+      vh = window.innerHeight;
+
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = vw * dpr;
+      canvas.height = vh * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const gridRatio =
+        vw <= config.mobileBreakpoint
+          ? config.gridSizeMobile
+          : config.gridSizeDesktop;
+
+      cellSize = vh * gridRatio;
+      spacing = vh * config.gridSpacing;
+      step = cellSize + spacing;
+
+      cols = Math.ceil(vw / step) + 2;
+      rows = Math.ceil(vh / step) + 2;
+      cursorReachPx = Math.min(vw, vh) * config.cursorReach;
+    }
+
+    updateGrid();
+    window.addEventListener("resize", updateGrid);
+
+    // Load all 12 images using config.imageCount and config.imagePath(i)
+    const images = [];
+    for (let i = 1; i <= config.imageCount; i++) {
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = () => images.push(img);
+      img.src = config.imagePath(i);
+    }
+
+    function getCellImage(col, row) {
+      const index = Math.abs(col * 11 + row * 7) % images.length;
+      return images[index];
+    }
+
+    const mouse = { x: vw / 2, y: vh / 2 };
+    const focal = { x: vw / 2, y: vh / 2 };
+
+    window.addEventListener(
+      "mousemove",
+      (e) => {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+      },
+      { passive: true }
+    );
+
+    function wrapAround(value, min, max) {
+      const range = max - min;
+      return ((((value - min) % range) + range) % range) + min;
+    }
+
+    function cursorInfluence(distance) {
+      if (distance >= cursorReachPx) return 0;
+      const norm = distance / cursorReachPx;
+      const t = 1 - norm * norm;
+      return t * t;
+    }
+
+    const clusterReveal = { intensity: 0 };
+
+    function drawCluster(time, deltaTime) {
+      const dt = deltaTime / 1000;
+      focal.x += (mouse.x - focal.x) * config.followSpeed * dt;
+      focal.y += (mouse.y - focal.y) * config.followSpeed * dt;
+
+      ctx.clearRect(0, 0, vw, vh);
+      if (images.length === 0) return;
+
+      const driftX = time * config.driftSpeed;
+      const driftY = -time * config.driftSpeed;
+
+      const minX = -step;
+      const maxX = (cols - 1) * step;
+      const minY = -step;
+      const maxY = (rows - 1) * step;
+
+      for (let row = 0; row < rows; row++) {
+        for (let col = 0; col < cols; col++) {
+          const x = wrapAround(col * step + driftX, minX, maxX);
+          const y = wrapAround(row * step + driftY, minY, maxY);
+
+          const centerX = x + cellSize / 2;
+          const centerY = y + cellSize / 2;
+
+          const dist = Math.hypot(centerX - focal.x, centerY - focal.y);
+          if (dist >= cursorReachPx) continue;
+
+          const img = getCellImage(col, row);
+          const aspect = img.naturalWidth / img.naturalHeight || 1;
+
+          let fitW = cellSize;
+          let fitH = cellSize;
+          if (aspect > 1) {
+            fitH = cellSize / aspect;
+          } else {
+            fitW = cellSize * aspect;
+          }
+
+          const influence = cursorInfluence(dist);
+          const scale = influence * config.maxImageScale * clusterReveal.intensity;
+
+          const drawW = fitW * scale;
+          const drawH = fitH * scale;
+          const drawX = centerX - drawW / 2;
+          const drawY = centerY - drawH / 2;
+
+          ctx.drawImage(img, drawX, drawY, drawW, drawH);
+        }
+      }
+    }
+
+    gsap.ticker.add(drawCluster);
+    gsap.to(clusterReveal, {
+      intensity: 1,
+      duration: config.revealDuration,
+    });
+  </script>
+</body>
+</html>

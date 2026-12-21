@@ -1,0 +1,65 @@
+body,
+html {
+  background-color: #ffg;
+  margin: 0px;
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#lottie {
+  background-color: #ccc;
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: hidden;
+  transform: translate3d(0, 0, 0);
+  /*display:none;*/
+}
+
+#start-button {
+  background-color: #333;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 150px;
+  height: 50px;
+  margin: auto;
+  border-radius: 5px;
+  border: 1px solid white;
+  color: white;
+  cursor: pointer;
+  display: none;
+}
+
+#start-button:hover {
+  background-color: #444;
+}
+
+#input-container, #volume-container {
+  position: absolute;
+  bottom: 0;
+  margin: auto;
+  width: 250px;
+  display: flex;
+}
+
+#input-container {
+  left: 10px;
+}
+
+#volume-container {
+  right: 10px;
+  width: 200px;
+}
+
+#speed, #volume {
+  margin-right: 8px;
+}
+
+#speed-label, #volume-label {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}

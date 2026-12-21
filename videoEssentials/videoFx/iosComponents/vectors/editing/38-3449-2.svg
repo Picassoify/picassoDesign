@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="14" height="7" viewBox="0 0 14 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-54.3656" y="-54.3656" width="122.731" height="115.731"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(27.18px);clip-path:url(#bgblur_0_0_21_clip_path);height:100%;width:100%"></div></foreignObject><path id="notch" data-figma-bg-blur-radius="54.3656" d="M0.0703535 0L0 0.0696535L7 7L14 0.0696535L13.9296 0H0.0703535Z" fill-rule="evenodd" clip-rule="evenodd" fill="#3A3A3C"/>
+<defs>
+<clipPath id="bgblur_0_0_21_clip_path" transform="translate(54.3656 54.3656)"><path fill-rule="evenodd" clip-rule="evenodd" d="M0.0703535 0L0 0.0696535L7 7L14 0.0696535L13.9296 0H0.0703535Z"/>
+</clipPath></defs>
+</svg>

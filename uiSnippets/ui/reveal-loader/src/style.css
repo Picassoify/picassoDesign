@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: #000;
+}
+
+/* Loader Stays Above Content */
+.loader-container {
+  width: 100vw;
+  height: 100dvh;
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  pointer-events: auto;
+}
+
+/* Interaction Prompt */
+.click-prompt {
+  color: #ffffff;
+  font-size: 1.2rem;
+  letter-spacing: 4px;
+  cursor: pointer;
+  z-index: 10;
+  text-transform: uppercase;
+}
+
+/* Background Canvas */
+.webgl-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Main Website Content */
+.hero-section {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 0;
+}
+
+.main-heading {
+  color: white;
+  font-size: 6vw;
+  font-weight: bold;
+  text-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+}

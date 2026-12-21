@@ -1,0 +1,30 @@
+{
+  "platform": "web favicon and app icons",
+  "verified": "2026-12-20",
+  "sources": [
+    "https://html.spec.whatwg.org/multipage/links.html#rel-icon",
+    "https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html"
+  ],
+  "assets": [
+    {
+      "type": "favicon.ico",
+      "sizes": ["16x16", "32x32", "48x48"],
+      "notes": "ICO can hold multiple sizes. Keep the mark readable at 16px."
+    },
+    {
+      "type": "png icon",
+      "sizes": ["32x32", "192x192", "512x512"]
+    },
+    {
+      "type": "apple-touch-icon",
+      "size": "180x180",
+      "format": "PNG",
+      "notes": "No transparency. iOS applies the mask."
+    },
+    {
+      "type": "svg icon",
+      "format": "SVG",
+      "notes": "Useful as a modern favicon. Still ship a PNG or ICO fallback."
+    }
+  ]
+}

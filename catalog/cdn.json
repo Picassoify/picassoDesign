@@ -1,0 +1,7 @@
+{
+  "name": "picasso-design",
+  "url": "https://picasso-design.nic-58f.workers.dev",
+  "health": "https://picasso-design.nic-58f.workers.dev/health",
+  "search": "https://picasso-design.nic-58f.workers.dev/search?q=food%20hero&kind=inspiration&limit=6",
+  "note": "Public read-only library. Files over 25 MiB stay in the local Design folder."
+}

@@ -1,0 +1,1948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SliceCraft — Material & Pattern Pie Chart Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg-app: #141414;
+      --bg-panel: #1a1a1a;
+      --bg-elevated: #222222;
+      --border: #2a2a2a;
+      --border-strong: #3a3a3a;
+      --text-primary: #f2f2f2;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --accent: #de7356;
+      --accent-hover: #e88469;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--bg-app);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow: hidden;
+    }
+
+    .font-mono-num {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Custom subtle scrollbars */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #333;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #444;
+    }
+
+    /* Range slider styling */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 4px;
+      background: #2f2f2f;
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--accent);
+      cursor: pointer;
+      border: 2px solid #1a1a1a;
+      box-shadow: 0 0 0 1px rgba(222, 115, 86, 0.35);
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--accent);
+      cursor: pointer;
+      border: 2px solid #1a1a1a;
+    }
+
+    input[type="color"] {
+      -webkit-appearance: none;
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      width: 30px;
+      height: 26px;
+      padding: 0;
+      background: transparent;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    input[type="color"]::-webkit-color-swatch-wrapper {
+      padding: 0;
+    }
+    input[type="color"]::-webkit-color-swatch {
+      border: none;
+    }
+
+    /* Backdrop modes for center stage */
+    .stage-bg-dark {
+      background:
+        radial-gradient(circle at 46% 48%, rgba(46, 66, 79, 0.42) 0%, rgba(17, 24, 30, 0) 60%),
+        #11181e;
+    }
+    .stage-bg-light {
+      background: #f8f8f7;
+    }
+    .stage-bg-grid {
+      background-color: #161616;
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.045) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .stage-bg-transparent {
+      background-color: #202020;
+      background-image:
+        linear-gradient(45deg, #2a2a2a 25%, transparent 25%),
+        linear-gradient(-45deg, #2a2a2a 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #2a2a2a 75%),
+        linear-gradient(-45deg, transparent 75%, #2a2a2a 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 500;
+      border-radius: 6px;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+    .btn-primary:active {
+      transform: translateY(1px);
+    }
+
+    .btn-surface {
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-weight: 500;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-surface:hover {
+      background: #2b2b2b;
+      border-color: var(--border-strong);
+    }
+
+    .slice-interactive {
+      cursor: pointer;
+      transition: filter 0.18s ease;
+    }
+    .slice-interactive:hover {
+      filter: brightness(1.06);
+    }
+
+    .tab-btn {
+      position: relative;
+      color: var(--text-secondary);
+      transition: color 0.15s ease;
+    }
+    .tab-btn.active {
+      color: var(--text-primary);
+    }
+    .tab-btn.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 2px;
+      background: var(--accent);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      background: #222222;
+      color: #f2f2f2;
+      border: 1px solid #3a3a3a;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 60;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive sidebar toggle on mobile */
+    @media (max-width: 900px) {
+      #inspectorSidebar {
+        position: fixed;
+        top: 52px;
+        right: 0;
+        bottom: 0;
+        z-index: 40;
+        transform: translateX(100%);
+        transition: transform 0.22s ease;
+        box-shadow: -12px 0 32px rgba(0, 0, 0, 0.5);
+      }
+      #inspectorSidebar.mobile-open {
+        transform: translateX(0);
+      }
+    }
+  </style>
+</head>
+<body class="flex flex-col h-screen w-screen overflow-hidden">
+
+  <!-- TOP TOOLBAR -->
+  <header class="h-[52px] shrink-0 bg-[#181818] border-b border-[#2a2a2a] px-3 sm:px-4 flex items-center justify-between gap-2 z-30">
+    <!-- Brand -->
+    <div class="flex items-center gap-2.5 shrink-0">
+      <div class="w-7 h-7 rounded-md bg-[#de7356] flex items-center justify-center shrink-0">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21.21 15.89A10 10 0 1 1 8 2.83"/>
+          <path d="M22 12A10 10 0 0 0 12 2v10z"/>
+        </svg>
+      </div>
+      <div class="leading-tight">
+        <div class="text-[13px] font-semibold tracking-tight text-white">SliceCraft</div>
+        <div class="hidden sm:block text-[10px] text-zinc-400">Material &amp; Pattern Pie Studio</div>
+      </div>
+    </div>
+
+    <!-- Preset Selector -->
+    <div class="flex items-center gap-2 min-w-0 flex-1 max-w-md justify-center">
+      <label for="presetSelect" class="hidden md:inline text-[11px] text-zinc-400 shrink-0">Preset</label>
+      <select id="presetSelect" class="w-full max-w-[230px] bg-[#222222] text-zinc-100 text-[12px] border border-[#323232] rounded-md px-2.5 py-1.5 outline-none focus:border-[#de7356] cursor-pointer">
+      </select>
+    </div>
+
+    <!-- Action Controls -->
+    <div class="flex items-center gap-1.5 shrink-0">
+      <button id="toggleOpenCloseBtn" class="btn-primary text-[12px] px-3 py-1.5 flex items-center gap-1.5">
+        <svg id="playIcon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+        </svg>
+        <span id="toggleOpenCloseLabel">Close</span>
+      </button>
+
+      <button id="replayBtn" title="Replay Open Animation" class="btn-surface text-[12px] px-2.5 py-1.5 flex items-center gap-1">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="1 4 1 10 7 10"></polyline>
+          <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+        </svg>
+        <span class="hidden sm:inline">Replay</span>
+      </button>
+
+      <button id="resetBtn" title="Reset to Default Preset" class="btn-surface text-[12px] px-2.5 py-1.5 hidden sm:inline-flex items-center">
+        Reset
+      </button>
+
+      <!-- Export Dropdown -->
+      <div class="relative">
+        <button id="exportMenuBtn" class="btn-surface text-[12px] px-2.5 py-1.5 flex items-center gap-1">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span class="hidden sm:inline">Export</span>
+        </button>
+        <div id="exportDropdown" class="hidden absolute right-0 mt-1.5 w-40 bg-[#1e1e1e] border border-[#323232] rounded-lg shadow-xl py-1 z-50">
+          <button id="exportSvgBtn" class="w-full text-left px-3 py-1.5 text-[12px] text-zinc-200 hover:bg-[#2a2a2a] flex items-center justify-between">
+            <span>Download SVG</span>
+            <span class="text-[10px] text-zinc-500 font-mono-num">.svg</span>
+          </button>
+          <button id="exportPngBtn" class="w-full text-left px-3 py-1.5 text-[12px] text-zinc-200 hover:bg-[#2a2a2a] flex items-center justify-between">
+            <span>Download PNG</span>
+            <span class="text-[10px] text-zinc-500 font-mono-num">2x</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Inspector Toggle -->
+      <button id="mobileSidebarToggle" class="md:hidden btn-surface text-[12px] px-2.5 py-1.5" aria-label="Toggle Inspector">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <div class="flex flex-1 min-h-0 w-full overflow-hidden">
+
+    <!-- CENTER CANVAS STAGE -->
+    <main id="canvasStage" class="flex-1 min-w-0 relative flex items-center justify-center p-4 sm:p-8 overflow-hidden stage-bg-dark">
+      <!-- Custom Background Image Layer -->
+      <div id="customBgLayer" class="absolute inset-0 bg-cover bg-center pointer-events-none hidden"></div>
+      <div id="customBgOverlay" class="absolute inset-0 bg-black/30 pointer-events-none hidden"></div>
+
+      <!-- Live Chart Wrapper -->
+      <div class="relative z-10 w-full h-full flex items-center justify-center">
+        <svg id="chartSvg" viewBox="0 0 800 580" class="w-full h-full max-w-[920px] max-h-[680px] select-none overflow-visible" role="img" aria-label="SliceCraft interactive pie chart">
+          <defs id="chartDefs"></defs>
+          <g id="chartRoot"></g>
+        </svg>
+      </div>
+
+      <!-- Bottom-left status pill -->
+      <div class="absolute bottom-3 left-3 z-20 flex items-center gap-2 bg-[#1a1a1a]/90 border border-[#2a2a2a] rounded-md px-2.5 py-1 text-[11px] text-zinc-400 backdrop-blur-sm">
+        <span id="stageStatusDot" class="w-1.5 h-1.5 rounded-full bg-[#de7356]"></span>
+        <span id="stageStatusText" class="font-mono-num">Open · 100%</span>
+        <span class="text-zinc-600">|</span>
+        <span class="hidden sm:inline">Click any slice to edit</span>
+      </div>
+    </main>
+
+    <!-- RIGHT INSPECTOR SIDEBAR -->
+    <aside id="inspectorSidebar" class="w-[330px] shrink-0 bg-[#1a1a1a] border-l border-[#2a2a2a] flex flex-col min-h-0">
+      <!-- Tabs -->
+      <div class="h-[40px] shrink-0 border-b border-[#2a2a2a] flex px-2">
+        <button class="tab-btn active flex-1 text-[12px] font-medium" data-tab="slices">Slices</button>
+        <button class="tab-btn flex-1 text-[12px] font-medium" data-tab="style">Style</button>
+        <button class="tab-btn flex-1 text-[12px] font-medium" data-tab="animate">Animate</button>
+      </div>
+
+      <!-- Tab Panels -->
+      <div class="flex-1 overflow-y-auto p-3.5 space-y-4">
+
+        <!-- TAB: SLICES -->
+        <section id="tab-slices" class="space-y-3">
+          <div class="flex items-center justify-between">
+            <div class="text-[11px] uppercase tracking-wider text-zinc-400 font-medium">Data Slices</div>
+            <button id="addSliceBtn" class="btn-surface text-[11px] px-2.5 py-1 flex items-center gap-1">
+              <span>+ Add Slice</span>
+            </button>
+          </div>
+
+          <!-- Slice List -->
+          <div id="sliceList" class="space-y-1.5 max-h-[180px] overflow-y-auto pr-0.5"></div>
+
+          <!-- Selected Slice Editor -->
+          <div id="sliceEditor" class="bg-[#151515] border border-[#2a2a2a] rounded-lg p-3 space-y-3">
+            <div class="flex items-center justify-between border-b border-[#262626] pb-2">
+              <div class="text-[11px] font-semibold text-zinc-200 uppercase tracking-wider">Edit Selected Slice</div>
+              <div class="flex items-center gap-1">
+                <button id="moveUpBtn" title="Move Up" class="btn-surface px-1.5 py-0.5 text-[11px]">↑</button>
+                <button id="moveDownBtn" title="Move Down" class="btn-surface px-1.5 py-0.5 text-[11px]">↓</button>
+                <button id="deleteSliceBtn" title="Delete Slice" class="btn-surface px-1.5 py-0.5 text-[11px] text-red-400 hover:text-red-300">✕</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block text-[10px] text-zinc-400 mb-1">Label</label>
+                <input id="sliceLabelInput" type="text" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1 text-[12px] text-white outline-none focus:border-[#de7356]" />
+              </div>
+              <div>
+                <label class="block text-[10px] text-zinc-400 mb-1">Value</label>
+                <input id="sliceValueInput" type="number" min="0.1" step="0.1" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1 text-[12px] text-white font-mono-num outline-none focus:border-[#de7356]" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-[10px] text-zinc-400 mb-1">Sublabel (optional)</label>
+              <input id="sliceSublabelInput" type="text" placeholder="(small aggregate)" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1 text-[12px] text-white outline-none focus:border-[#de7356]" />
+            </div>
+
+            <div>
+              <label class="block text-[10px] text-zinc-400 mb-1">Fill Type</label>
+              <div class="grid grid-cols-3 gap-1 bg-[#202020] p-1 rounded-md border border-[#2c2c2c]">
+                <button data-fill="photo" class="fill-type-btn text-[11px] py-1 rounded text-zinc-300">Photo</button>
+                <button data-fill="pattern" class="fill-type-btn text-[11px] py-1 rounded text-zinc-300">Pattern</button>
+                <button data-fill="solid" class="fill-type-btn text-[11px] py-1 rounded text-zinc-300">Solid</button>
+              </div>
+            </div>
+
+            <!-- Photo Fill Options -->
+            <div id="photoControls" class="space-y-2.5 hidden">
+              <div>
+                <label class="block text-[10px] text-zinc-400 mb-1">Image URL</label>
+                <input id="sliceImageUrlInput" type="text" placeholder="https://images.unsplash.com/..." class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1 text-[11px] text-zinc-200 outline-none focus:border-[#de7356]" />
+              </div>
+              <div class="flex items-center gap-2">
+                <label class="btn-surface text-[11px] px-2.5 py-1 cursor-pointer flex-1 text-center">
+                  Upload Local Image
+                  <input id="sliceImageFileInput" type="file" accept="image/*" class="hidden" />
+                </label>
+              </div>
+              <div>
+                <div class="text-[10px] text-zinc-400 mb-1">Quick Unsplash Textures</div>
+                <div id="unsplashPicker" class="grid grid-cols-4 gap-1.5"></div>
+              </div>
+            </div>
+
+            <!-- Pattern Fill Options -->
+            <div id="patternControls" class="space-y-2.5 hidden">
+              <div>
+                <label class="block text-[10px] text-zinc-400 mb-1">Vector Pattern</label>
+                <select id="slicePatternSelect" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1.5 text-[12px] text-white outline-none focus:border-[#de7356]"></select>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <div class="flex items-center justify-between bg-[#202020] border border-[#2d2d2d] rounded px-2 py-1">
+                  <span class="text-[10px] text-zinc-400">Foreground</span>
+                  <input id="slicePatternFgInput" type="color" />
+                </div>
+                <div class="flex items-center justify-between bg-[#202020] border border-[#2d2d2d] rounded px-2 py-1">
+                  <span class="text-[10px] text-zinc-400">Background</span>
+                  <input id="slicePatternBgInput" type="color" />
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-[10px] text-zinc-400 mb-1">
+                  <span>Pattern Scale</span>
+                  <span id="patternScaleVal" class="font-mono-num">1.0x</span>
+                </div>
+                <input id="slicePatternScaleInput" type="range" min="0.4" max="2.5" step="0.1" />
+              </div>
+              <div>
+                <div class="flex justify-between text-[10px] text-zinc-400 mb-1">
+                  <span>Pattern Rotation</span>
+                  <span id="patternRotVal" class="font-mono-num">0°</span>
+                </div>
+                <input id="slicePatternRotInput" type="range" min="0" max="180" step="5" />
+              </div>
+            </div>
+
+            <!-- Solid Color Control -->
+            <div id="solidControls" class="hidden">
+              <div class="flex items-center justify-between bg-[#202020] border border-[#2d2d2d] rounded px-2.5 py-1.5">
+                <span class="text-[11px] text-zinc-300">Slice Color</span>
+                <input id="sliceColorInput" type="color" />
+              </div>
+            </div>
+
+            <!-- Tint Overlay & Explode -->
+            <div class="space-y-2 pt-1 border-t border-[#262626]">
+              <div id="overlayControl">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-[10px] text-zinc-400">Tint Overlay</span>
+                  <div class="flex items-center gap-1.5">
+                    <span id="overlayOpacityVal" class="text-[10px] font-mono-num text-zinc-300">0%</span>
+                    <input id="sliceTintColorInput" type="color" class="!w-5 !h-4" />
+                  </div>
+                </div>
+                <input id="sliceTintOpacityInput" type="range" min="0" max="0.85" step="0.05" />
+              </div>
+              <div>
+                <div class="flex justify-between text-[10px] text-zinc-400 mb-1">
+                  <span>Explode Offset</span>
+                  <span id="explodeVal" class="font-mono-num">0px</span>
+                </div>
+                <input id="sliceExplodeInput" type="range" min="0" max="42" step="1" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB: STYLE -->
+        <section id="tab-style" class="space-y-4 hidden">
+          <div class="space-y-2.5">
+            <div class="text-[11px] uppercase tracking-wider text-zinc-400 font-medium">Typography &amp; Text</div>
+            <div>
+              <label class="block text-[10px] text-zinc-400 mb-1">Chart Title</label>
+              <input id="titleInput" type="text" placeholder="Optional title..." class="w-full bg-[#202020] border border-[#303030] rounded px-2.5 py-1.5 text-[12px] text-white outline-none focus:border-[#de7356]" />
+            </div>
+            <div>
+              <label class="block text-[10px] text-zinc-400 mb-1">Title Font</label>
+              <select id="titleFontSelect" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1.5 text-[12px] text-white outline-none focus:border-[#de7356]">
+                <option value="Montserrat">Montserrat (Bold Explainer)</option>
+                <option value="Playfair Display">Playfair Display (Classic Serif)</option>
+                <option value="JetBrains Mono">JetBrains Mono (Retro Report)</option>
+                <option value="Inter">Inter (Clean Modern)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[10px] text-zinc-400 mb-1">Footnote</label>
+              <input id="footnoteInput" type="text" placeholder="*exact % varies" class="w-full bg-[#202020] border border-[#303030] rounded px-2.5 py-1.5 text-[12px] text-white outline-none focus:border-[#de7356]" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block text-[10px] text-zinc-400 mb-1">Label Placement</label>
+                <select id="labelPlacementSelect" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1.5 text-[12px] text-white outline-none focus:border-[#de7356]">
+                  <option value="inside">Inside</option>
+                  <option value="outside">Outside</option>
+                  <option value="outside-swatches">Outside + Swatches</option>
+                  <option value="hidden">Hidden</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] text-zinc-400 mb-1">Value Format</label>
+                <select id="valueFormatSelect" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1.5 text-[12px] text-white outline-none focus:border-[#de7356]">
+                  <option value="percent">Percentage (%)</option>
+                  <option value="raw">Raw Value</option>
+                  <option value="both">Both</option>
+                  <option value="none">Label Only</option>
+                </select>
+              </div>
+            </div>
+            <div class="flex items-center justify-between bg-[#202020] border border-[#2c2c2c] rounded px-2.5 py-1.5">
+              <span class="text-[12px] text-zinc-300">Show Legend Box</span>
+              <input id="showLegendCheck" type="checkbox" class="accent-[#de7356] w-4 h-4 cursor-pointer" />
+            </div>
+            <div class="flex items-center justify-between bg-[#202020] border border-[#2c2c2c] rounded px-2.5 py-1.5">
+              <span class="text-[12px] text-zinc-300">Text Color</span>
+              <input id="textColorInput" type="color" />
+            </div>
+          </div>
+
+          <div class="space-y-2.5 pt-3 border-t border-[#262626]">
+            <div class="text-[11px] uppercase tracking-wider text-zinc-400 font-medium">Geometry &amp; Strokes</div>
+            <div>
+              <div class="flex justify-between text-[10px] text-zinc-400 mb-1">
+                <span>Donut Hole</span>
+                <span id="donutVal" class="font-mono-num">0%</span>
+              </div>
+              <input id="donutHoleInput" type="range" min="0" max="75" step="1" />
+            </div>
+            <div>
+              <div class="flex justify-between text-[10px] text-zinc-400 mb-1">
+                <span>Start Rotation</span>
+                <span id="rotationVal" class="font-mono-num">-108°</span>
+              </div>
+              <input id="startRotationInput" type="range" min="-180" max="180" step="1" />
+            </div>
+            <div>
+              <div class="flex justify-between text-[10px] text-zinc-400 mb-1">
+                <span>Slice Gap Angle</span>
+                <span id="padAngleVal" class="font-mono-num">0°</span>
+              </div>
+              <input id="padAngleInput" type="range" min="0" max="6" step="0.2" />
+            </div>
+            <div>
+              <div class="flex justify-between text-[10px] text-zinc-400 mb-1">
+                <span>Stroke Width</span>
+                <span id="strokeWidthVal" class="font-mono-num">0.5px</span>
+              </div>
+              <input id="strokeWidthInput" type="range" min="0" max="8" step="0.5" />
+            </div>
+            <div class="flex items-center justify-between bg-[#202020] border border-[#2c2c2c] rounded px-2.5 py-1.5">
+              <span class="text-[12px] text-zinc-300">Stroke Color</span>
+              <input id="strokeColorInput" type="color" />
+            </div>
+            <div class="flex items-center justify-between bg-[#202020] border border-[#2c2c2c] rounded px-2.5 py-1.5">
+              <span class="text-[12px] text-zinc-300">Drop Shadow</span>
+              <input id="dropShadowCheck" type="checkbox" class="accent-[#de7356] w-4 h-4 cursor-pointer" />
+            </div>
+          </div>
+
+          <div class="space-y-2.5 pt-3 border-t border-[#262626]">
+            <div class="text-[11px] uppercase tracking-wider text-zinc-400 font-medium">Canvas Backdrop</div>
+            <select id="bgModeSelect" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1.5 text-[12px] text-white outline-none focus:border-[#de7356]">
+              <option value="dark">Dark Studio</option>
+              <option value="light">Light Paper</option>
+              <option value="grid">Soft Grid</option>
+              <option value="transparent">Transparent Checker</option>
+              <option value="image">Custom Image</option>
+            </select>
+            <div id="customBgControls" class="space-y-2 hidden">
+              <input id="customBgUrlInput" type="text" placeholder="Background image URL..." class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1.5 text-[11px] text-zinc-200 outline-none focus:border-[#de7356]" />
+              <label class="btn-surface text-[11px] px-2.5 py-1.5 cursor-pointer block text-center">
+                Upload Background Image
+                <input id="customBgFileInput" type="file" accept="image/*" class="hidden" />
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB: ANIMATE -->
+        <section id="tab-animate" class="space-y-4 hidden">
+          <div class="space-y-2.5">
+            <div class="text-[11px] uppercase tracking-wider text-zinc-400 font-medium">Motion Graphics Engine</div>
+            <div>
+              <label class="block text-[10px] text-zinc-400 mb-1">Animation Style</label>
+              <select id="animStyleSelect" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1.5 text-[12px] text-white outline-none focus:border-[#de7356]">
+                <option value="sweep">Sweep Reveal (After Effects Wipe)</option>
+                <option value="bloom">Radial Bloom</option>
+                <option value="pop">Slice Pop-In</option>
+                <option value="spin">Spin &amp; Expand</option>
+                <option value="stagger">Staggered Explode</option>
+              </select>
+            </div>
+            <div>
+              <div class="flex justify-between text-[10px] text-zinc-400 mb-1">
+                <span>Duration</span>
+                <span id="animDurationVal" class="font-mono-num">1.1s</span>
+              </div>
+              <input id="animDurationInput" type="range" min="0.3" max="2.5" step="0.1" />
+            </div>
+            <div>
+              <label class="block text-[10px] text-zinc-400 mb-1">Easing Curve</label>
+              <select id="animEasingSelect" class="w-full bg-[#202020] border border-[#303030] rounded px-2 py-1.5 text-[12px] text-white outline-none focus:border-[#de7356]">
+                <option value="easeOutCubic">easeOutCubic</option>
+                <option value="easeOutBack">easeOutBack (Overshoot)</option>
+                <option value="easeInOutQuart">easeInOutQuart</option>
+                <option value="linear">linear</option>
+              </select>
+            </div>
+            <div class="flex items-center justify-between bg-[#202020] border border-[#2c2c2c] rounded px-2.5 py-1.5">
+              <span class="text-[12px] text-zinc-300">Auto-Loop Preview</span>
+              <input id="autoLoopCheck" type="checkbox" class="accent-[#de7356] w-4 h-4 cursor-pointer" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2 pt-2">
+            <button id="playOpenBigBtn" class="btn-primary py-2.5 text-[12px]">Play Open</button>
+            <button id="playCloseBigBtn" class="btn-surface py-2.5 text-[12px]">Play Close</button>
+          </div>
+          <p class="text-[11px] text-zinc-500 leading-relaxed">
+            Uses <span class="font-mono-num text-zinc-400">requestAnimationFrame</span> to rebuild SVG arc paths per frame for crisp vector scaling during sweeps, blooms, and staggered explodes.
+          </p>
+        </section>
+
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast"></div>
+
+  <script>
+    (function () {
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      const STORAGE_KEY = 'slicecraft_state_v1';
+
+      const UNSPLASH_TEXTURES = [
+        { name: 'Cement', url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80' },
+        { name: 'Sand',   url: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80' },
+        { name: 'Gravel', url: 'https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?auto=format&fit=crop&w=800&q=80' },
+        { name: 'Water',  url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80' },
+        { name: 'Marble', url: 'https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=800&q=80' },
+        { name: 'Wood',   url: 'https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&w=800&q=80' },
+        { name: 'Slate',  url: 'https://images.unsplash.com/photo-1508898578281-774ac4893c0c?auto=format&fit=crop&w=800&q=80' },
+        { name: 'Foliage',url: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80' }
+      ];
+
+      const PATTERNS = [
+        { id: 'bricks',        label: 'Bricks' },
+        { id: 'h-dashes',      label: 'Horizontal Dashes' },
+        { id: 'v-dashes',      label: 'Vertical Dashes' },
+        { id: 'diag-stripes',  label: 'Diagonal Stripes' },
+        { id: 'rev-hatch',     label: 'Reverse Hatch' },
+        { id: 'cross-hatch',   label: 'Cross-Hatch' },
+        { id: 'checker',       label: 'Checkerboard' },
+        { id: 'grid',          label: 'Grid' },
+        { id: 'maze',          label: 'Concentric Maze' },
+        { id: 'dots',          label: 'Polka Dots' },
+        { id: 'weave',         label: 'Weave' },
+        { id: 'diamonds',      label: 'Diamonds' }
+      ];
+
+      function uid() {
+        return 's_' + Math.random().toString(36).slice(2, 9);
+      }
+
+      const PRESETS = {
+        concrete: {
+          name: 'Concrete Mix (Photo Textures)',
+          title: '',
+          titleFont: 'Montserrat',
+          footnote: '*exact % varies',
+          labelPlacement: 'inside',
+          valueFormat: 'percent',
+          showLegend: false,
+          textColor: '#ffffff',
+          donutHole: 0,
+          startRotation: -108,
+          padAngle: 0,
+          strokeWidth: 0.5,
+          strokeColor: '#000000',
+          dropShadow: true,
+          bgMode: 'dark',
+          customBgUrl: '',
+          animStyle: 'sweep',
+          animDuration: 1.1,
+          animEasing: 'easeOutCubic',
+          slices: [
+            { id: uid(), label: 'CEMENT', sublabel: '', value: 10, fillType: 'photo', imageUrl: UNSPLASH_TEXTURES[0].url, pattern: 'dots', patternFg: '#ffffff', patternBg: '#5d6164', patternScale: 1, patternRot: 0, color: '#5d6164', tintColor: '#5d6164', tintOpacity: 0.45, explode: 0 },
+            { id: uid(), label: 'SAND', sublabel: '(small aggregate)', value: 30, fillType: 'photo', imageUrl: UNSPLASH_TEXTURES[1].url, pattern: 'dots', patternFg: '#ffffff', patternBg: '#6e5134', patternScale: 1, patternRot: 0, color: '#6e5134', tintColor: '#6e5134', tintOpacity: 0.36, explode: 0 },
+            { id: uid(), label: 'GRAVEL', sublabel: '(large aggregate)', value: 45, fillType: 'photo', imageUrl: UNSPLASH_TEXTURES[2].url, pattern: 'checker', patternFg: '#222222', patternBg: '#111111', patternScale: 1, patternRot: 0, color: '#1a1c1e', tintColor: '#1a1c1e', tintOpacity: 0.5, explode: 0 },
+            { id: uid(), label: 'WATER', sublabel: '', value: 15, fillType: 'photo', imageUrl: UNSPLASH_TEXTURES[3].url, pattern: 'diag-stripes', patternFg: '#ffffff', patternBg: '#0a4f6e', patternScale: 1, patternRot: 0, color: '#0a4f6e', tintColor: '#0a4f6e', tintOpacity: 0.42, explode: 0 }
+          ]
+        },
+        bwProduce: {
+          name: 'B&W Patterns (Produce)',
+          title: '(A) Black and White with Patterns',
+          titleFont: 'Inter',
+          footnote: '',
+          labelPlacement: 'outside',
+          valueFormat: 'percent',
+          showLegend: false,
+          textColor: '#18181b',
+          donutHole: 0,
+          startRotation: -155,
+          padAngle: 0,
+          strokeWidth: 4.5,
+          strokeColor: '#000000',
+          dropShadow: false,
+          bgMode: 'light',
+          customBgUrl: '',
+          animStyle: 'bloom',
+          animDuration: 0.9,
+          animEasing: 'easeOutCubic',
+          slices: [
+            { id: uid(), label: 'Tomatoes', sublabel: '', value: 40, fillType: 'pattern', imageUrl: '', pattern: 'h-dashes', patternFg: '#111111', patternBg: '#ffffff', patternScale: 1.2, patternRot: 0, color: '#ffffff', tintColor: '#000000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Potatoes', sublabel: '', value: 35, fillType: 'pattern', imageUrl: '', pattern: 'bricks', patternFg: '#111111', patternBg: '#ffffff', patternScale: 1.2, patternRot: 0, color: '#ffffff', tintColor: '#000000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Peas', sublabel: '', value: 25, fillType: 'pattern', imageUrl: '', pattern: 'v-dashes', patternFg: '#111111', patternBg: '#ffffff', patternScale: 1.2, patternRot: 0, color: '#ffffff', tintColor: '#000000', tintOpacity: 0, explode: 0 }
+          ]
+        },
+        colorProduce: {
+          name: 'Color Patterns (Produce)',
+          title: '(B) Colors with Patterns',
+          titleFont: 'Inter',
+          footnote: '',
+          labelPlacement: 'outside',
+          valueFormat: 'percent',
+          showLegend: false,
+          textColor: '#18181b',
+          donutHole: 0,
+          startRotation: -155,
+          padAngle: 0,
+          strokeWidth: 4.5,
+          strokeColor: '#52525b',
+          dropShadow: false,
+          bgMode: 'light',
+          customBgUrl: '',
+          animStyle: 'pop',
+          animDuration: 0.95,
+          animEasing: 'easeOutBack',
+          slices: [
+            { id: uid(), label: 'Tomatoes', sublabel: '', value: 40, fillType: 'pattern', imageUrl: '', pattern: 'h-dashes', patternFg: '#dc2626', patternBg: '#1e90ff', patternScale: 1.2, patternRot: 0, color: '#1e90ff', tintColor: '#000000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Potatoes', sublabel: '', value: 35, fillType: 'pattern', imageUrl: '', pattern: 'bricks', patternFg: '#ffffff', patternBg: '#f59e0b', patternScale: 1.2, patternRot: 0, color: '#f59e0b', tintColor: '#000000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Peas', sublabel: '', value: 25, fillType: 'pattern', imageUrl: '', pattern: 'v-dashes', patternFg: '#4ade80', patternBg: '#fbcfe8', patternScale: 1.2, patternRot: 0, color: '#fbcfe8', tintColor: '#000000', tintOpacity: 0, explode: 0 }
+          ]
+        },
+        salary: {
+          name: 'Salary Distribution',
+          title: 'Salary distribution across departments',
+          titleFont: 'Playfair Display',
+          footnote: '',
+          labelPlacement: 'inside',
+          valueFormat: 'percent',
+          showLegend: false,
+          textColor: '#111111',
+          donutHole: 0,
+          startRotation: -90,
+          padAngle: 0,
+          strokeWidth: 2.5,
+          strokeColor: '#000000',
+          dropShadow: false,
+          bgMode: 'light',
+          customBgUrl: '',
+          animStyle: 'sweep',
+          animDuration: 1.0,
+          animEasing: 'easeInOutQuart',
+          slices: [
+            { id: uid(), label: 'Accounting', sublabel: '', value: 32, fillType: 'solid', imageUrl: '', pattern: 'dots', patternFg: '#000', patternBg: '#e5a4d7', patternScale: 1, patternRot: 0, color: '#e5a4d7', tintColor: '#000000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Sales', sublabel: '', value: 28, fillType: 'solid', imageUrl: '', pattern: 'dots', patternFg: '#000', patternBg: '#c0b1d1', patternScale: 1, patternRot: 0, color: '#c0b1d1', tintColor: '#000000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Research', sublabel: '', value: 15, fillType: 'solid', imageUrl: '', pattern: 'dots', patternFg: '#000', patternBg: '#acc4cc', patternScale: 1, patternRot: 0, color: '#acc4cc', tintColor: '#000000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Operations', sublabel: '', value: 15, fillType: 'solid', imageUrl: '', pattern: 'dots', patternFg: '#000', patternBg: '#a4f4f9', patternScale: 1, patternRot: 0, color: '#a4f4f9', tintColor: '#000000', tintOpacity: 0, explode: 0 }
+          ]
+        },
+        opticalGeo: {
+          name: 'Optical Geo (A–E)',
+          title: '',
+          titleFont: 'Inter',
+          footnote: '',
+          labelPlacement: 'outside',
+          valueFormat: 'none',
+          showLegend: false,
+          textColor: '#18181b',
+          donutHole: 0,
+          startRotation: -90,
+          padAngle: 0.8,
+          strokeWidth: 2,
+          strokeColor: '#ffffff',
+          dropShadow: false,
+          bgMode: 'light',
+          customBgUrl: '',
+          animStyle: 'spin',
+          animDuration: 1.2,
+          animEasing: 'easeOutCubic',
+          slices: [
+            { id: uid(), label: 'A', sublabel: '', value: 20, fillType: 'pattern', imageUrl: '', pattern: 'bricks', patternFg: '#000000', patternBg: '#ffffff', patternScale: 1.1, patternRot: 90, color: '#000', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'B', sublabel: '', value: 20, fillType: 'pattern', imageUrl: '', pattern: 'grid', patternFg: '#ffffff', patternBg: '#000000', patternScale: 1.3, patternRot: 0, color: '#000', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'C', sublabel: '', value: 20, fillType: 'pattern', imageUrl: '', pattern: 'diag-stripes', patternFg: '#000000', patternBg: '#ffffff', patternScale: 1.0, patternRot: 15, color: '#000', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'D', sublabel: '', value: 20, fillType: 'pattern', imageUrl: '', pattern: 'checker', patternFg: '#000000', patternBg: '#ffffff', patternScale: 0.8, patternRot: 0, color: '#000', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'E', sublabel: '', value: 20, fillType: 'pattern', imageUrl: '', pattern: 'maze', patternFg: '#000000', patternBg: '#ffffff', patternScale: 1.4, patternRot: 0, color: '#000', tintColor: '#000', tintOpacity: 0, explode: 0 }
+          ]
+        },
+        quarterlySales: {
+          name: 'Quarterly Sales (Legend)',
+          title: 'Sales',
+          titleFont: 'Inter',
+          footnote: '',
+          labelPlacement: 'outside-swatches',
+          valueFormat: 'raw',
+          showLegend: true,
+          textColor: '#1f2937',
+          donutHole: 0,
+          startRotation: -90,
+          padAngle: 0.6,
+          strokeWidth: 1.5,
+          strokeColor: '#ffffff',
+          dropShadow: false,
+          bgMode: 'light',
+          customBgUrl: '',
+          animStyle: 'stagger',
+          animDuration: 1.1,
+          animEasing: 'easeOutCubic',
+          slices: [
+            { id: uid(), label: '1st Qtr', sublabel: '', value: 8.2, fillType: 'pattern', imageUrl: '', pattern: 'diag-stripes', patternFg: '#0b4f8a', patternBg: '#ffffff', patternScale: 0.9, patternRot: 0, color: '#0b4f8a', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: '2nd Qtr', sublabel: '', value: 3.2, fillType: 'pattern', imageUrl: '', pattern: 'weave', patternFg: '#d97745', patternBg: '#ffffff', patternScale: 0.9, patternRot: 0, color: '#d97745', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: '3rd Qtr', sublabel: '', value: 1.4, fillType: 'pattern', imageUrl: '', pattern: 'diamonds', patternFg: '#7c1a5c', patternBg: '#ffffff', patternScale: 0.9, patternRot: 0, color: '#7c1a5c', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: '4th Qtr', sublabel: '', value: 1.2, fillType: 'pattern', imageUrl: '', pattern: 'rev-hatch', patternFg: '#6b8e63', patternBg: '#ffffff', patternScale: 0.85, patternRot: 0, color: '#6b8e63', tintColor: '#000', tintOpacity: 0, explode: 0 }
+          ]
+        },
+        gradeCalc: {
+          name: 'Grade Calculation',
+          title: 'Grade Calculation',
+          titleFont: 'Inter',
+          footnote: '',
+          labelPlacement: 'outside',
+          valueFormat: 'none',
+          showLegend: false,
+          textColor: '#1f2937',
+          donutHole: 0,
+          startRotation: -160,
+          padAngle: 0,
+          strokeWidth: 2,
+          strokeColor: '#222222',
+          dropShadow: false,
+          bgMode: 'light',
+          customBgUrl: '',
+          animStyle: 'sweep',
+          animDuration: 1.0,
+          animEasing: 'easeOutCubic',
+          slices: [
+            { id: uid(), label: 'Homework', sublabel: '', value: 42, fillType: 'pattern', imageUrl: '', pattern: 'diag-stripes', patternFg: '#3b6fd8', patternBg: '#ffffff', patternScale: 0.7, patternRot: 0, color: '#3b6fd8', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Participation', sublabel: '', value: 8, fillType: 'solid', imageUrl: '', pattern: 'dots', patternFg: '#fff', patternBg: '#f472b6', patternScale: 1, patternRot: 0, color: '#f472b6', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Final', sublabel: '', value: 20, fillType: 'pattern', imageUrl: '', pattern: 'v-dashes', patternFg: '#22a322', patternBg: '#ffffff', patternScale: 1.0, patternRot: 0, color: '#22a322', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Midterm', sublabel: '', value: 10, fillType: 'pattern', imageUrl: '', pattern: 'dots', patternFg: '#6d28d9', patternBg: '#ffffff', patternScale: 0.7, patternRot: 0, color: '#6d28d9', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'Quizzes', sublabel: '', value: 20, fillType: 'pattern', imageUrl: '', pattern: 'checker', patternFg: '#c81e1e', patternBg: '#ffffff', patternScale: 0.85, patternRot: 0, color: '#c81e1e', tintColor: '#000', tintOpacity: 0, explode: 0 }
+          ]
+        },
+        balanceDue: {
+          name: 'Balance Due (Retro)',
+          title: 'MEAN of BalanceDue by Company',
+          titleFont: 'JetBrains Mono',
+          footnote: '',
+          labelPlacement: 'outside',
+          valueFormat: 'raw',
+          showLegend: false,
+          textColor: '#111111',
+          donutHole: 0,
+          startRotation: -120,
+          padAngle: 0,
+          strokeWidth: 1.5,
+          strokeColor: '#000000',
+          dropShadow: false,
+          bgMode: 'light',
+          customBgUrl: '',
+          animStyle: 'stagger',
+          animDuration: 1.2,
+          animEasing: 'easeOutCubic',
+          slices: [
+            { id: uid(), label: 'FRED SMYTHE', sublabel: '', value: 207.29, fillType: 'pattern', imageUrl: '', pattern: 'cross-hatch', patternFg: '#555555', patternBg: '#ffffff', patternScale: 0.65, patternRot: 0, color: '#666', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'COVINGTON', sublabel: '', value: 111.41, fillType: 'pattern', imageUrl: '', pattern: 'cross-hatch', patternFg: '#0000ff', patternBg: '#ffffff', patternScale: 0.65, patternRot: 15, color: '#00f', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'ACME', sublabel: '', value: 75.11, fillType: 'pattern', imageUrl: '', pattern: 'cross-hatch', patternFg: '#00cc00', patternBg: '#ffffff', patternScale: 0.65, patternRot: 30, color: '#0c0', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'OTHER', sublabel: '', value: 79.37, fillType: 'pattern', imageUrl: '', pattern: 'grid', patternFg: '#00aa00', patternBg: '#ffffff', patternScale: 0.55, patternRot: 0, color: '#0a0', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'USA INC.', sublabel: '', value: 207.41, fillType: 'pattern', imageUrl: '', pattern: 'cross-hatch', patternFg: '#ff0000', patternBg: '#ffffff', patternScale: 0.65, patternRot: 0, color: '#f00', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'RURITAN', sublabel: '', value: 173.17, fillType: 'pattern', imageUrl: '', pattern: 'cross-hatch', patternFg: '#000000', patternBg: '#ffffff', patternScale: 0.6, patternRot: 45, color: '#000', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'RELIABLE', sublabel: '', value: 163.9, fillType: 'pattern', imageUrl: '', pattern: 'cross-hatch', patternFg: '#eab308', patternBg: '#ffffff', patternScale: 0.65, patternRot: 20, color: '#eab308', tintColor: '#000', tintOpacity: 0, explode: 0 },
+            { id: uid(), label: 'HOMELIFE', sublabel: '', value: 155.41, fillType: 'pattern', imageUrl: '', pattern: 'cross-hatch', patternFg: '#ff007f', patternBg: '#ffffff', patternScale: 0.65, patternRot: 10, color: '#ff007f', tintColor: '#000', tintOpacity: 0, explode: 0 }
+          ]
+        }
+      };
+
+      function deepClone(obj) {
+        return JSON.parse(JSON.stringify(obj));
+      }
+
+      // Application state
+      let state = null;
+      let selectedSliceId = null;
+      let activePresetKey = 'concrete';
+      let animProgress = 1;
+      let isChartOpen = true;
+      let animFrameId = null;
+      let loopTimer = null;
+
+      function loadState() {
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed && parsed.state && Array.isArray(parsed.state.slices)) {
+              state = parsed.state;
+              activePresetKey = parsed.presetKey || 'concrete';
+              selectedSliceId = state.slices[0]?.id || null;
+              return;
+            }
+          }
+        } catch (e) {}
+        state = deepClone(PRESETS.concrete);
+        selectedSliceId = state.slices[0]?.id || null;
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ presetKey: activePresetKey, state }));
+        } catch (e) {}
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toast.classList.remove('show'), 2200);
+      }
+
+      // Easing functions
+      const EASINGS = {
+        linear: (t) => t,
+        easeOutCubic: (t) => 1 - Math.pow(1 - t, 3),
+        easeOutBack: (t) => {
+          const c1 = 1.70158;
+          const c3 = c1 + 1;
+          return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+        },
+        easeInOutQuart: (t) => (t < 0.5 ? 8 * t * t * t * t : 1 - Math.pow(-2 * t + 2, 4) / 2)
+      };
+
+      function polarToCartesian(cx, cy, r, angleDeg) {
+        const rad = (angleDeg * Math.PI) / 180;
+        return {
+          x: cx + r * Math.cos(rad),
+          y: cy + r * Math.sin(rad)
+        };
+      }
+
+      function buildArcPath(cx, cy, outerR, innerR, startDeg, endDeg) {
+        const sweep = endDeg - startDeg;
+        if (sweep <= 0.01) return '';
+        const clampedSweep = Math.min(sweep, 359.99);
+        const sEnd = startDeg + clampedSweep;
+        const largeArc = clampedSweep > 180 ? 1 : 0;
+
+        if (innerR <= 0.5) {
+          const p1 = polarToCartesian(cx, cy, outerR, startDeg);
+          const p2 = polarToCartesian(cx, cy, outerR, sEnd);
+          return `M ${cx} ${cy} L ${p1.x.toFixed(2)} ${p1.y.toFixed(2)} A ${outerR} ${outerR} 0 ${largeArc} 1 ${p2.x.toFixed(2)} ${p2.y.toFixed(2)} Z`;
+        } else {
+          const o1 = polarToCartesian(cx, cy, outerR, startDeg);
+          const o2 = polarToCartesian(cx, cy, outerR, sEnd);
+          const i1 = polarToCartesian(cx, cy, innerR, startDeg);
+          const i2 = polarToCartesian(cx, cy, innerR, sEnd);
+          return [
+            `M ${o1.x.toFixed(2)} ${o1.y.toFixed(2)}`,
+            `A ${outerR} ${outerR} 0 ${largeArc} 1 ${o2.x.toFixed(2)} ${o2.y.toFixed(2)}`,
+            `L ${i2.x.toFixed(2)} ${i2.y.toFixed(2)}`,
+            `A ${innerR} ${innerR} 0 ${largeArc} 0 ${i1.x.toFixed(2)} ${i1.y.toFixed(2)}`,
+            'Z'
+          ].join(' ');
+        }
+      }
+
+      function el(tag, attrs = {}, textContent = null) {
+        const node = document.createElementNS(SVG_NS, tag);
+        for (const [k, v] of Object.entries(attrs)) {
+          node.setAttribute(k, v);
+        }
+        if (textContent !== null) node.textContent = textContent;
+        return node;
+      }
+
+      function buildVectorPattern(defs, id, slice) {
+        const s = slice.patternScale || 1;
+        const fg = slice.patternFg || '#111111';
+        const bg = slice.patternBg || '#ffffff';
+        const rot = slice.patternRot || 0;
+        const transform = `rotate(${rot}) scale(${s})`;
+
+        let size = 20;
+        let nodes = [];
+
+        switch (slice.pattern) {
+          case 'bricks':
+            size = 24;
+            nodes.push(el('rect', { width: 24, height: 24, fill: bg }));
+            nodes.push(el('rect', { x: 0, y: 0, width: 24, height: 12, fill: 'none', stroke: fg, 'stroke-width': 1.6 }));
+            nodes.push(el('line', { x1: 12, y1: 12, x2: 12, y2: 24, stroke: fg, 'stroke-width': 1.6 }));
+            nodes.push(el('line', { x1: 0, y1: 24, x2: 24, y2: 24, stroke: fg, 'stroke-width': 1.6 }));
+            break;
+          case 'h-dashes':
+            size = 22;
+            nodes.push(el('rect', { width: 22, height: 22, fill: bg }));
+            nodes.push(el('line', { x1: 2, y1: 6, x2: 12, y2: 6, stroke: fg, 'stroke-width': 2 }));
+            nodes.push(el('line', { x1: 11, y1: 17, x2: 21, y2: 17, stroke: fg, 'stroke-width': 2 }));
+            break;
+          case 'v-dashes':
+            size = 22;
+            nodes.push(el('rect', { width: 22, height: 22, fill: bg }));
+            nodes.push(el('line', { x1: 6, y1: 2, x2: 6, y2: 12, stroke: fg, 'stroke-width': 2 }));
+            nodes.push(el('line', { x1: 17, y1: 11, x2: 17, y2: 21, stroke: fg, 'stroke-width': 2 }));
+            break;
+          case 'diag-stripes':
+            size = 12;
+            nodes.push(el('rect', { width: 12, height: 12, fill: bg }));
+            nodes.push(el('line', { x1: 0, y1: 12, x2: 12, y2: 0, stroke: fg, 'stroke-width': 2.6 }));
+            nodes.push(el('line', { x1: -6, y1: 6, x2: 6, y2: -6, stroke: fg, 'stroke-width': 2.6 }));
+            nodes.push(el('line', { x1: 6, y1: 18, x2: 18, y2: 6, stroke: fg, 'stroke-width': 2.6 }));
+            break;
+          case 'rev-hatch':
+            size = 12;
+            nodes.push(el('rect', { width: 12, height: 12, fill: bg }));
+            nodes.push(el('line', { x1: 0, y1: 0, x2: 12, y2: 12, stroke: fg, 'stroke-width': 2.2 }));
+            break;
+          case 'cross-hatch':
+            size = 12;
+            nodes.push(el('rect', { width: 12, height: 12, fill: bg }));
+            nodes.push(el('line', { x1: 0, y1: 0, x2: 12, y2: 12, stroke: fg, 'stroke-width': 1.4 }));
+            nodes.push(el('line', { x1: 12, y1: 0, x2: 0, y2: 12, stroke: fg, 'stroke-width': 1.4 }));
+            break;
+          case 'checker':
+            size = 16;
+            nodes.push(el('rect', { width: 16, height: 16, fill: bg }));
+            nodes.push(el('rect', { x: 0, y: 0, width: 8, height: 8, fill: fg }));
+            nodes.push(el('rect', { x: 8, y: 8, width: 8, height: 8, fill: fg }));
+            break;
+          case 'grid':
+            size = 20;
+            nodes.push(el('rect', { width: 20, height: 20, fill: bg }));
+            nodes.push(el('path', { d: 'M 20 0 L 0 0 0 20', fill: 'none', stroke: fg, 'stroke-width': 2.2 }));
+            break;
+          case 'maze':
+            size = 28;
+            nodes.push(el('rect', { width: 28, height: 28, fill: bg }));
+            nodes.push(el('rect', { x: 2, y: 2, width: 24, height: 24, fill: 'none', stroke: fg, 'stroke-width': 2.2 }));
+            nodes.push(el('rect', { x: 7, y: 7, width: 14, height: 14, fill: 'none', stroke: fg, 'stroke-width': 2.2 }));
+            nodes.push(el('rect', { x: 12, y: 12, width: 4, height: 4, fill: fg }));
+            break;
+          case 'dots':
+            size = 14;
+            nodes.push(el('rect', { width: 14, height: 14, fill: bg }));
+            nodes.push(el('circle', { cx: 4, cy: 4, r: 2.2, fill: fg }));
+            nodes.push(el('circle', { cx: 11, cy: 11, r: 2.2, fill: fg }));
+            break;
+          case 'weave':
+            size = 16;
+            nodes.push(el('rect', { width: 16, height: 16, fill: bg }));
+            nodes.push(el('line', { x1: 0, y1: 4, x2: 16, y2: 4, stroke: fg, 'stroke-width': 1.8 }));
+            nodes.push(el('line', { x1: 0, y1: 12, x2: 16, y2: 12, stroke: fg, 'stroke-width': 1.8 }));
+            nodes.push(el('line', { x1: 4, y1: 0, x2: 4, y2: 8, stroke: fg, 'stroke-width': 1.8 }));
+            nodes.push(el('line', { x1: 12, y1: 8, x2: 12, y2: 16, stroke: fg, 'stroke-width': 1.8 }));
+            break;
+          case 'diamonds':
+            size = 16;
+            nodes.push(el('rect', { width: 16, height: 16, fill: bg }));
+            nodes.push(el('polygon', { points: '8,1 15,8 8,15 1,8', fill: fg }));
+            break;
+        }
+
+        const pat = el('pattern', {
+          id,
+          patternUnits: 'userSpaceOnUse',
+          width: size,
+          height: size,
+          patternTransform: transform
+        });
+        nodes.forEach((n) => pat.appendChild(n));
+        defs.appendChild(pat);
+      }
+
+      function formatValue(slice, total) {
+        const pct = total > 0 ? Math.round((slice.value / total) * 100) : 0;
+        if (state.valueFormat === 'percent') return `${pct}%`;
+        if (state.valueFormat === 'raw') return `${Number(slice.value.toFixed(2))}`;
+        if (state.valueFormat === 'both') return `${Number(slice.value.toFixed(2))} (${pct}%)`;
+        return '';
+      }
+
+      function applyBackdrop() {
+        const stage = document.getElementById('canvasStage');
+        const bgLayer = document.getElementById('customBgLayer');
+        const bgOverlay = document.getElementById('customBgOverlay');
+        stage.classList.remove('stage-bg-dark', 'stage-bg-light', 'stage-bg-grid', 'stage-bg-transparent');
+
+        if (state.bgMode === 'image' && state.customBgUrl) {
+          bgLayer.style.backgroundImage = `url("${state.customBgUrl}")`;
+          bgLayer.classList.remove('hidden');
+          bgOverlay.classList.remove('hidden');
+        } else {
+          bgLayer.classList.add('hidden');
+          bgOverlay.classList.add('hidden');
+          stage.classList.add(`stage-bg-${state.bgMode === 'image' ? 'dark' : state.bgMode}`);
+        }
+      }
+
+      function renderChart(progress = animProgress) {
+        const defs = document.getElementById('chartDefs');
+        const root = document.getElementById('chartRoot');
+        defs.innerHTML = '';
+        root.innerHTML = '';
+
+        applyBackdrop();
+
+        // Filters
+        const shadowFilter = el('filter', { id: 'scPieShadow', x: '-20%', y: '-20%', width: '140%', height: '140%' });
+        shadowFilter.appendChild(el('feDropShadow', { dx: 0, dy: 10, stdDeviation: 14, 'flood-color': '#000000', 'flood-opacity': 0.58 }));
+        defs.appendChild(shadowFilter);
+
+        const textShadow = el('filter', { id: 'scTextShadow', x: '-30%', y: '-30%', width: '160%', height: '160%' });
+        textShadow.appendChild(el('feDropShadow', { dx: 0, dy: 2, stdDeviation: 2.8, 'flood-color': '#000000', 'flood-opacity': 0.65 }));
+        defs.appendChild(textShadow);
+
+        // Layout coordinates
+        const hasTitle = Boolean(state.title && state.title.trim());
+        const cx = state.showLegend ? 315 : 400;
+        const cy = hasTitle ? 315 : 292;
+        const baseR = state.labelPlacement.startsWith('outside') ? 190 : 225;
+        const innerR = (state.donutHole / 100) * baseR;
+
+        // Title
+        if (hasTitle) {
+          const titleFont = state.titleFont || 'Montserrat';
+          const tEl = el('text', {
+            x: 400,
+            y: 54,
+            'text-anchor': 'middle',
+            fill: state.textColor,
+            'font-family': titleFont,
+            'font-size': titleFont === 'JetBrains Mono' ? 24 : 30,
+            'font-weight': 700,
+            opacity: Math.max(0.2, Math.min(1, progress * 1.3))
+          }, state.title);
+          root.appendChild(tEl);
+        }
+
+        const total = state.slices.reduce((sum, s) => sum + Math.max(0, Number(s.value) || 0), 0);
+        if (total <= 0) return;
+
+        // Build pattern defs for all slices
+        state.slices.forEach((slice) => {
+          const patId = `pat-${slice.id}`;
+          if (slice.fillType === 'photo') {
+            const pat = el('pattern', {
+              id: patId,
+              patternUnits: 'userSpaceOnUse',
+              x: cx - baseR,
+              y: cy - baseR,
+              width: baseR * 2,
+              height: baseR * 2
+            });
+            pat.appendChild(el('rect', { width: baseR * 2, height: baseR * 2, fill: slice.color || '#333333' }));
+            if (slice.imageUrl) {
+              pat.appendChild(el('image', {
+                href: slice.imageUrl,
+                x: 0,
+                y: 0,
+                width: baseR * 2,
+                height: baseR * 2,
+                preserveAspectRatio: 'xMidYMid slice'
+              }));
+            }
+            if ((slice.tintOpacity || 0) > 0) {
+              pat.appendChild(el('rect', {
+                width: baseR * 2,
+                height: baseR * 2,
+                fill: slice.tintColor || slice.color || '#000000',
+                opacity: slice.tintOpacity
+              }));
+            }
+            defs.appendChild(pat);
+          } else if (slice.fillType === 'pattern') {
+            buildVectorPattern(defs, patId, slice);
+          }
+        });
+
+        const pieGroup = el('g', state.dropShadow ? { filter: 'url(#scPieShadow)' } : {});
+        const labelGroup = el('g', {});
+
+        const style = state.animStyle || 'sweep';
+        const p = Math.max(0, progress);
+        const clampedP = Math.max(0, Math.min(1, p));
+        const rotOffset = style === 'spin' ? (1 - clampedP) * -180 : 0;
+
+        let cursorDeg = state.startRotation + rotOffset;
+        const totalPad = state.padAngle || 0;
+
+        state.slices.forEach((slice, idx) => {
+          const val = Math.max(0, Number(slice.value) || 0);
+          const rawSweep = (val / total) * 360;
+          const startDeg = cursorDeg + totalPad / 2;
+          const fullEndDeg = cursorDeg + rawSweep - totalPad / 2;
+          const midDeg = (startDeg + fullEndDeg) / 2;
+          cursorDeg += rawSweep;
+
+          // Per-slice animation transform
+          let drawStart = startDeg;
+          let drawEnd = fullEndDeg;
+          let drawR = baseR;
+          let drawInnerR = innerR;
+          let sliceExplode = slice.explode || 0;
+          let labelOpacity = Math.max(0, (clampedP - 0.55) / 0.45);
+
+          if (style === 'sweep') {
+            const globalEnd = state.startRotation + 360 * clampedP;
+            if (startDeg >= globalEnd) return;
+            drawEnd = Math.min(fullEndDeg, globalEnd);
+          } else if (style === 'bloom' || style === 'spin') {
+            drawR = Math.max(0, baseR * p);
+            drawInnerR = Math.max(0, innerR * p);
+          } else if (style === 'pop') {
+            const staggerStart = (idx / state.slices.length) * 0.45;
+            const localP = Math.max(0, Math.min(1, (p - staggerStart) / (1 - staggerStart)));
+            drawR = Math.max(0, baseR * localP);
+            drawInnerR = Math.max(0, innerR * localP);
+            labelOpacity = Math.max(0, (localP - 0.45) / 0.55);
+          } else if (style === 'stagger') {
+            const staggerStart = (idx / state.slices.length) * 0.4;
+            const localP = Math.max(0, Math.min(1, (clampedP - staggerStart) / (1 - staggerStart)));
+            drawEnd = startDeg + (fullEndDeg - startDeg) * localP;
+            sliceExplode = (slice.explode || 0) + (1 - localP) * 28;
+            labelOpacity = Math.max(0, (localP - 0.5) / 0.5);
+          }
+
+          if (drawEnd - drawStart <= 0.05 || drawR <= 0.5) return;
+
+          const exPos = sliceExplode > 0 ? polarToCartesian(0, 0, sliceExplode, midDeg) : { x: 0, y: 0 };
+          const d = buildArcPath(cx, cy, drawR, drawInnerR, drawStart, drawEnd);
+
+          const g = el('g', {
+            class: 'slice-interactive',
+            transform: `translate(${exPos.x.toFixed(2)}, ${exPos.y.toFixed(2)})`
+          });
+
+          const fillAttr = slice.fillType === 'solid' ? slice.color : `url(#pat-${slice.id})`;
+          const isSelected = slice.id === selectedSliceId;
+
+          const path = el('path', {
+            d,
+            fill: fillAttr,
+            stroke: isSelected ? '#de7356' : state.strokeColor,
+            'stroke-width': isSelected ? Math.max(2.5, state.strokeWidth) : state.strokeWidth,
+            'stroke-linejoin': 'round'
+          });
+          g.appendChild(path);
+
+          g.addEventListener('click', (ev) => {
+            ev.stopPropagation();
+            selectedSliceId = slice.id;
+            renderSliceList();
+            populateSliceEditor();
+            renderChart();
+            // Switch to slices tab for convenience
+            switchTab('slices');
+          });
+
+          pieGroup.appendChild(g);
+
+          // Label rendering
+          if (state.labelPlacement !== 'hidden' && labelOpacity > 0.02) {
+            const valStr = formatValue(slice, total);
+            const useShadow = state.bgMode === 'dark' || state.labelPlacement === 'inside';
+
+            if (state.labelPlacement === 'inside') {
+              const labelR = innerR > 0 ? (innerR + baseR) / 2 : baseR * 0.62;
+              const pos = polarToCartesian(cx + exPos.x, cy + exPos.y, labelR, midDeg);
+              const lGroup = el('g', {
+                opacity: labelOpacity,
+                filter: useShadow && state.textColor.toLowerCase() === '#ffffff' ? 'url(#scTextShadow)' : ''
+              });
+              const lines = [];
+              if (slice.label) lines.push({ text: slice.label, size: 22, weight: 700 });
+              if (slice.sublabel) lines.push({ text: slice.sublabel, size: 13, weight: 600 });
+              if (valStr) lines.push({ text: valStr, size: 22, weight: 700 });
+
+              const totalH = lines.length * 22;
+              let yCursor = pos.y - totalH / 2 + 16;
+              lines.forEach((ln) => {
+                lGroup.appendChild(el('text', {
+                  x: pos.x,
+                  y: yCursor,
+                  'text-anchor': 'middle',
+                  fill: state.textColor,
+                  'font-family': state.titleFont || 'Montserrat',
+                  'font-size': ln.size,
+                  'font-weight': ln.weight
+                }, ln.text));
+                yCursor += ln.size + 4;
+              });
+              labelGroup.appendChild(lGroup);
+            } else {
+              const labelR = baseR + 30;
+              const pos = polarToCartesian(cx + exPos.x, cy + exPos.y, labelR, midDeg);
+              const isRight = Math.cos((midDeg * Math.PI) / 180) >= 0;
+              const anchor = Math.abs(Math.cos((midDeg * Math.PI) / 180)) < 0.18 ? 'middle' : (isRight ? 'start' : 'end');
+
+              const lGroup = el('g', { opacity: labelOpacity });
+              const mainText = valStr ? (state.labelPlacement === 'outside-swatches' ? `${slice.label}, ${valStr}` : slice.label) : slice.label;
+
+              if (state.labelPlacement === 'outside-swatches') {
+                const swX = anchor === 'end' ? pos.x - 16 : pos.x;
+                lGroup.appendChild(el('rect', {
+                  x: swX,
+                  y: pos.y - 9,
+                  width: 11,
+                  height: 11,
+                  fill: fillAttr,
+                  stroke: state.strokeColor || '#000',
+                  'stroke-width': 0.8
+                }));
+                lGroup.appendChild(el('text', {
+                  x: anchor === 'end' ? swX - 6 : swX + 17,
+                  y: pos.y + 1,
+                  'text-anchor': anchor,
+                  fill: state.textColor,
+                  'font-family': state.titleFont || 'Inter',
+                  'font-size': 16,
+                  'font-weight': 500
+                }, mainText));
+              } else {
+                lGroup.appendChild(el('text', {
+                  x: pos.x,
+                  y: pos.y,
+                  'text-anchor': anchor,
+                  fill: state.textColor,
+                  'font-family': state.titleFont || 'Inter',
+                  'font-size': 16,
+                  'font-weight': 600
+                }, mainText));
+                if (valStr) {
+                  lGroup.appendChild(el('text', {
+                    x: pos.x,
+                    y: pos.y + 18,
+                    'text-anchor': anchor,
+                    fill: state.textColor,
+                    'font-family': state.titleFont || 'Inter',
+                    'font-size': 14,
+                    'font-weight': 500,
+                    opacity: 0.88
+                  }, valStr));
+                }
+              }
+              labelGroup.appendChild(lGroup);
+            }
+          }
+        });
+
+        root.appendChild(pieGroup);
+        root.appendChild(labelGroup);
+
+        // Optional Right-Side Legend Box
+        if (state.showLegend && clampedP > 0.15) {
+          const lx = 605;
+          const ly = cy - (state.slices.length * 32 + 20) / 2;
+          const lh = state.slices.length * 32 + 24;
+          const legGroup = el('g', { opacity: Math.min(1, clampedP * 1.4) });
+          legGroup.appendChild(el('rect', {
+            x: lx,
+            y: ly,
+            width: 165,
+            height: lh,
+            fill: state.bgMode === 'dark' ? '#1a1a1a' : '#ffffff',
+            stroke: state.bgMode === 'dark' ? '#3a3a3a' : '#64748b',
+            'stroke-width': 1.2,
+            rx: 4
+          }));
+          state.slices.forEach((s, i) => {
+            const iy = ly + 22 + i * 32;
+            const fillAttr = s.fillType === 'solid' ? s.color : `url(#pat-${s.id})`;
+            legGroup.appendChild(el('rect', {
+              x: lx + 14,
+              y: iy - 10,
+              width: 14,
+              height: 14,
+              fill: fillAttr,
+              stroke: '#000',
+              'stroke-width': 0.5
+            }));
+            legGroup.appendChild(el('text', {
+              x: lx + 36,
+              y: iy + 2,
+              fill: state.textColor,
+              'font-family': 'Inter',
+              'font-size': 14,
+              'font-weight': 500
+            }, s.label));
+          });
+          root.appendChild(legGroup);
+        }
+
+        // Footnote
+        if (state.footnote && state.footnote.trim()) {
+          root.appendChild(el('text', {
+            x: 778,
+            y: 556,
+            'text-anchor': 'end',
+            fill: state.textColor,
+            'font-family': 'Montserrat',
+            'font-size': 20,
+            'font-weight': 600,
+            opacity: 0.92,
+            filter: state.bgMode === 'dark' ? 'url(#scTextShadow)' : ''
+          }, state.footnote));
+        }
+
+        // Status readout
+        const statusText = document.getElementById('stageStatusText');
+        if (statusText) {
+          statusText.textContent = `${clampedP >= 0.99 ? 'Open' : clampedP <= 0.01 ? 'Closed' : 'Animating'} · ${Math.round(clampedP * 100)}%`;
+        }
+      }
+
+      // Animation Engine
+      function animateTo(target, onDone) {
+        if (animFrameId) cancelAnimationFrame(animFrameId);
+        clearTimeout(loopTimer);
+
+        const startVal = animProgress;
+        const durationMs = Math.max(200, (state.animDuration || 1.0) * 1000);
+        const easeFn = EASINGS[state.animEasing] || EASINGS.easeOutCubic;
+        const startTime = performance.now();
+
+        function step(now) {
+          const rawT = Math.min(1, (now - startTime) / durationMs);
+          const eased = easeFn(rawT);
+          animProgress = startVal + (target - startVal) * eased;
+          renderChart(animProgress);
+
+          if (rawT < 1) {
+            animFrameId = requestAnimationFrame(step);
+          } else {
+            animProgress = target;
+            isChartOpen = target >= 0.5;
+            updateOpenCloseButton();
+            renderChart(animProgress);
+            if (onDone) onDone();
+            if (document.getElementById('autoLoopCheck').checked) {
+              loopTimer = setTimeout(() => animateTo(isChartOpen ? 0 : 1), 650);
+            }
+          }
+        }
+        animFrameId = requestAnimationFrame(step);
+      }
+
+      function updateOpenCloseButton() {
+        document.getElementById('toggleOpenCloseLabel').textContent = isChartOpen ? 'Close' : 'Open';
+      }
+
+      // UI Sync Helpers
+      function switchTab(tabName) {
+        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === tabName));
+        ['slices', 'style', 'animate'].forEach((t) => {
+          document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== tabName);
+        });
+      }
+
+      function renderSliceList() {
+        const list = document.getElementById('sliceList');
+        list.innerHTML = '';
+        const total = state.slices.reduce((sum, s) => sum + Math.max(0, Number(s.value) || 0), 0);
+
+        state.slices.forEach((slice) => {
+          const pct = total > 0 ? Math.round((slice.value / total) * 100) : 0;
+          const row = document.createElement('button');
+          const active = slice.id === selectedSliceId;
+          row.className = `w-full flex items-center justify-between px-2.5 py-1.5 rounded-md border text-left transition ${
+            active ? 'bg-[#26201e] border-[#de7356]' : 'bg-[#202020] border-[#2c2c2c] hover:border-[#3c3c3c]'
+          }`;
+
+          const swatchBg = slice.fillType === 'solid' ? slice.color : (slice.fillType === 'pattern' ? slice.patternBg : slice.tintColor || '#444');
+          row.innerHTML = `
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="w-3 h-3 rounded-sm shrink-0 border border-black/40" style="background:${swatchBg}"></span>
+              <span class="text-[12px] text-zinc-100 truncate">${slice.label || 'Untitled'}</span>
+            </div>
+            <span class="text-[11px] font-mono-num text-zinc-400 shrink-0">${slice.value} · ${pct}%</span>
+          `;
+          row.addEventListener('click', () => {
+            selectedSliceId = slice.id;
+            renderSliceList();
+            populateSliceEditor();
+            renderChart();
+          });
+          list.appendChild(row);
+        });
+      }
+
+      function getSelectedSlice() {
+        return state.slices.find((s) => s.id === selectedSliceId) || state.slices[0] || null;
+      }
+
+      function populateSliceEditor() {
+        const slice = getSelectedSlice();
+        const editor = document.getElementById('sliceEditor');
+        if (!slice) {
+          editor.classList.add('opacity-40', 'pointer-events-none');
+          return;
+        }
+        editor.classList.remove('opacity-40', 'pointer-events-none');
+
+        document.getElementById('sliceLabelInput').value = slice.label || '';
+        document.getElementById('sliceSublabelInput').value = slice.sublabel || '';
+        document.getElementById('sliceValueInput').value = slice.value;
+
+        document.querySelectorAll('.fill-type-btn').forEach((btn) => {
+          const isMatch = btn.dataset.fill === slice.fillType;
+          btn.className = `fill-type-btn text-[11px] py-1 rounded transition ${
+            isMatch ? 'bg-[#de7356] text-white font-medium' : 'text-zinc-400 hover:text-zinc-200'
+          }`;
+        });
+
+        document.getElementById('photoControls').classList.toggle('hidden', slice.fillType !== 'photo');
+        document.getElementById('patternControls').classList.toggle('hidden', slice.fillType !== 'pattern');
+        document.getElementById('solidControls').classList.toggle('hidden', slice.fillType !== 'solid');
+        document.getElementById('overlayControl').classList.toggle('hidden', slice.fillType !== 'photo');
+
+        document.getElementById('sliceImageUrlInput').value = slice.imageUrl || '';
+        document.getElementById('slicePatternSelect').value = slice.pattern || 'bricks';
+        document.getElementById('slicePatternFgInput').value = slice.patternFg || '#111111';
+        document.getElementById('slicePatternBgInput').value = slice.patternBg || '#ffffff';
+        document.getElementById('slicePatternScaleInput').value = slice.patternScale || 1;
+        document.getElementById('patternScaleVal').textContent = `${(slice.patternScale || 1).toFixed(1)}x`;
+        document.getElementById('slicePatternRotInput').value = slice.patternRot || 0;
+        document.getElementById('patternRotVal').textContent = `${slice.patternRot || 0}°`;
+        document.getElementById('sliceColorInput').value = slice.color || '#de7356';
+        document.getElementById('sliceTintColorInput').value = slice.tintColor || '#000000';
+        document.getElementById('sliceTintOpacityInput').value = slice.tintOpacity || 0;
+        document.getElementById('overlayOpacityVal').textContent = `${Math.round((slice.tintOpacity || 0) * 100)}%`;
+        document.getElementById('sliceExplodeInput').value = slice.explode || 0;
+        document.getElementById('explodeVal').textContent = `${slice.explode || 0}px`;
+      }
+
+      function populateStyleControls() {
+        document.getElementById('titleInput').value = state.title || '';
+        document.getElementById('titleFontSelect').value = state.titleFont || 'Montserrat';
+        document.getElementById('footnoteInput').value = state.footnote || '';
+        document.getElementById('labelPlacementSelect').value = state.labelPlacement || 'inside';
+        document.getElementById('valueFormatSelect').value = state.valueFormat || 'percent';
+        document.getElementById('showLegendCheck').checked = Boolean(state.showLegend);
+        document.getElementById('textColorInput').value = state.textColor || '#ffffff';
+
+        document.getElementById('donutHoleInput').value = state.donutHole || 0;
+        document.getElementById('donutVal').textContent = `${state.donutHole || 0}%`;
+        document.getElementById('startRotationInput').value = state.startRotation || 0;
+        document.getElementById('rotationVal').textContent = `${state.startRotation || 0}°`;
+        document.getElementById('padAngleInput').value = state.padAngle || 0;
+        document.getElementById('padAngleVal').textContent = `${state.padAngle || 0}°`;
+        document.getElementById('strokeWidthInput').value = state.strokeWidth || 0;
+        document.getElementById('strokeWidthVal').textContent = `${state.strokeWidth || 0}px`;
+        document.getElementById('strokeColorInput').value = state.strokeColor || '#000000';
+        document.getElementById('dropShadowCheck').checked = Boolean(state.dropShadow);
+
+        document.getElementById('bgModeSelect').value = state.bgMode || 'dark';
+        document.getElementById('customBgUrlInput').value = state.customBgUrl || '';
+        document.getElementById('customBgControls').classList.toggle('hidden', state.bgMode !== 'image');
+
+        document.getElementById('animStyleSelect').value = state.animStyle || 'sweep';
+        document.getElementById('animDurationInput').value = state.animDuration || 1.0;
+        document.getElementById('animDurationVal').textContent = `${(state.animDuration || 1.0).toFixed(1)}s`;
+        document.getElementById('animEasingSelect').value = state.animEasing || 'easeOutCubic';
+      }
+
+      function applyPreset(key, shouldAnimate = true) {
+        if (!PRESETS[key]) return;
+        activePresetKey = key;
+        state = deepClone(PRESETS[key]);
+        selectedSliceId = state.slices[0]?.id || null;
+        document.getElementById('presetSelect').value = key;
+        renderSliceList();
+        populateSliceEditor();
+        populateStyleControls();
+        saveState();
+        if (shouldAnimate) {
+          animProgress = 0;
+          animateTo(1);
+        } else {
+          animProgress = 1;
+          renderChart(1);
+        }
+      }
+
+      function exportSvg() {
+        const svgEl = document.getElementById('chartSvg');
+        const serializer = new XMLSerializer();
+        let source = serializer.serializeToString(svgEl);
+        if (!source.match(/^<svg[^>]+xmlns="/)) {
+          source = source.replace(/^<svg/, '<svg xmlns="http://www.w3.org/2000/svg"');
+        }
+        const blob = new Blob([source], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `slicecraft-${activePresetKey}.svg`;
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast('Exported SVG vector chart');
+      }
+
+      function exportPng() {
+        const svgEl = document.getElementById('chartSvg');
+        const serializer = new XMLSerializer();
+        let source = serializer.serializeToString(svgEl);
+        if (!source.match(/^<svg[^>]+xmlns="/)) {
+          source = source.replace(/^<svg/, '<svg xmlns="http://www.w3.org/2000/svg"');
+        }
+        const img = new Image();
+        const svgBlob = new Blob([source], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(svgBlob);
+        img.onload = () => {
+          const scale = 2;
+          const canvas = document.createElement('canvas');
+          canvas.width = 800 * scale;
+          canvas.height = 580 * scale;
+          const ctx = canvas.getContext('2d');
+          ctx.scale(scale, scale);
+          if (state.bgMode === 'light') {
+            ctx.fillStyle = '#f8f8f7';
+            ctx.fillRect(0, 0, 800, 580);
+          } else if (state.bgMode === 'dark' || state.bgMode === 'grid') {
+            ctx.fillStyle = '#11181e';
+            ctx.fillRect(0, 0, 800, 580);
+          }
+          ctx.drawImage(img, 0, 0, 800, 580);
+          URL.revokeObjectURL(url);
+          const pngUrl = canvas.toDataURL('image/png');
+          const a = document.createElement('a');
+          a.href = pngUrl;
+          a.download = `slicecraft-${activePresetKey}-2x.png`;
+          a.click();
+          showToast('Exported 2x PNG image');
+        };
+        img.onerror = () => {
+          URL.revokeObjectURL(url);
+          showToast('PNG export note: external photos may require SVG export');
+        };
+        img.src = url;
+      }
+
+      // Initialize UI
+      function init() {
+        loadState();
+
+        // Populate Preset Dropdown
+        const presetSelect = document.getElementById('presetSelect');
+        Object.entries(PRESETS).forEach(([key, p]) => {
+          const opt = document.createElement('option');
+          opt.value = key;
+          opt.textContent = p.name;
+          presetSelect.appendChild(opt);
+        });
+        presetSelect.value = activePresetKey;
+        presetSelect.addEventListener('change', (e) => applyPreset(e.target.value, true));
+
+        // Populate Pattern Select
+        const patSelect = document.getElementById('slicePatternSelect');
+        PATTERNS.forEach((pt) => {
+          const opt = document.createElement('option');
+          opt.value = pt.id;
+          opt.textContent = pt.label;
+          patSelect.appendChild(opt);
+        });
+
+        // Populate Quick Unsplash Textures
+        const picker = document.getElementById('unsplashPicker');
+        UNSPLASH_TEXTURES.forEach((tx) => {
+          const btn = document.createElement('button');
+          btn.title = tx.name;
+          btn.className = 'aspect-square rounded border border-[#333] overflow-hidden hover:border-[#de7356] transition';
+          btn.innerHTML = `<img src="${tx.url}" alt="${tx.name}" class="w-full h-full object-cover" />`;
+          btn.addEventListener('click', () => {
+            const s = getSelectedSlice();
+            if (!s) return;
+            s.fillType = 'photo';
+            s.imageUrl = tx.url;
+            populateSliceEditor();
+            saveState();
+            renderChart();
+          });
+          picker.appendChild(btn);
+        });
+
+        // Tabs
+        document.querySelectorAll('.tab-btn').forEach((btn) => {
+          btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+        });
+
+        // Top Bar Buttons
+        document.getElementById('toggleOpenCloseBtn').addEventListener('click', () => {
+          animateTo(isChartOpen ? 0 : 1);
+        });
+        document.getElementById('replayBtn').addEventListener('click', () => {
+          animProgress = 0;
+          animateTo(1);
+        });
+        document.getElementById('playOpenBigBtn').addEventListener('click', () => {
+          animProgress = 0;
+          animateTo(1);
+        });
+        document.getElementById('playCloseBigBtn').addEventListener('click', () => {
+          animateTo(0);
+        });
+        document.getElementById('resetBtn').addEventListener('click', () => {
+          localStorage.removeItem(STORAGE_KEY);
+          applyPreset('concrete', true);
+          showToast('Reset to default Concrete Mix preset');
+        });
+
+        // Export dropdown
+        const exportBtn = document.getElementById('exportMenuBtn');
+        const exportDd = document.getElementById('exportDropdown');
+        exportBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          exportDd.classList.toggle('hidden');
+        });
+        document.addEventListener('click', () => exportDd.classList.add('hidden'));
+        document.getElementById('exportSvgBtn').addEventListener('click', exportSvg);
+        document.getElementById('exportPngBtn').addEventListener('click', exportPng);
+
+        // Mobile sidebar
+        document.getElementById('mobileSidebarToggle').addEventListener('click', () => {
+          document.getElementById('inspectorSidebar').classList.toggle('mobile-open');
+        });
+
+        // Add/Delete/Reorder Slices
+        document.getElementById('addSliceBtn').addEventListener('click', () => {
+          const ns = {
+            id: uid(),
+            label: `Slice ${state.slices.length + 1}`,
+            sublabel: '',
+            value: 15,
+            fillType: 'pattern',
+            imageUrl: '',
+            pattern: PATTERNS[state.slices.length % PATTERNS.length].id,
+            patternFg: '#de7356',
+            patternBg: '#1e1e1e',
+            patternScale: 1,
+            patternRot: 0,
+            color: '#de7356',
+            tintColor: '#000000',
+            tintOpacity: 0,
+            explode: 0
+          };
+          state.slices.push(ns);
+          selectedSliceId = ns.id;
+          renderSliceList();
+          populateSliceEditor();
+          saveState();
+          renderChart();
+        });
+
+        document.getElementById('deleteSliceBtn').addEventListener('click', () => {
+          if (state.slices.length <= 1) {
+            showToast('At least one slice is required');
+            return;
+          }
+          state.slices = state.slices.filter((s) => s.id !== selectedSliceId);
+          selectedSliceId = state.slices[0]?.id || null;
+          renderSliceList();
+          populateSliceEditor();
+          saveState();
+          renderChart();
+        });
+
+        document.getElementById('moveUpBtn').addEventListener('click', () => {
+          const idx = state.slices.findIndex((s) => s.id === selectedSliceId);
+          if (idx > 0) {
+            [state.slices[idx - 1], state.slices[idx]] = [state.slices[idx], state.slices[idx - 1]];
+            renderSliceList();
+            saveState();
+            renderChart();
+          }
+        });
+
+        document.getElementById('moveDownBtn').addEventListener('click', () => {
+          const idx = state.slices.findIndex((s) => s.id === selectedSliceId);
+          if (idx >= 0 && idx < state.slices.length - 1) {
+            [state.slices[idx + 1], state.slices[idx]] = [state.slices[idx], state.slices[idx + 1]];
+            renderSliceList();
+            saveState();
+            renderChart();
+          }
+        });
+
+        // Slice Editor Inputs
+        const bindSliceInput = (id, prop, parseFn = (v) => v, onUpdate = null) => {
+          document.getElementById(id).addEventListener('input', (e) => {
+            const s = getSelectedSlice();
+            if (!s) return;
+            s[prop] = parseFn(e.target.value);
+            if (onUpdate) onUpdate(s[prop]);
+            renderSliceList();
+            saveState();
+            renderChart();
+          });
+        };
+
+        bindSliceInput('sliceLabelInput', 'label');
+        bindSliceInput('sliceSublabelInput', 'sublabel');
+        bindSliceInput('sliceValueInput', 'value', (v) => Math.max(0.1, parseFloat(v) || 0.1));
+        bindSliceInput('sliceImageUrlInput', 'imageUrl');
+        bindSliceInput('slicePatternSelect', 'pattern');
+        bindSliceInput('slicePatternFgInput', 'patternFg');
+        bindSliceInput('slicePatternBgInput', 'patternBg');
+        bindSliceInput('slicePatternScaleInput', 'patternScale', parseFloat, (v) => {
+          document.getElementById('patternScaleVal').textContent = `${v.toFixed(1)}x`;
+        });
+        bindSliceInput('slicePatternRotInput', 'patternRot', parseInt, (v) => {
+          document.getElementById('patternRotVal').textContent = `${v}°`;
+        });
+        bindSliceInput('sliceColorInput', 'color');
+        bindSliceInput('sliceTintColorInput', 'tintColor');
+        bindSliceInput('sliceTintOpacityInput', 'tintOpacity', parseFloat, (v) => {
+          document.getElementById('overlayOpacityVal').textContent = `${Math.round(v * 100)}%`;
+        });
+        bindSliceInput('sliceExplodeInput', 'explode', parseInt, (v) => {
+          document.getElementById('explodeVal').textContent = `${v}px`;
+        });
+
+        document.querySelectorAll('.fill-type-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const s = getSelectedSlice();
+            if (!s) return;
+            s.fillType = btn.dataset.fill;
+            populateSliceEditor();
+            renderSliceList();
+            saveState();
+            renderChart();
+          });
+        });
+
+        document.getElementById('sliceImageFileInput').addEventListener('change', (e) => {
+          const file = e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            const s = getSelectedSlice();
+            if (!s) return;
+            s.fillType = 'photo';
+            s.imageUrl = reader.result;
+            populateSliceEditor();
+            saveState();
+            renderChart();
+            showToast('Loaded local texture image');
+          };
+          reader.readAsDataURL(file);
+        });
+
+        // Style Controls
+        const bindStyle = (id, prop, evt = 'input', parseFn = (v) => v, onUpdate = null) => {
+          document.getElementById(id).addEventListener(evt, (e) => {
+            const val = e.target.type === 'checkbox' ? e.target.checked : parseFn(e.target.value);
+            state[prop] = val;
+            if (onUpdate) onUpdate(val);
+            saveState();
+            renderChart();
+          });
+        };
+
+        bindStyle('titleInput', 'title');
+        bindStyle('titleFontSelect', 'titleFont', 'change');
+        bindStyle('footnoteInput', 'footnote');
+        bindStyle('labelPlacementSelect', 'labelPlacement', 'change');
+        bindStyle('valueFormatSelect', 'valueFormat', 'change');
+        bindStyle('showLegendCheck', 'showLegend', 'change');
+        bindStyle('textColorInput', 'textColor');
+        bindStyle('donutHoleInput', 'donutHole', 'input', parseInt, (v) => {
+          document.getElementById('donutVal').textContent = `${v}%`;
+        });
+        bindStyle('startRotationInput', 'startRotation', 'input', parseInt, (v) => {
+          document.getElementById('rotationVal').textContent = `${v}°`;
+        });
+        bindStyle('padAngleInput', 'padAngle', 'input', parseFloat, (v) => {
+          document.getElementById('padAngleVal').textContent = `${v}°`;
+        });
+        bindStyle('strokeWidthInput', 'strokeWidth', 'input', parseFloat, (v) => {
+          document.getElementById('strokeWidthVal').textContent = `${v}px`;
+        });
+        bindStyle('strokeColorInput', 'strokeColor');
+        bindStyle('dropShadowCheck', 'dropShadow', 'change');
+        bindStyle('bgModeSelect', 'bgMode', 'change', (v) => v, (v) => {
+          document.getElementById('customBgControls').classList.toggle('hidden', v !== 'image');
+        });
+        bindStyle('customBgUrlInput', 'customBgUrl');
+
+        document.getElementById('customBgFileInput').addEventListener('change', (e) => {
+          const file = e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            state.bgMode = 'image';
+            state.customBgUrl = reader.result;
+            document.getElementById('bgModeSelect').value = 'image';
+            document.getElementById('customBgControls').classList.remove('hidden');
+            saveState();
+            renderChart();
+            showToast('Updated canvas backdrop');
+          };
+          reader.readAsDataURL(file);
+        });
+
+        // Animate Controls
+        bindStyle('animStyleSelect', 'animStyle', 'change');
+        bindStyle('animDurationInput', 'animDuration', 'input', parseFloat, (v) => {
+          document.getElementById('animDurationVal').textContent = `${v.toFixed(1)}s`;
+        });
+        bindStyle('animEasingSelect', 'animEasing', 'change');
+        document.getElementById('autoLoopCheck').addEventListener('change', (e) => {
+          if (e.target.checked) {
+            animateTo(isChartOpen ? 0 : 1);
+          } else {
+            clearTimeout(loopTimer);
+          }
+        });
+
+        // Initial Render with smooth open animation
+        renderSliceList();
+        populateSliceEditor();
+        populateStyleControls();
+        animProgress = 0;
+        animateTo(1);
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "platform": "Chrome Web Store",
+  "verified": "2026-12-20",
+  "sources": [
+    "https://developer.chrome.com/docs/webstore/images",
+    "https://developer.chrome.com/docs/webstore/cws-dashboard-listing"
+  ],
+  "assets": [
+    {
+      "type": "store icon",
+      "required": true,
+      "size": "128x128",
+      "format": "PNG",
+      "notes": "Square artwork should be 96x96 with 16px transparent padding on each side. Work on light and dark backgrounds."
+    },
+    {
+      "type": "screenshot",
+      "required": true,
+      "size": ["1280x800", "640x400"],
+      "count": "1 to 5",
+      "notes": "Square corners, full bleed, no padding. 1280x800 preferred. Store currently downscales to 640x400."
+    },
+    {
+      "type": "small promo tile",
+      "required": false,
+      "size": "440x280",
+      "formats": ["PNG", "JPEG"]
+    },
+    {
+      "type": "marquee promo",
+      "required": false,
+      "size": "1400x560",
+      "formats": ["PNG", "JPEG"],
+      "notes": "Required if the item is to be eligible for marquee featuring."
+    }
+  ]
+}

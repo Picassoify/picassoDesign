@@ -1,0 +1,40 @@
+    html {
+      background-color: #f5efd1;
+    }
+    body {
+      margin: auto;
+      width: 1300px;
+      height: 960px;
+      background: url("http://wximg.qq.com/wxp/temp/yijiejiang/pattern.png") no-repeat 100% 1%;
+      background-size: auto 30%;
+    }
+    .box {
+      display: inline-flex;
+      vertical-align: top;
+      padding: 35px;
+    }
+    .title { 
+      margin-top: -1em;
+      writing-mode: vertical-rl;
+      font-family:"ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro",Osaka, "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+      font-size: 1.2em;
+      font-weight: 600;
+    }
+    .title span {
+      font-size: .3em;
+      opacity: .6;
+      font-weight: 400;
+    }
+    .title i {
+      font-size: 1.8em;
+      font-weight: 400;
+      font-style: normal;
+      opacity: .3;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }

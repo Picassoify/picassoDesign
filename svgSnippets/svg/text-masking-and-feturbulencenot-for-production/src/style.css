@@ -1,0 +1,32 @@
+body {
+  align-items: center;
+  background-color: #f5cd79;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  overflow: hidden;
+}
+
+svg {
+	animation: squigglevision .3s normal infinite;
+  flex: 1 1 auto;
+  max-width: 50vw;
+}
+
+@keyframes squigglevision {
+  0% {
+    filter: url('#squiggly-0');
+  }
+  25% {
+    filter: url('#squiggly-1');
+  }
+  50% {
+    filter: url('#squiggly-2');
+  }
+  75% {
+    filter: url('#squiggly-3');
+  }
+  100% {
+    filter: url('#squiggly-4');
+  }
+}
