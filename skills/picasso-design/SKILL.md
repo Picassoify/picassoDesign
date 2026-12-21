@@ -9,6 +9,8 @@ description: >-
 
 # Picasso Design
 
+First install is [projectPicasso](https://github.com/Picassoify/projectPicasso): `npx picassoify setup`. This file is the layer guide once `picassoDesign` is on disk. `npx picassoify search` uses the CDN when it is not.
+
 Use this skill to find resources. Use picassoTaste to decide how a page should look and how to build it.
 
 ## Resolve

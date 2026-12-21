@@ -8,7 +8,7 @@ description: >-
 
 # Picasso Taste
 
-The canonical Taste skill lives in the picassoTaste repo:
+The installable Taste skill ships in [projectPicasso](https://github.com/Picassoify/projectPicasso) via `npx picassoify setup`. The full layer copy lives in the picassoTaste repo:
 
 `picassoTaste/skills/picasso-taste/SKILL.md`
 

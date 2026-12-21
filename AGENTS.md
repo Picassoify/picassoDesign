@@ -1,6 +1,6 @@
 # Agents working in picassoDesign
 
-This library is read-only during generation.
+First install is [projectPicasso](https://github.com/Picassoify/projectPicasso): `npx picassoify setup`. This library is read-only during generation.
 
 ## Start here
 

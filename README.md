@@ -1,6 +1,18 @@
+<p align="center">
+  <img src="assets/ip-wordmark.svg" alt="Picasso" width="320">
+</p>
+
 # picassoDesign
 
-Shared design library for Picasso. Agents treat this folder as a read-only catalog: search, inspect a few results, then retrieve the files they need.
+Shared design library for Picasso. Agents start at [projectPicasso](https://github.com/Picassoify/projectPicasso).
+
+```bash
+npx picassoify setup
+npx picassoify search "food hero" --kind inspiration --limit 6
+npx picassoify clone design
+```
+
+Search uses the public CDN. Clone this repo when you need a file over 25 MiB, or set `PICASSO_DESIGN` to this folder. Agents treat this folder as a read-only catalog: search, inspect a few results, then retrieve the files they need.
 
 Taste, Curation, Essentials, and Video should read shared assets from here instead of keeping private copies.
 
