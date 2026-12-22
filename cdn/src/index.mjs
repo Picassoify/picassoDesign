@@ -205,7 +205,7 @@ function diversify(ranked, limit) {
     picked.push(row);
     if (picked.length >= limit) break;
   }
-  return picked;
+  return picked.sort((a, b) => b.score - a.score || String(a.asset.name || "").localeCompare(String(b.asset.name || "")));
 }
 
 async function loadAssets(env, origin) {
