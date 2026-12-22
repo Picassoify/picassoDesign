@@ -5,6 +5,9 @@ Thumbs.db
 .env.*
 scratch/
 tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
 cdn/public/
 cdn/.wrangler/
 cdn/node_modules/
