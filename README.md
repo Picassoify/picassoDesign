@@ -79,3 +79,6 @@ Users do not deploy. Maintainers follow the workspace `DEPLOY.md`. The Worker se
 ```bash
 node scripts/design.mjs cdn
 ```
+<p align="right">
+  <img src="https://github.com/Picassoify/.github/blob/main/ip.png?raw=true" alt="Picassoify Mark" width="36" />
+</p>
