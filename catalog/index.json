@@ -1,7 +1,7 @@
 {
   "name": "picassoDesign",
   "version": "1.0.0",
-  "generatedAt": "2026-12-22T03:07:11.300Z",
+  "generatedAt": "2026-12-22T03:24:52.888Z",
   "resolve": [
     "PICASSO_DESIGN environment variable",
     "sibling folder named picassoDesign",

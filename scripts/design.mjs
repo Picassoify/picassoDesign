@@ -108,17 +108,37 @@ function parseArgs(argv) {
   return args;
 }
 
+function openRel(asset) {
+  if (asset.open) return asset.open;
+  if (asset.notes) return asset.path;
+  if ((asset.kind === "snippet" || asset.kind === "ui" || asset.kind === "svg" || asset.hasDist) && !/\.[a-z0-9]+$/i.test(asset.path || "")) {
+    return `${asset.path}/dist/index.html`;
+  }
+  return asset.path;
+}
+
 function resultRow(root, asset, s) {
-  return {
+  const open = openRel(asset);
+  const row = {
     score: s,
     id: asset.id,
     kind: groupOf(asset),
     path: path.join(root, asset.path),
     rel: asset.path,
+    open: path.join(root, open),
     name: asset.name || asset.family || asset.title,
     description: asset.description || asset.title || "",
+    look: asset.description || asset.title || "",
     source: asset.source || undefined,
   };
+  if (asset.notes) row.notes = path.join(root, asset.notes);
+  if (asset.kind === "snippet") {
+    row.sources = (asset.files || [])
+      .filter((file) => /\/(src|dist)\/[^/]+\.(js|ts|css|scss|html|svg|jsx|tsx)$/i.test(file))
+      .slice(0, 6)
+      .map((file) => path.join(root, file));
+  }
+  return row;
 }
 
 const SPEC_ALIASES = {

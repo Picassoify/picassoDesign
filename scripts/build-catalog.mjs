@@ -39,26 +39,53 @@ function snippetMeta(dir) {
   const readme = path.join(dir, "README.md");
   let title = path.basename(dir);
   let source = "";
+  let description = title;
   if (fs.existsSync(readme)) {
     const text = fs.readFileSync(readme, "utf8");
     const heading = text.match(/^#\s+(.+)$/m);
     if (heading) title = heading[1].trim();
     const url = text.match(/https?:\/\/[^\s\])"']+/);
     if (url) source = url[0].replace(/[).,]+$/, "");
+    const body = text
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter((line) => line && !line.startsWith("#") && !/^a pen created/i.test(line) && !/^original url/i.test(line));
+    description = (body[0] || title).slice(0, 280);
   }
   const files = walk(dir).map(rel);
   const group = path.basename(path.dirname(dir));
   const kind = group === "svg" ? "svg" : "ui";
+  const folder = rel(dir);
+  const hasDist = fs.existsSync(path.join(dir, "dist", "index.html"));
   return {
     id: `snippet:${group}:${path.basename(dir)}`,
     kind,
     name: path.basename(dir),
     title,
-    path: rel(dir),
+    path: folder,
+    open: hasDist ? `${folder}/dist/index.html` : folder,
     source,
-    hasDist: fs.existsSync(path.join(dir, "dist", "index.html")),
+    description,
+    hasDist,
     files: files.filter((f) => /\.(html|css|js|scss|svg|json|md)$/i.test(f)).slice(0, 24),
   };
+}
+
+function humanName(relPath) {
+  return path
+    .basename(relPath, path.extname(relPath))
+    .replace(/[_-]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function collectionNote(relPath) {
+  const parts = relPath.split("/");
+  for (let i = parts.length - 1; i >= 1; i--) {
+    const key = parts.slice(0, i).join("/");
+    if (notes.collections?.[key]) return notes.collections[key];
+  }
+  return `${parts.slice(1, -1).join(" / ")} reference`;
 }
 
 const notes = readJson(path.join(catalogDir, "notes.json"), { collections: {}, assets: {} });
@@ -112,11 +139,10 @@ const inspiration = inspirationFiles.map((file) => {
     category: parts[1] || "inspiration",
     group: parts.slice(1, -1).join("/"),
     name: path.basename(file),
-    description: describe(
-      r,
-      notes.collections?.[`inspiration/${parts.slice(1, -1).join("/")}`] ||
-        `${parts.slice(1, -1).join(" / ")} reference`
-    ),
+    description:
+      notes.assets?.[r] ||
+      `${humanName(r)}. ${collectionNote(r)}`,
+    open: r,
     tags: parts.slice(1, -1),
   };
 });
@@ -215,6 +241,7 @@ if (fs.existsSync(videoRoot)) {
       path: `videoInspiration/refs/${dir.name}/sheet.jpg`,
       notes: `videoInspiration/refs/${dir.name}/notes.md`,
       description: meta.summary || meta.title || dir.name,
+      open: `videoInspiration/refs/${dir.name}/sheet.jpg`,
       tags: [meta.kind, "video", "inspiration"].filter(Boolean),
     });
   }

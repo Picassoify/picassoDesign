@@ -89,8 +89,28 @@ test("search finds food heroes, UI clicks and whoosh aliases", () => {
   const click = JSON.parse(run(["search", "punchy mechanical impact", "--kind", "sfx", "--limit", "6"]).stdout);
   const whoosh = JSON.parse(run(["search", "whoosh", "--kind", "sfx", "--limit", "6"]).stdout);
   assert.ok(food.results.some((row) => row.rel.includes("food")));
+  assert.ok(food.results[0].open);
+  assert.ok(food.results[0].look);
   assert.ok(click.results.length > 0);
   assert.ok(click.results.some((row) => /button|tap|click|industrial/i.test(`${row.name} ${row.rel} ${row.description}`)));
   assert.ok(whoosh.results.length > 0);
   assert.ok(whoosh.results.some((row) => /swipe|transition|riser|whoosh/i.test(`${row.name} ${row.rel} ${row.description}`)));
+});
+
+test("search keeps saas heroes ahead of menus and diversifies near-duplicates", () => {
+  const saas = JSON.parse(run(["search", "saas hero", "--kind", "inspiration", "--limit", "6"]).stdout);
+  assert.ok(saas.results.some((row) => /hero/i.test(row.rel)));
+  assert.equal(saas.results.some((row) => /mobile-nav-menu|mobile-menu/.test(row.rel)), false);
+  const food = JSON.parse(run(["search", "food hero", "--kind", "inspiration", "--limit", "6"]).stdout);
+  const beer = food.results.filter((row) => /farmish-beer/.test(row.rel));
+  assert.ok(beer.length <= 1);
+  const og = JSON.parse(run(["search", "og card", "--kind", "inspiration", "--limit", "4"]).stdout);
+  assert.ok(og.results.some((row) => row.rel.includes("inspiration/og/")));
+  const toggle = JSON.parse(run(["search", "toggle", "--kind", "ui", "--limit", "3"]).stdout);
+  assert.ok(toggle.results[0].open.endsWith(`${path.sep}dist${path.sep}index.html`) || toggle.results[0].open.endsWith("/dist/index.html"));
+});
+
+test("empty inspiration search stays empty instead of inventing hits", () => {
+  const dashboard = JSON.parse(run(["search", "dashboard", "--kind", "inspiration", "--limit", "6"]).stdout);
+  assert.equal(dashboard.count, 0);
 });

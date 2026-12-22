@@ -6,7 +6,8 @@
     "category": "ip",
     "group": "ip/clean",
     "name": "appwrite-ip.png",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "appwrite ip. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/clean/appwrite-ip.png",
     "tags": [
       "ip",
       "clean"
@@ -19,7 +20,8 @@
     "category": "ip",
     "group": "ip/clean",
     "name": "gemini-ip.webp",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "gemini ip. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/clean/gemini-ip.webp",
     "tags": [
       "ip",
       "clean"
@@ -32,7 +34,8 @@
     "category": "ip",
     "group": "ip/clean",
     "name": "github-ip.webp",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "github ip. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/clean/github-ip.webp",
     "tags": [
       "ip",
       "clean"
@@ -45,7 +48,8 @@
     "category": "ip",
     "group": "ip/clean",
     "name": "google-ip.webp",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "google ip. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/clean/google-ip.webp",
     "tags": [
       "ip",
       "clean"
@@ -58,7 +62,8 @@
     "category": "ip",
     "group": "ip/clean",
     "name": "paypal-ip.jpg",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "paypal ip. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/clean/paypal-ip.jpg",
     "tags": [
       "ip",
       "clean"
@@ -71,7 +76,8 @@
     "category": "ip",
     "group": "ip/clean",
     "name": "razer-ip.webp",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "razer ip. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/clean/razer-ip.webp",
     "tags": [
       "ip",
       "clean"
@@ -84,7 +90,8 @@
     "category": "ip",
     "group": "ip/clean",
     "name": "stripe-ip.jpg",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "stripe ip. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/clean/stripe-ip.jpg",
     "tags": [
       "ip",
       "clean"
@@ -97,7 +104,8 @@
     "category": "ip",
     "group": "ip/clean",
     "name": "vuetify-ip.svg",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "vuetify ip. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/clean/vuetify-ip.svg",
     "tags": [
       "ip",
       "clean"
@@ -110,7 +118,8 @@
     "category": "ip",
     "group": "ip/cute",
     "name": "854426f3f11cfb2c-american-curl-cat.png",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "854426f3f11cfb2c american curl cat. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/cute/854426f3f11cfb2c-american-curl-cat.png",
     "tags": [
       "ip",
       "cute"
@@ -123,7 +132,8 @@
     "category": "ip",
     "group": "ip/cute",
     "name": "aebee4e0361a4ac4-munchkin-cat.png",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "aebee4e0361a4ac4 munchkin cat. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/cute/aebee4e0361a4ac4-munchkin-cat.png",
     "tags": [
       "ip",
       "cute"
@@ -136,7 +146,8 @@
     "category": "ip",
     "group": "ip/cute",
     "name": "c886fe2f9cf788a1-maltese-2.png",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "c886fe2f9cf788a1 maltese 2. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/cute/c886fe2f9cf788a1-maltese-2.png",
     "tags": [
       "ip",
       "cute"
@@ -149,7 +160,8 @@
     "category": "ip",
     "group": "ip/cute",
     "name": "lotl-logo.png",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "lotl logo. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/cute/lotl-logo.png",
     "tags": [
       "ip",
       "cute"
@@ -162,7 +174,8 @@
     "category": "ip",
     "group": "ip/cute",
     "name": "motto-b2.jpg",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "motto b2. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/cute/motto-b2.jpg",
     "tags": [
       "ip",
       "cute"
@@ -175,7 +188,8 @@
     "category": "ip",
     "group": "ip/cute",
     "name": "motto-ip.png",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "motto ip. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/cute/motto-ip.png",
     "tags": [
       "ip",
       "cute"
@@ -188,7 +202,8 @@
     "category": "ip",
     "group": "ip/simple",
     "name": "images (1).png",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "images (1). Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/simple/images (1).png",
     "tags": [
       "ip",
       "simple"
@@ -201,7 +216,8 @@
     "category": "ip",
     "group": "ip/simple",
     "name": "starface-logo.png",
-    "description": "Icon mark craft references. Do not copy the marks.",
+    "description": "starface logo. Icon mark craft references. Do not copy the marks.",
+    "open": "inspiration/ip/simple/starface-logo.png",
     "tags": [
       "ip",
       "simple"
@@ -214,7 +230,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "1f88a330-f2dc-11ef-ba23-cb79a1163fc9-Horizontal.svg",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "1f88a330 f2dc 11ef ba23 cb79a1163fc9 Horizontal. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/1f88a330-f2dc-11ef-ba23-cb79a1163fc9-Horizontal.svg",
     "tags": [
       "ip+wordmark"
     ]
@@ -226,7 +243,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "abacus-ip-word.svg",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "abacus ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/abacus-ip-word.svg",
     "tags": [
       "ip+wordmark"
     ]
@@ -238,7 +256,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "appwrite-2nd-ip-word.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "appwrite 2nd ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/appwrite-2nd-ip-word.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -250,7 +269,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "appwrite-ip-word.webp",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "appwrite ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/appwrite-ip-word.webp",
     "tags": [
       "ip+wordmark"
     ]
@@ -262,7 +282,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "arctodus-ip-word.svg",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "arctodus ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/arctodus-ip-word.svg",
     "tags": [
       "ip+wordmark"
     ]
@@ -274,7 +295,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "browserstack-ip-word.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "browserstack ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/browserstack-ip-word.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -286,7 +308,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "cosmic-logo-dark-ip-word.svg",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "cosmic logo dark ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/cosmic-logo-dark-ip-word.svg",
     "tags": [
       "ip+wordmark"
     ]
@@ -298,7 +321,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "crowdin-ip-word.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "crowdin ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/crowdin-ip-word.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -310,7 +334,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "dealerdesk-ip-word.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "dealerdesk ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/dealerdesk-ip-word.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -322,7 +347,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "deepcloud-ip-word.svg",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "deepcloud ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/deepcloud-ip-word.svg",
     "tags": [
       "ip+wordmark"
     ]
@@ -334,7 +360,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "docsearch-logo-dark-ip-word.svg",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "docsearch logo dark ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/docsearch-logo-dark-ip-word.svg",
     "tags": [
       "ip+wordmark"
     ]
@@ -346,7 +373,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "intervals-ip-word.svg",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "intervals ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/intervals-ip-word.svg",
     "tags": [
       "ip+wordmark"
     ]
@@ -358,7 +386,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "mongo-ip-word.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "mongo ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/mongo-ip-word.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -370,7 +399,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "ramotion-ip-word.svg",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "ramotion ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/ramotion-ip-word.svg",
     "tags": [
       "ip+wordmark"
     ]
@@ -382,7 +412,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "razer-ip-word.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "razer ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/razer-ip-word.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -394,7 +425,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "socialwick-ip-word.webp",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "socialwick ip word. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/socialwick-ip-word.webp",
     "tags": [
       "ip+wordmark"
     ]
@@ -406,7 +438,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "vbin-logo-dark.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "vbin logo dark. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/vbin-logo-dark.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -418,7 +451,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "vlink-logo-dark.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "vlink logo dark. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/vlink-logo-dark.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -430,7 +464,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "vmcp-logo-dark.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "vmcp logo dark. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/vmcp-logo-dark.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -442,7 +477,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "vone-logo-dark.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "vone logo dark. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/vone-logo-dark.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -454,7 +490,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "vplay-logo-dark.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "vplay logo dark. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/vplay-logo-dark.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -466,7 +503,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "vsnips-logo-dark.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "vsnips logo dark. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/vsnips-logo-dark.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -478,7 +516,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "vstudio-logo-dark.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "vstudio logo dark. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/vstudio-logo-dark.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -490,7 +529,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "vuetify-logo-dark.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "vuetify logo dark. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/vuetify-logo-dark.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -502,7 +542,8 @@
     "category": "ip+wordmark",
     "group": "ip+wordmark",
     "name": "vuikit-logo-dark.png",
-    "description": "Lockup references for icon plus wordmark spacing.",
+    "description": "vuikit logo dark. Lockup references for icon plus wordmark spacing.",
+    "open": "inspiration/ip+wordmark/vuikit-logo-dark.png",
     "tags": [
       "ip+wordmark"
     ]
@@ -514,7 +555,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "coast.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "Open Graph card: centered italic serif claim, short gold rule, small brand line, dark teal field.",
+    "open": "inspiration/og/previews/coast.png",
     "tags": [
       "og",
       "previews"
@@ -527,7 +569,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "fieldwork.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "fieldwork. Open Graph card layout previews from Picasso curation.",
+    "open": "inspiration/og/previews/fieldwork.png",
     "tags": [
       "og",
       "previews"
@@ -540,7 +583,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "folio.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "folio. Open Graph card layout previews from Picasso curation.",
+    "open": "inspiration/og/previews/folio.png",
     "tags": [
       "og",
       "previews"
@@ -553,7 +597,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "frame.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "frame. Open Graph card layout previews from Picasso curation.",
+    "open": "inspiration/og/previews/frame.png",
     "tags": [
       "og",
       "previews"
@@ -566,7 +611,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "full.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "full. Open Graph card layout previews from Picasso curation.",
+    "open": "inspiration/og/previews/full.png",
     "tags": [
       "og",
       "previews"
@@ -579,7 +625,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "monitor.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "monitor. Open Graph card layout previews from Picasso curation.",
+    "open": "inspiration/og/previews/monitor.png",
     "tags": [
       "og",
       "previews"
@@ -592,7 +639,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "mono.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "mono. Open Graph card layout previews from Picasso curation.",
+    "open": "inspiration/og/previews/mono.png",
     "tags": [
       "og",
       "previews"
@@ -605,7 +653,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "outline.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "outline. Open Graph card layout previews from Picasso curation.",
+    "open": "inspiration/og/previews/outline.png",
     "tags": [
       "og",
       "previews"
@@ -618,7 +667,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "posters.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "posters. Open Graph card layout previews from Picasso curation.",
+    "open": "inspiration/og/previews/posters.png",
     "tags": [
       "og",
       "previews"
@@ -631,7 +681,8 @@
     "category": "og",
     "group": "og/previews",
     "name": "sky.png",
-    "description": "Open Graph layout previews from Picasso curation.",
+    "description": "sky. Open Graph card layout previews from Picasso curation.",
+    "open": "inspiration/og/previews/sky.png",
     "tags": [
       "og",
       "previews"
@@ -644,7 +695,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/assets",
     "name": "cars.com-logo.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "cars.com logo. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/assets/cars.com-logo.png",
     "tags": [
       "ui",
       "corporate",
@@ -659,7 +711,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/assets",
     "name": "favicon.ico",
-    "description": "Corporate and marketplace UI references.",
+    "description": "favicon. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/assets/favicon.ico",
     "tags": [
       "ui",
       "corporate",
@@ -674,7 +727,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/assets",
     "name": "nissan-logo.webp",
-    "description": "Corporate and marketplace UI references.",
+    "description": "nissan logo. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/assets/nissan-logo.webp",
     "tags": [
       "ui",
       "corporate",
@@ -689,7 +743,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/blocks",
     "name": "hp-sell-car.webp",
-    "description": "Corporate and marketplace UI references.",
+    "description": "hp sell car. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/blocks/hp-sell-car.webp",
     "tags": [
       "ui",
       "corporate",
@@ -704,7 +759,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/blocks",
     "name": "PhotoshopExtension_Image (1).png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "PhotoshopExtension Image (1). Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/blocks/PhotoshopExtension_Image (1).png",
     "tags": [
       "ui",
       "corporate",
@@ -719,7 +775,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/blocks",
     "name": "PhotoshopExtension_Image.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "PhotoshopExtension Image. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/blocks/PhotoshopExtension_Image.png",
     "tags": [
       "ui",
       "corporate",
@@ -734,7 +791,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/thumb",
     "name": "202208-private-car-sale-scaled.webp",
-    "description": "Corporate and marketplace UI references.",
+    "description": "202208 private car sale scaled. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/thumb/202208-private-car-sale-scaled.webp",
     "tags": [
       "ui",
       "corporate",
@@ -750,6 +808,7 @@
     "group": "ui/corporate/cars.com/ui",
     "name": "01.png",
     "description": "Cars.com category browse: offer cards, pill filters, vehicle tiles with photo then name then action.",
+    "open": "inspiration/ui/corporate/cars.com/ui/01.png",
     "tags": [
       "ui",
       "corporate",
@@ -764,7 +823,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "02.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "02. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/02.png",
     "tags": [
       "ui",
       "corporate",
@@ -779,7 +839,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "03.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "03. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/03.png",
     "tags": [
       "ui",
       "corporate",
@@ -794,7 +855,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "04.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "04. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/04.png",
     "tags": [
       "ui",
       "corporate",
@@ -809,7 +871,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "05.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "05. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/05.png",
     "tags": [
       "ui",
       "corporate",
@@ -824,7 +887,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "06.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "06. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/06.png",
     "tags": [
       "ui",
       "corporate",
@@ -839,7 +903,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "07.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "07. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/07.png",
     "tags": [
       "ui",
       "corporate",
@@ -854,7 +919,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "08.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "08. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/08.png",
     "tags": [
       "ui",
       "corporate",
@@ -869,7 +935,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "09.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "09. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/09.png",
     "tags": [
       "ui",
       "corporate",
@@ -884,7 +951,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "10.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "10. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/10.png",
     "tags": [
       "ui",
       "corporate",
@@ -899,7 +967,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "11.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "11. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/11.png",
     "tags": [
       "ui",
       "corporate",
@@ -914,7 +983,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "12.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "12. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/12.png",
     "tags": [
       "ui",
       "corporate",
@@ -929,7 +999,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "13.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "13. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/13.png",
     "tags": [
       "ui",
       "corporate",
@@ -944,7 +1015,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "14.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "14. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/14.png",
     "tags": [
       "ui",
       "corporate",
@@ -959,7 +1031,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "15.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "15. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/15.png",
     "tags": [
       "ui",
       "corporate",
@@ -974,7 +1047,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "16.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "16. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/16.png",
     "tags": [
       "ui",
       "corporate",
@@ -989,7 +1063,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "17.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "17. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/17.png",
     "tags": [
       "ui",
       "corporate",
@@ -1004,7 +1079,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "18.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "18. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/18.png",
     "tags": [
       "ui",
       "corporate",
@@ -1019,7 +1095,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "19.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "19. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/19.png",
     "tags": [
       "ui",
       "corporate",
@@ -1034,7 +1111,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "20.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "20. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/20.png",
     "tags": [
       "ui",
       "corporate",
@@ -1049,7 +1127,8 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "21.png",
-    "description": "Corporate and marketplace UI references.",
+    "description": "21. Corporate and marketplace UI references.",
+    "open": "inspiration/ui/corporate/cars.com/ui/21.png",
     "tags": [
       "ui",
       "corporate",
@@ -1064,7 +1143,8 @@
     "category": "ui",
     "group": "ui/food/benusf.com/assets",
     "name": "bg.webp",
-    "description": "Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "description": "bg. Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "open": "inspiration/ui/food/benusf.com/assets/bg.webp",
     "tags": [
       "ui",
       "food",
@@ -1079,7 +1159,8 @@
     "category": "ui",
     "group": "ui/food/benusf.com/assets",
     "name": "favicon.webp",
-    "description": "Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "description": "favicon. Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "open": "inspiration/ui/food/benusf.com/assets/favicon.webp",
     "tags": [
       "ui",
       "food",
@@ -1094,7 +1175,8 @@
     "category": "ui",
     "group": "ui/food/benusf.com/assets",
     "name": "logo.webp",
-    "description": "Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "description": "logo. Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "open": "inspiration/ui/food/benusf.com/assets/logo.webp",
     "tags": [
       "ui",
       "food",
@@ -1110,6 +1192,7 @@
     "group": "ui/food/benusf.com/ui",
     "name": "01.png",
     "description": "Benuf pattern field: line-drawn floral repeat, small wordmark, almost no UI chrome.",
+    "open": "inspiration/ui/food/benusf.com/ui/01.png",
     "tags": [
       "ui",
       "food",
@@ -1124,7 +1207,8 @@
     "category": "ui",
     "group": "ui/food/benusf.com/ui",
     "name": "02.png",
-    "description": "Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "description": "02. Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "open": "inspiration/ui/food/benusf.com/ui/02.png",
     "tags": [
       "ui",
       "food",
@@ -1139,7 +1223,8 @@
     "category": "ui",
     "group": "ui/food/benusf.com/ui",
     "name": "03.png",
-    "description": "Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "description": "03. Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "open": "inspiration/ui/food/benusf.com/ui/03.png",
     "tags": [
       "ui",
       "food",
@@ -1154,7 +1239,8 @@
     "category": "ui",
     "group": "ui/food/benusf.com/ui",
     "name": "04.png",
-    "description": "Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "description": "04. Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "open": "inspiration/ui/food/benusf.com/ui/04.png",
     "tags": [
       "ui",
       "food",
@@ -1169,7 +1255,8 @@
     "category": "ui",
     "group": "ui/food/benusf.com/ui",
     "name": "05.png",
-    "description": "Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "description": "05. Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "open": "inspiration/ui/food/benusf.com/ui/05.png",
     "tags": [
       "ui",
       "food",
@@ -1184,7 +1271,8 @@
     "category": "ui",
     "group": "ui/food/benusf.com/ui",
     "name": "06.png",
-    "description": "Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "description": "06. Quiet hospitality brand with line-drawn pattern fields and a small wordmark.",
+    "open": "inspiration/ui/food/benusf.com/ui/06.png",
     "tags": [
       "ui",
       "food",
@@ -1199,7 +1287,8 @@
     "category": "ui",
     "group": "ui/food/farmish",
     "name": "farmish-beer.webp",
-    "description": "Farm and pasture brand heroes with full-bleed photography and a centered claim.",
+    "description": "Beer brand about section: handwritten quote, founder credit, two photos, short manifesto, one text CTA. Not a farm hero.",
+    "open": "inspiration/ui/food/farmish/farmish-beer.webp",
     "tags": [
       "ui",
       "food",
@@ -1213,7 +1302,8 @@
     "category": "ui",
     "group": "ui/food/farmish",
     "name": "farmish-beer2.webp",
-    "description": "Farm and pasture brand heroes with full-bleed photography and a centered claim.",
+    "description": "farmish beer2. Farm and drink brand pages. farmish.webp is the pasture hero. farmish-beer files are beer about and product sections.",
+    "open": "inspiration/ui/food/farmish/farmish-beer2.webp",
     "tags": [
       "ui",
       "food",
@@ -1227,7 +1317,8 @@
     "category": "ui",
     "group": "ui/food/farmish",
     "name": "farmish-beer3.webp",
-    "description": "Farm and pasture brand heroes with full-bleed photography and a centered claim.",
+    "description": "farmish beer3. Farm and drink brand pages. farmish.webp is the pasture hero. farmish-beer files are beer about and product sections.",
+    "open": "inspiration/ui/food/farmish/farmish-beer3.webp",
     "tags": [
       "ui",
       "food",
@@ -1241,7 +1332,8 @@
     "category": "ui",
     "group": "ui/food/farmish",
     "name": "farmish-beer4.png",
-    "description": "Farm and pasture brand heroes with full-bleed photography and a centered claim.",
+    "description": "farmish beer4. Farm and drink brand pages. farmish.webp is the pasture hero. farmish-beer files are beer about and product sections.",
+    "open": "inspiration/ui/food/farmish/farmish-beer4.png",
     "tags": [
       "ui",
       "food",
@@ -1255,7 +1347,8 @@
     "category": "ui",
     "group": "ui/food/farmish",
     "name": "farmish-beer5.png",
-    "description": "Farm and pasture brand heroes with full-bleed photography and a centered claim.",
+    "description": "farmish beer5. Farm and drink brand pages. farmish.webp is the pasture hero. farmish-beer files are beer about and product sections.",
+    "open": "inspiration/ui/food/farmish/farmish-beer5.png",
     "tags": [
       "ui",
       "food",
@@ -1269,7 +1362,8 @@
     "category": "ui",
     "group": "ui/food/farmish",
     "name": "farmish-beer6.webp",
-    "description": "Farm and pasture brand heroes with full-bleed photography and a centered claim.",
+    "description": "farmish beer6. Farm and drink brand pages. farmish.webp is the pasture hero. farmish-beer files are beer about and product sections.",
+    "open": "inspiration/ui/food/farmish/farmish-beer6.webp",
     "tags": [
       "ui",
       "food",
@@ -1284,6 +1378,7 @@
     "group": "ui/food/farmish",
     "name": "farmish.webp",
     "description": "Primal Pastures farm hero: full-bleed pasture photo, centered serif claim, one pill CTA, stamp badges used as craft texture.",
+    "open": "inspiration/ui/food/farmish/farmish.webp",
     "tags": [
       "ui",
       "food",
@@ -1298,6 +1393,7 @@
     "group": "ui/food/foodbar",
     "name": "foodbar1.png",
     "description": "Restaurant photo grid under a thin nav. Food photography does the selling.",
+    "open": "inspiration/ui/food/foodbar/foodbar1.png",
     "tags": [
       "ui",
       "food",
@@ -1311,7 +1407,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar10.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar10. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar10.png",
     "tags": [
       "ui",
       "food",
@@ -1325,7 +1422,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar11.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar11. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar11.png",
     "tags": [
       "ui",
       "food",
@@ -1339,7 +1437,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar2.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar2. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar2.png",
     "tags": [
       "ui",
       "food",
@@ -1353,7 +1452,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar3.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar3. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar3.png",
     "tags": [
       "ui",
       "food",
@@ -1367,7 +1467,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar4.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar4. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar4.png",
     "tags": [
       "ui",
       "food",
@@ -1381,7 +1482,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar5.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar5. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar5.png",
     "tags": [
       "ui",
       "food",
@@ -1395,7 +1497,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar6.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar6. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar6.png",
     "tags": [
       "ui",
       "food",
@@ -1409,7 +1512,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar7.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar7. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar7.png",
     "tags": [
       "ui",
       "food",
@@ -1423,7 +1527,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar8.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar8. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar8.png",
     "tags": [
       "ui",
       "food",
@@ -1437,7 +1542,8 @@
     "category": "ui",
     "group": "ui/food/foodbar",
     "name": "foodbar9.png",
-    "description": "Restaurant photo grids and hospitality sections.",
+    "description": "foodbar9. Restaurant photo grids and hospitality sections.",
+    "open": "inspiration/ui/food/foodbar/foodbar9.png",
     "tags": [
       "ui",
       "food",
@@ -1451,7 +1557,8 @@
     "category": "ui",
     "group": "ui/food/mex-food",
     "name": "mex-food.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "La Masquerida restaurant page: dark nav, food photo beside a short claim, one filled menu CTA.",
+    "open": "inspiration/ui/food/mex-food/mex-food.png",
     "tags": [
       "ui",
       "food",
@@ -1465,7 +1572,8 @@
     "category": "ui",
     "group": "ui/food/mex-food",
     "name": "mex-food2.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "mex food2. Food, restaurant, farm, and hospitality references.",
+    "open": "inspiration/ui/food/mex-food/mex-food2.png",
     "tags": [
       "ui",
       "food",
@@ -1479,7 +1587,8 @@
     "category": "ui",
     "group": "ui/food/mex-food",
     "name": "mex-food3.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "mex food3. Food, restaurant, farm, and hospitality references.",
+    "open": "inspiration/ui/food/mex-food/mex-food3.png",
     "tags": [
       "ui",
       "food",
@@ -1493,7 +1602,8 @@
     "category": "ui",
     "group": "ui/food/mex-food",
     "name": "mex-food5.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "mex food5. Food, restaurant, farm, and hospitality references.",
+    "open": "inspiration/ui/food/mex-food/mex-food5.png",
     "tags": [
       "ui",
       "food",
@@ -1507,7 +1617,8 @@
     "category": "ui",
     "group": "ui/food/modernfood",
     "name": "modernfood.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "LILO restaurant hero: full-bleed dish photo, thin nav, one outlined Reserve control. Rebuild the action as a solid button.",
+    "open": "inspiration/ui/food/modernfood/modernfood.png",
     "tags": [
       "ui",
       "food",
@@ -1521,7 +1632,8 @@
     "category": "ui",
     "group": "ui/food/modernfood",
     "name": "modernfood2.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "modernfood2. Food, restaurant, farm, and hospitality references.",
+    "open": "inspiration/ui/food/modernfood/modernfood2.png",
     "tags": [
       "ui",
       "food",
@@ -1535,7 +1647,8 @@
     "category": "ui",
     "group": "ui/food/modernfood",
     "name": "modernfood3.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "modernfood3. Food, restaurant, farm, and hospitality references.",
+    "open": "inspiration/ui/food/modernfood/modernfood3.png",
     "tags": [
       "ui",
       "food",
@@ -1549,7 +1662,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "2025-12-03_Sepia_Cocktail_Tech-Noir_68697+(1).webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "2025 12 03 Sepia Cocktail Tech Noir 68697+(1). Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/2025-12-03_Sepia_Cocktail_Tech-Noir_68697+(1).webp",
     "tags": [
       "ui",
       "food",
@@ -1564,7 +1678,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "2026-02-19_Sepia_Ingredient_Sea-Buckthorn-39455+(1).webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "2026 02 19 Sepia Ingredient Sea Buckthorn 39455+(1). Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/2026-02-19_Sepia_Ingredient_Sea-Buckthorn-39455+(1).webp",
     "tags": [
       "ui",
       "food",
@@ -1579,7 +1694,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "2026-02-19_Sepia_Sablefish-39550+(1).webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "2026 02 19 Sepia Sablefish 39550+(1). Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/2026-02-19_Sepia_Sablefish-39550+(1).webp",
     "tags": [
       "ui",
       "food",
@@ -1594,7 +1710,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "2026-02-19_Sepia_Scallop-39477+(1).webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "2026 02 19 Sepia Scallop 39477+(1). Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/2026-02-19_Sepia_Scallop-39477+(1).webp",
     "tags": [
       "ui",
       "food",
@@ -1609,7 +1726,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "2026-02-19_Sepia_Snacks-39628+(1).webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "2026 02 19 Sepia Snacks 39628+(1). Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/2026-02-19_Sepia_Snacks-39628+(1).webp",
     "tags": [
       "ui",
       "food",
@@ -1624,7 +1742,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "2026-02-19_Sepia_Space_Interior-39705+(1).webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "2026 02 19 Sepia Space Interior 39705+(1). Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/2026-02-19_Sepia_Space_Interior-39705+(1).webp",
     "tags": [
       "ui",
       "food",
@@ -1639,7 +1758,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "2026-07-21_Sepia_Caviar-Krug-7032.webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "2026 07 21 Sepia Caviar Krug 7032. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/2026-07-21_Sepia_Caviar-Krug-7032.webp",
     "tags": [
       "ui",
       "food",
@@ -1654,7 +1774,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "2026-07-21_Sepia_Lamb-Saddle-6872.webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "2026 07 21 Sepia Lamb Saddle 6872. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/2026-07-21_Sepia_Lamb-Saddle-6872.webp",
     "tags": [
       "ui",
       "food",
@@ -1669,7 +1790,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "2026-07-21_Sepia_Ricotta-Cappelletti-6811.webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "2026 07 21 Sepia Ricotta Cappelletti 6811. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/2026-07-21_Sepia_Ricotta-Cappelletti-6811.webp",
     "tags": [
       "ui",
       "food",
@@ -1684,7 +1806,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "round-table_v02.webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "round table v02. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/round-table_v02.webp",
     "tags": [
       "ui",
       "food",
@@ -1699,7 +1822,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/assets",
     "name": "sepia_logo.webp",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "sepia logo. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/assets/sepia_logo.webp",
     "tags": [
       "ui",
       "food",
@@ -1715,6 +1839,7 @@
     "group": "ui/food/sepiachicago.com/ui",
     "name": "01.png",
     "description": "Sepia restaurant: dark header, marble table photo, split modal with dish image and two stacked CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/01.png",
     "tags": [
       "ui",
       "food",
@@ -1729,7 +1854,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "02.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "02. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/02.png",
     "tags": [
       "ui",
       "food",
@@ -1744,7 +1870,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "03.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "03. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/03.png",
     "tags": [
       "ui",
       "food",
@@ -1759,7 +1886,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "04.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "04. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/04.png",
     "tags": [
       "ui",
       "food",
@@ -1774,7 +1902,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "05.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "05. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/05.png",
     "tags": [
       "ui",
       "food",
@@ -1789,7 +1918,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "06.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "06. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/06.png",
     "tags": [
       "ui",
       "food",
@@ -1804,7 +1934,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "07.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "07. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/07.png",
     "tags": [
       "ui",
       "food",
@@ -1819,7 +1950,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "08.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "08. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/08.png",
     "tags": [
       "ui",
       "food",
@@ -1834,7 +1966,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "09.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "09. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/09.png",
     "tags": [
       "ui",
       "food",
@@ -1849,7 +1982,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "10.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "10. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/10.png",
     "tags": [
       "ui",
       "food",
@@ -1864,7 +1998,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "11.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "11. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/11.png",
     "tags": [
       "ui",
       "food",
@@ -1879,7 +2014,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "12.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "12. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/12.png",
     "tags": [
       "ui",
       "food",
@@ -1894,7 +2030,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "13.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "13. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/13.png",
     "tags": [
       "ui",
       "food",
@@ -1909,7 +2046,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "14.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "14. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/14.png",
     "tags": [
       "ui",
       "food",
@@ -1924,7 +2062,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "15.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "15. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/15.png",
     "tags": [
       "ui",
       "food",
@@ -1939,7 +2078,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "16.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "16. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/16.png",
     "tags": [
       "ui",
       "food",
@@ -1954,7 +2094,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "17.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "17. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/17.png",
     "tags": [
       "ui",
       "food",
@@ -1969,7 +2110,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "18.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "18. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/18.png",
     "tags": [
       "ui",
       "food",
@@ -1984,7 +2126,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "19.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "19. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/19.png",
     "tags": [
       "ui",
       "food",
@@ -1999,7 +2142,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "20.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "20. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/20.png",
     "tags": [
       "ui",
       "food",
@@ -2014,7 +2158,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "21.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "21. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/21.png",
     "tags": [
       "ui",
       "food",
@@ -2029,7 +2174,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "22.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "22. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/22.png",
     "tags": [
       "ui",
       "food",
@@ -2044,7 +2190,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "23.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "23. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/23.png",
     "tags": [
       "ui",
       "food",
@@ -2059,7 +2206,8 @@
     "category": "ui",
     "group": "ui/food/sepiachicago.com/ui",
     "name": "24.png",
-    "description": "Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "description": "24. Fine dining site capture: dark header, marble, dish photography, reservation CTAs.",
+    "open": "inspiration/ui/food/sepiachicago.com/ui/24.png",
     "tags": [
       "ui",
       "food",
@@ -2074,7 +2222,8 @@
     "category": "ui",
     "group": "ui/food/simplefood",
     "name": "simplefood1.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "simplefood1. Food, restaurant, farm, and hospitality references.",
+    "open": "inspiration/ui/food/simplefood/simplefood1.png",
     "tags": [
       "ui",
       "food",
@@ -2088,7 +2237,8 @@
     "category": "ui",
     "group": "ui/food/simplefood",
     "name": "simplefood2.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "simplefood2. Food, restaurant, farm, and hospitality references.",
+    "open": "inspiration/ui/food/simplefood/simplefood2.png",
     "tags": [
       "ui",
       "food",
@@ -2102,7 +2252,8 @@
     "category": "ui",
     "group": "ui/food/simplefood",
     "name": "simplefood3.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "simplefood3. Food, restaurant, farm, and hospitality references.",
+    "open": "inspiration/ui/food/simplefood/simplefood3.png",
     "tags": [
       "ui",
       "food",
@@ -2116,7 +2267,8 @@
     "category": "ui",
     "group": "ui/food/simplefood",
     "name": "simplefood5.png",
-    "description": "Food, restaurant, farm, and hospitality references.",
+    "description": "simplefood5. Food, restaurant, farm, and hospitality references.",
+    "open": "inspiration/ui/food/simplefood/simplefood5.png",
     "tags": [
       "ui",
       "food",
@@ -2131,6 +2283,7 @@
     "group": "ui/modern",
     "name": "modern-about-us.webp",
     "description": "Editorial about section: overlapping photo stack on the left, large serif copy on a warm gray field.",
+    "open": "inspiration/ui/modern/modern-about-us.webp",
     "tags": [
       "ui",
       "modern"
@@ -2143,7 +2296,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "modern-cards.webp",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "modern cards. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/modern-cards.webp",
     "tags": [
       "ui",
       "modern"
@@ -2156,7 +2310,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "modern-cta.webp",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "modern cta. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/modern-cta.webp",
     "tags": [
       "ui",
       "modern"
@@ -2169,7 +2324,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "modern-cta2.webp",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "modern cta2. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/modern-cta2.webp",
     "tags": [
       "ui",
       "modern"
@@ -2182,7 +2338,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "modern-cta3.webp",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "modern cta3. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/modern-cta3.webp",
     "tags": [
       "ui",
       "modern"
@@ -2195,7 +2352,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "modern-footer.webp",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "Flamingo Estate footer: five link columns, email subscribe, social icons, centered mark, legal row. The page ends here.",
+    "open": "inspiration/ui/modern/modern-footer.webp",
     "tags": [
       "ui",
       "modern"
@@ -2208,7 +2366,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "modern-plans.png",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "modern plans. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/modern-plans.png",
     "tags": [
       "ui",
       "modern"
@@ -2221,7 +2380,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "modern-product-cards.webp",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "modern product cards. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/modern-product-cards.webp",
     "tags": [
       "ui",
       "modern"
@@ -2234,7 +2394,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "product-cards.webp",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "product cards. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/product-cards.webp",
     "tags": [
       "ui",
       "modern"
@@ -2247,7 +2408,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "simple-faq.webp",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "simple faq. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/simple-faq.webp",
     "tags": [
       "ui",
       "modern"
@@ -2260,7 +2422,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "simple-minimal1.png",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "simple minimal1. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/simple-minimal1.png",
     "tags": [
       "ui",
       "modern"
@@ -2273,7 +2436,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "simple-minimal2.png",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "simple minimal2. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/simple-minimal2.png",
     "tags": [
       "ui",
       "modern"
@@ -2286,7 +2450,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "simple-minimal3.png",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "simple minimal3. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/simple-minimal3.png",
     "tags": [
       "ui",
       "modern"
@@ -2299,7 +2464,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "simple-minimal4.png",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "simple minimal4. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/simple-minimal4.png",
     "tags": [
       "ui",
       "modern"
@@ -2312,7 +2478,8 @@
     "category": "ui",
     "group": "ui/modern",
     "name": "simple-minimal5.png",
-    "description": "Modern section studies: about, CTA, footer, plans, cards.",
+    "description": "simple minimal5. Modern section studies: about, CTA, footer, plans, cards.",
+    "open": "inspiration/ui/modern/simple-minimal5.png",
     "tags": [
       "ui",
       "modern"
@@ -2326,6 +2493,7 @@
     "group": "ui/playful/sega",
     "name": "sega-1.png",
     "description": "SEGA entertainment hero: dark nav, illustrated collage, sale claim, two angled CTAs.",
+    "open": "inspiration/ui/playful/sega/sega-1.png",
     "tags": [
       "ui",
       "playful",
@@ -2339,7 +2507,8 @@
     "category": "ui",
     "group": "ui/playful/sega",
     "name": "sega-2.png",
-    "description": "Playful, energetic, entertainment references.",
+    "description": "sega 2. Playful, energetic, entertainment references.",
+    "open": "inspiration/ui/playful/sega/sega-2.png",
     "tags": [
       "ui",
       "playful",
@@ -2353,7 +2522,8 @@
     "category": "ui",
     "group": "ui/playful/sega",
     "name": "sega-3.png",
-    "description": "Playful, energetic, entertainment references.",
+    "description": "sega 3. Playful, energetic, entertainment references.",
+    "open": "inspiration/ui/playful/sega/sega-3.png",
     "tags": [
       "ui",
       "playful",
@@ -2367,7 +2537,8 @@
     "category": "ui",
     "group": "ui/playful/sega",
     "name": "sega-4.png",
-    "description": "Playful, energetic, entertainment references.",
+    "description": "sega 4. Playful, energetic, entertainment references.",
+    "open": "inspiration/ui/playful/sega/sega-4.png",
     "tags": [
       "ui",
       "playful",
@@ -2381,7 +2552,8 @@
     "category": "ui",
     "group": "ui/playful/sega",
     "name": "sega-5.png",
-    "description": "Playful, energetic, entertainment references.",
+    "description": "sega 5. Playful, energetic, entertainment references.",
+    "open": "inspiration/ui/playful/sega/sega-5.png",
     "tags": [
       "ui",
       "playful",
@@ -2395,7 +2567,8 @@
     "category": "ui",
     "group": "ui/playful/sega",
     "name": "sega-6.png",
-    "description": "Playful, energetic, entertainment references.",
+    "description": "sega 6. Playful, energetic, entertainment references.",
+    "open": "inspiration/ui/playful/sega/sega-6.png",
     "tags": [
       "ui",
       "playful",
@@ -2409,7 +2582,8 @@
     "category": "ui",
     "group": "ui/playful/sega",
     "name": "sega-7.png",
-    "description": "Playful, energetic, entertainment references.",
+    "description": "sega 7. Playful, energetic, entertainment references.",
+    "open": "inspiration/ui/playful/sega/sega-7.png",
     "tags": [
       "ui",
       "playful",
@@ -2423,7 +2597,8 @@
     "category": "ui",
     "group": "ui/playful/sega",
     "name": "sega-8.png",
-    "description": "Playful, energetic, entertainment references.",
+    "description": "sega 8. Playful, energetic, entertainment references.",
+    "open": "inspiration/ui/playful/sega/sega-8.png",
     "tags": [
       "ui",
       "playful",
@@ -2438,6 +2613,7 @@
     "group": "ui/saas",
     "name": "clean-saas1.png",
     "description": "Stripe-like commerce proof band: large centered claim, four metrics, abstract line graphic. Steal the metric rhythm. Reject fake stats.",
+    "open": "inspiration/ui/saas/clean-saas1.png",
     "tags": [
       "ui",
       "saas"
@@ -2450,7 +2626,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-saas2.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Stripe customer-story grid: portrait cards, short proof lines, quiet text links. Steal the card rhythm. Do not copy the logos.",
+    "open": "inspiration/ui/saas/clean-saas2.png",
     "tags": [
       "ui",
       "saas"
@@ -2463,7 +2640,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-simple-modern1.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Codex launch hero: centered claim, one line of support, one filled download CTA, one quiet secondary, blue gradient field.",
+    "open": "inspiration/ui/saas/clean-simple-modern1.png",
     "tags": [
       "ui",
       "saas"
@@ -2476,7 +2654,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-simple-modern2.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Codex surface grid: centered claim, four product cards, one action per card. Steal the card rhythm. Not a single-claim hero.",
+    "open": "inspiration/ui/saas/clean-simple-modern2.png",
     "tags": [
       "ui",
       "saas"
@@ -2489,7 +2668,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-simple-modern3.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Codex hero: mark, centered claim, one filled download CTA, one quiet secondary, logo strip. Do not copy the logos.",
+    "open": "inspiration/ui/saas/clean-simple-modern3.png",
     "tags": [
       "ui",
       "saas"
@@ -2502,7 +2682,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-simple-modern4.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "clean simple modern4. Clean SaaS and product marketing references.",
+    "open": "inspiration/ui/saas/clean-simple-modern4.png",
     "tags": [
       "ui",
       "saas"
@@ -2515,7 +2696,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-simple-modern5.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "clean simple modern5. Clean SaaS and product marketing references.",
+    "open": "inspiration/ui/saas/clean-simple-modern5.png",
     "tags": [
       "ui",
       "saas"
@@ -2528,7 +2710,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-simple-modern6.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "clean simple modern6. Clean SaaS and product marketing references.",
+    "open": "inspiration/ui/saas/clean-simple-modern6.png",
     "tags": [
       "ui",
       "saas"
@@ -2541,7 +2724,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-simple-modern7.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "clean simple modern7. Clean SaaS and product marketing references.",
+    "open": "inspiration/ui/saas/clean-simple-modern7.png",
     "tags": [
       "ui",
       "saas"
@@ -2554,7 +2738,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-simple-modern8.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "clean simple modern8. Clean SaaS and product marketing references.",
+    "open": "inspiration/ui/saas/clean-simple-modern8.png",
     "tags": [
       "ui",
       "saas"
@@ -2567,7 +2752,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "clean-simple-modern9.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "clean simple modern9. Clean SaaS and product marketing references.",
+    "open": "inspiration/ui/saas/clean-simple-modern9.png",
     "tags": [
       "ui",
       "saas"
@@ -2580,7 +2766,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "mango.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "MongoDB proof band: customer logos, one quote, two metrics. Steal the proof rhythm. Do not copy the logos or invent the stats.",
+    "open": "inspiration/ui/saas/mango.png",
     "tags": [
       "ui",
       "saas"
@@ -2593,7 +2780,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "mango2.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "MongoDB Atlas hero: announcement bar, centered claim, one filled CTA, logo strip below. Steal the claim and one action. Do not copy the logos.",
+    "open": "inspiration/ui/saas/mango2.png",
     "tags": [
       "ui",
       "saas"
@@ -2606,7 +2794,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-clean-rate-experience.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "In-product rating prompt: one question, five-step scale, close control. Not a hero.",
+    "open": "inspiration/ui/saas/simple-clean-rate-experience.png",
     "tags": [
       "ui",
       "saas"
@@ -2619,7 +2808,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-clean-topl-line-icons.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Vertical icon rail: stacked line icons, one marked active. App chrome, not a hero.",
+    "open": "inspiration/ui/saas/simple-clean-topl-line-icons.png",
     "tags": [
       "ui",
       "saas"
@@ -2632,7 +2822,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-clean-topl-lineicons-hover.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Vertical icon rail hover: the active icon reveals a Scheduled label. App chrome, not a hero.",
+    "open": "inspiration/ui/saas/simple-clean-topl-lineicons-hover.png",
     "tags": [
       "ui",
       "saas"
@@ -2645,7 +2836,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-clean-topr-buttons.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Three header actions: quiet Get app, filled Upgrade, quiet icon. A control crop, not a hero.",
+    "open": "inspiration/ui/saas/simple-clean-topr-buttons.png",
     "tags": [
       "ui",
       "saas"
@@ -2658,7 +2850,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-minimal6.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Anduril footer: black field, three link columns, legal row, contact. The page ends here. Not a hero.",
+    "open": "inspiration/ui/saas/simple-minimal6.png",
     "tags": [
       "ui",
       "saas"
@@ -2671,7 +2864,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-minimal7.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Anduril product menu: dark mega panel, domain label, short definition, three product lines. Not a hero.",
+    "open": "inspiration/ui/saas/simple-minimal7.png",
     "tags": [
       "ui",
       "saas"
@@ -2684,7 +2878,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-minimal8-mobile-nav-menu.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Anduril mobile menu: black field, large stacked links, contact and social at the bottom, close X.",
+    "open": "inspiration/ui/saas/simple-minimal8-mobile-nav-menu.png",
     "tags": [
       "ui",
       "saas"
@@ -2697,7 +2892,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-sass-mobile-nav-menu-popped-out.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Appwrite mobile menu open: dark panel, stacked links, close control. This is a menu state, not a hero.",
+    "open": "inspiration/ui/saas/simple-sass-mobile-nav-menu-popped-out.png",
     "tags": [
       "ui",
       "saas"
@@ -2711,6 +2907,7 @@
     "group": "ui/saas",
     "name": "simple-sass2-hero.png",
     "description": "Appwrite dark hero: short two-line claim, one filled CTA, one quiet secondary, product UI peeking from the bottom.",
+    "open": "inspiration/ui/saas/simple-sass2-hero.png",
     "tags": [
       "ui",
       "saas"
@@ -2723,7 +2920,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-sass3-section2.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "simple sass3 section2. Clean SaaS and product marketing references.",
+    "open": "inspiration/ui/saas/simple-sass3-section2.png",
     "tags": [
       "ui",
       "saas"
@@ -2736,7 +2934,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-sass4-section.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "simple sass4 section. Clean SaaS and product marketing references.",
+    "open": "inspiration/ui/saas/simple-sass4-section.png",
     "tags": [
       "ui",
       "saas"
@@ -2749,7 +2948,8 @@
     "category": "ui",
     "group": "ui/saas",
     "name": "simple-sass5-mobile-hero.png",
-    "description": "Clean SaaS and product marketing references.",
+    "description": "Appwrite mobile hero crop: hamburger, wordmark, Sign in, filled Sign up, stacked two-tone claim. No product UI in this crop.",
+    "open": "inspiration/ui/saas/simple-sass5-mobile-hero.png",
     "tags": [
       "ui",
       "saas"
@@ -2762,7 +2962,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks",
     "name": "block-01.webp",
-    "description": "Chat-style product block with an embedded seat picker. Study composition of a task inside a conversation.",
+    "description": "block 01. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/block-01.webp",
     "tags": [
       "uiBlocks"
     ]
@@ -2774,7 +2975,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks",
     "name": "block-02.webp",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "block 02. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/block-02.webp",
     "tags": [
       "uiBlocks"
     ]
@@ -2786,7 +2988,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks",
     "name": "block-03.webp",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "block 03. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/block-03.webp",
     "tags": [
       "uiBlocks"
     ]
@@ -2798,7 +3001,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks",
     "name": "block-04.webp",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "block 04. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/block-04.webp",
     "tags": [
       "uiBlocks"
     ]
@@ -2810,7 +3014,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks",
     "name": "block-05.webp",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "block 05. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/block-05.webp",
     "tags": [
       "uiBlocks"
     ]
@@ -2822,7 +3027,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks",
     "name": "block-06.webp",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "block 06. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/block-06.webp",
     "tags": [
       "uiBlocks"
     ]
@@ -2834,7 +3040,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks/example-of-blocks-being-used",
     "name": "01.png",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "01. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/example-of-blocks-being-used/01.png",
     "tags": [
       "uiBlocks",
       "example-of-blocks-being-used"
@@ -2847,7 +3054,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks/example-of-blocks-being-used",
     "name": "02.png",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "02. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/example-of-blocks-being-used/02.png",
     "tags": [
       "uiBlocks",
       "example-of-blocks-being-used"
@@ -2860,7 +3068,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks/example-of-blocks-being-used",
     "name": "03.png",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "03. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/example-of-blocks-being-used/03.png",
     "tags": [
       "uiBlocks",
       "example-of-blocks-being-used"
@@ -2873,7 +3082,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks/example-of-blocks-being-used",
     "name": "04.png",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "04. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/example-of-blocks-being-used/04.png",
     "tags": [
       "uiBlocks",
       "example-of-blocks-being-used"
@@ -2886,7 +3096,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks/example-of-blocks-being-used",
     "name": "05.png",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "05. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/example-of-blocks-being-used/05.png",
     "tags": [
       "uiBlocks",
       "example-of-blocks-being-used"
@@ -2899,7 +3110,8 @@
     "category": "uiBlocks",
     "group": "uiBlocks/example-of-blocks-being-used",
     "name": "06.png",
-    "description": "Isolated UI blocks and examples of blocks assembled in context.",
+    "description": "06. Isolated UI blocks and examples of blocks assembled in context.",
+    "open": "inspiration/uiBlocks/example-of-blocks-being-used/06.png",
     "tags": [
       "uiBlocks",
       "example-of-blocks-being-used"
@@ -2912,7 +3124,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots",
     "name": "grain-ui-01.webp",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain ui 01. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grain-ui-01.webp",
     "tags": [
       "uiScreenshots"
     ]
@@ -2924,7 +3137,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots",
     "name": "grain-ui-02.webp",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain ui 02. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grain-ui-02.webp",
     "tags": [
       "uiScreenshots"
     ]
@@ -2936,7 +3150,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots",
     "name": "grain-ui-03.webp",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain ui 03. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grain-ui-03.webp",
     "tags": [
       "uiScreenshots"
     ]
@@ -2948,7 +3163,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots",
     "name": "grain-ui-04.webp",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain ui 04. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grain-ui-04.webp",
     "tags": [
       "uiScreenshots"
     ]
@@ -2960,7 +3176,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-01.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 01. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-01.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -2973,7 +3190,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-02.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 02. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-02.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -2986,7 +3204,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-03.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 03. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-03.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -2999,7 +3218,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-04.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 04. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-04.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -3012,7 +3232,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-05.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 05. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-05.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -3025,7 +3246,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-06.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 06. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-06.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -3038,7 +3260,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-07.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 07. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-07.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -3051,7 +3274,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-08.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 08. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-08.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -3064,7 +3288,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-09.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 09. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-09.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -3077,7 +3302,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs",
     "name": "grain-bg-10.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain bg 10. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grain-bg-10.png",
     "tags": [
       "uiScreenshots",
       "grainBgs"
@@ -3090,7 +3316,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-001.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 001. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-001.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3104,7 +3331,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-002.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 002. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-002.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3118,7 +3346,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-003.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 003. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-003.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3132,7 +3361,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-004.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 004. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-004.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3146,7 +3376,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-005.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 005. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-005.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3160,7 +3391,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-006.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 006. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-006.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3174,7 +3406,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-007.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 007. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-007.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3188,7 +3421,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-008.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 008. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-008.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3202,7 +3436,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-009.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 009. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-009.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3216,7 +3451,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-010.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 010. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-010.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3230,7 +3466,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-011.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 011. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-011.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3244,7 +3481,8 @@
     "category": "uiScreenshots",
     "group": "uiScreenshots/grainBgs/grainTile",
     "name": "grain-tile-012.png",
-    "description": "Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "description": "grain tile 012. Grain backgrounds, tiles, and real UI screenshots with grain.",
+    "open": "inspiration/uiScreenshots/grainBgs/grainTile/grain-tile-012.png",
     "tags": [
       "uiScreenshots",
       "grainBgs",
@@ -3258,7 +3496,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "gemini-wordmark.webp",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "gemini wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/gemini-wordmark.webp",
     "tags": [
       "wordmark"
     ]
@@ -3270,7 +3509,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "github-wordmark.webp",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "github wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/github-wordmark.webp",
     "tags": [
       "wordmark"
     ]
@@ -3282,7 +3522,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "google-wordmark.webp",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "google wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/google-wordmark.webp",
     "tags": [
       "wordmark"
     ]
@@ -3294,7 +3535,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "instatools-dark-wordmark.png",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "instatools dark wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/instatools-dark-wordmark.png",
     "tags": [
       "wordmark"
     ]
@@ -3306,7 +3548,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "instatools-wordmark.png",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "instatools wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/instatools-wordmark.png",
     "tags": [
       "wordmark"
     ]
@@ -3318,7 +3561,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "paypal-wordmark.png",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "paypal wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/paypal-wordmark.png",
     "tags": [
       "wordmark"
     ]
@@ -3330,7 +3574,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "razer-wordmark.png",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "razer wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/razer-wordmark.png",
     "tags": [
       "wordmark"
     ]
@@ -3342,7 +3587,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "spacex-wordmark.png",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "spacex wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/spacex-wordmark.png",
     "tags": [
       "wordmark"
     ]
@@ -3354,7 +3600,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "stripe-wordmark.png",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "stripe wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/stripe-wordmark.png",
     "tags": [
       "wordmark"
     ]
@@ -3366,7 +3613,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "zelle-wordmark.jpg",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "zelle wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/zelle-wordmark.jpg",
     "tags": [
       "wordmark"
     ]
@@ -3378,7 +3626,8 @@
     "category": "wordmark",
     "group": "wordmark",
     "name": "zoho-wordmark.png",
-    "description": "Wordmark craft references. Do not copy the marks.",
+    "description": "zoho wordmark. Wordmark craft references. Do not copy the marks.",
+    "open": "inspiration/wordmark/zoho-wordmark.png",
     "tags": [
       "wordmark"
     ]

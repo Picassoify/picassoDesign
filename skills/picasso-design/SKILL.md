@@ -34,7 +34,7 @@ node scripts/design.mjs font manrope
 node scripts/design.mjs spec play
 ```
 
-Open 2 or 3 results. Do not read the entire catalog into context.
+Open 2 or 3 results from `open` or `url`. Read `look` first, then open the file. If `count` is 0, say so and search a neighboring kind. Do not invent a reference. Do not read the entire catalog into context.
 
 ## Retrieve
 

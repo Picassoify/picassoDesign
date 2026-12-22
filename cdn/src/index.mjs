@@ -164,9 +164,48 @@ function score(asset, terms) {
   ) {
     s += 6;
   }
+  const originalHits = terms.filter((term) => text.includes(term) || name.includes(term) || pathText.includes(term)).length;
+  if (terms.length) s += 8 * (originalHits / terms.length);
+  if (terms.includes("hero")) {
+    const label = `${name} ${pathText}`;
+    if (!label.includes("hero") && /(section|menu|nav|footer|cards?|logo|\/assets\/)/.test(label)) s -= 14;
+  }
+  if (terms.some((term) => ["hero", "menu", "footer", "page"].includes(term)) && /\/assets\//.test(pathText)) {
+    s -= 10;
+  }
+  if (terms.includes("saas") && pathText.includes("/saas/")) s += 6;
+  if (terms.includes("saas") && !pathText.includes("/saas/") && !pathText.includes("sass")) s -= 10;
+  if (terms.includes("food") && pathText.includes("/food/")) s += 6;
+  if (terms.includes("food") && !pathText.includes("/food/")) s -= 10;
   if (asset.kind === "knowledge" && String(asset.path || "").endsWith(".md")) s += 8;
   s -= Math.min(name.length, 40) / 40;
   return s;
+}
+
+function familyKey(asset) {
+  const rel = String(asset.path || asset.name || "");
+  const parts = rel.split(/[\\/]/);
+  const stem = String(parts.at(-1) || "").replace(/\.[^.]+$/, "");
+  if (/^\d+$/.test(stem)) return parts.slice(0, -1).join("/");
+  return `${parts.slice(0, -1).join("/")}/${stem.replace(/[-_]?\d+$/, "")}`;
+}
+
+function diversify(ranked, limit) {
+  const picked = [];
+  const seen = new Set();
+  for (const row of ranked) {
+    const key = familyKey(row.asset);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    picked.push(row);
+    if (picked.length >= limit) return picked;
+  }
+  for (const row of ranked) {
+    if (picked.includes(row)) continue;
+    picked.push(row);
+    if (picked.length >= limit) break;
+  }
+  return picked;
 }
 
 async function loadAssets(env, origin) {
@@ -210,21 +249,32 @@ export default {
           return json({ ok: false, error: "limit must be an integer from 1 to 40" }, 400);
         }
         const terms = tokens(query);
-        const ranked = (await loadAssets(env, url.origin))
+        let rankedRows = (await loadAssets(env, url.origin))
           .filter((asset) => matchesKind(asset, kind))
           .map((asset) => ({ asset, score: score(asset, terms) }))
           .filter((row) => row.score > 0)
-          .sort((a, b) => b.score - a.score || String(a.asset.name || "").localeCompare(String(b.asset.name || "")))
-          .slice(0, limit)
-          .map(({ asset, score: s }) => ({
-            score: s,
-            id: asset.id,
-            kind: groupOf(asset),
-            rel: publicPath(asset),
-            url: new URL(`/${publicPath(asset)}`, url.origin).href,
-            name: asset.name || asset.family || asset.title,
-            description: asset.description || asset.title || "",
-          }));
+          .sort((a, b) => b.score - a.score || String(a.asset.name || "").localeCompare(String(b.asset.name || "")));
+        if (terms.includes("hero")) {
+          const focused = rankedRows.filter((row) => {
+            const file = `${row.asset.name || ""} ${row.asset.path || ""}`;
+            const label = `${file} ${row.asset.description || ""}`;
+            if (/hero/i.test(file)) return true;
+            if (/button/i.test(file)) return false;
+            return !/(menu|nav|section|footer|logo|\/assets\/|not a hero)/i.test(label);
+          });
+          if (focused.length) rankedRows = focused;
+        }
+        const ranked = diversify(rankedRows, limit).map(({ asset, score: s }) => ({
+          score: s,
+          id: asset.id,
+          kind: groupOf(asset),
+          rel: publicPath(asset),
+          url: new URL(`/${publicPath(asset)}`, url.origin).href,
+          open: new URL(`/${publicPath(asset)}`, url.origin).href,
+          name: asset.name || asset.family || asset.title,
+          description: asset.description || asset.title || "",
+          look: asset.description || asset.title || "",
+        }));
         return json({ query, kind, count: ranked.length, results: ranked });
       }
 
