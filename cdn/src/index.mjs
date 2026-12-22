@@ -45,6 +45,13 @@ const SYNONYMS = {
   type: ["font"],
   lut: ["grade", "color"],
   ui: ["interface", "control"],
+  interface: ["layout", "page", "header", "footer"],
+  sticky: ["header", "fixed", "nav"],
+  footer: ["page", "end"],
+  hamburger: ["menu", "mobile", "nav"],
+  accordion: ["faq", "disclosure"],
+  palette: ["color", "cycle", "hue"],
+  hover: ["pointer", "label"],
 };
 
 function json(data, status = 200) {
@@ -175,7 +182,7 @@ export default {
       return new Response(null, {
         headers: {
           "access-control-allow-origin": "*",
-            "access-control-allow-methods": "GET, HEAD, OPTIONS",
+          "access-control-allow-methods": "GET, HEAD, OPTIONS",
         },
       });
     }

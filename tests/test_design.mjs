@@ -64,6 +64,15 @@ test("get returns an existing inspiration file", () => {
   assert.equal(payload.exists, true);
 });
 
+test("cdn worker keeps the same interface search synonyms as local search", () => {
+  const local = fs.readFileSync(path.join(root, "scripts", "search.mjs"), "utf8");
+  const worker = fs.readFileSync(path.join(root, "cdn", "src", "index.mjs"), "utf8");
+  for (const key of ["interface", "sticky", "footer", "hamburger", "accordion", "palette", "hover"]) {
+    assert.match(local, new RegExp(`${key}:`));
+    assert.match(worker, new RegExp(`${key}:`));
+  }
+});
+
 test("spec og resolves Open Graph, not Google Play", () => {
   const og = run(["spec", "og"]);
   assert.equal(og.status, 0, og.stderr + og.stdout);
