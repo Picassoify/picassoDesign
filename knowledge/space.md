@@ -10,3 +10,7 @@ Negative space is the field around the subject. It is not leftover emptiness.
 - In UI, space separates jobs. Tight spacing means related. Loose spacing means a new group.
 
 If a section feels weak, try removing an element before adding decoration.
+
+- Empty scroll under a footer is leftover space. The page ends at the footer.
+- Adjacent sections that should meet need an opaque join. Transparent padding shows the layer behind as a line.
+- A subpage centers its block in the space under the header, then the footer follows.

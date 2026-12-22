@@ -121,6 +121,35 @@ function resultRow(root, asset, s) {
   };
 }
 
+const SPEC_ALIASES = {
+  og: "open-graph",
+  opengraph: "open-graph",
+  "open-graph": "open-graph",
+  play: "google-play",
+  google: "google-play",
+  "google-play": "google-play",
+  favicon: "favicon",
+  youtube: "youtube",
+  apple: "apple-app-store",
+  ios: "apple-app-store",
+  "app-store": "apple-app-store",
+  chrome: "chrome-web-store",
+  cws: "chrome-web-store",
+  social: "social",
+};
+
+function matchSpecs(files, key) {
+  if (!key) return files;
+  const alias = SPEC_ALIASES[key] || key;
+  const stemOf = (file) => file.toLowerCase().replace(/\.json$/i, "");
+  const exact = files.filter((file) => stemOf(file) === alias || file.toLowerCase() === alias);
+  if (exact.length) return exact;
+  const prefix = files.filter((file) => stemOf(file).startsWith(alias) || file.toLowerCase().startsWith(alias));
+  if (prefix.length) return prefix;
+  if (alias.length >= 4) return files.filter((file) => file.toLowerCase().includes(alias));
+  return [];
+}
+
 function doctor(root) {
   const issues = [];
   const indexFile = path.join(root, "catalog", "index.json");
@@ -265,7 +294,8 @@ try {
     const key = (args._[1] || "").toLowerCase();
     const dir = path.join(root, "specs");
     const files = fs.readdirSync(dir).filter((f) => f.endsWith(".json"));
-    const hits = key ? files.filter((f) => f.toLowerCase().includes(key)) : files;
+    const hits = matchSpecs(files, key);
+    if (key && !hits.length) fail(`no spec matched: ${key}`);
     print(
       hits.map((f) => ({
         file: f,

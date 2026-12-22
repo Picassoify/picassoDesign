@@ -19,6 +19,7 @@ First install is [projectPicasso](https://github.com/Picassoify/projectPicasso):
 - Need an icon: `icons`
 - Need a surface texture: `textures`
 - Need a design principle: `knowledge`
+- Need a page production check: `knowledge/interface.md`, then Taste `interface-production.md`
 - Need a store or social size: `specs`
 - Need a video reference: `videoInspiration/refs`, then `notes.md` and `sheet.jpg`
 - Need a sound, LUT, or FX: `videoEssentials`

@@ -18,7 +18,7 @@
     "kind": "knowledge",
     "name": "color.md",
     "path": "knowledge/color.md",
-    "description": "design knowledge note"
+    "description": "Palette, contrast, tint, tone, shade, and remapping leftover source hues when media drives the page color."
   },
   {
     "id": "knowledge:composition-guide",
@@ -39,7 +39,7 @@
     "kind": "knowledge",
     "name": "composition.md",
     "path": "knowledge/composition.md",
-    "description": "design knowledge note"
+    "description": "Layout scaffolds and where the eye goes first, second, and last."
   },
   {
     "id": "knowledge:gestalt-principles",
@@ -53,14 +53,21 @@
     "kind": "knowledge",
     "name": "gestalt.md",
     "path": "knowledge/gestalt.md",
-    "description": "design knowledge note"
+    "description": "Grouping and hierarchy: proximity, similarity, closure, figure and ground."
+  },
+  {
+    "id": "knowledge:interface",
+    "kind": "knowledge",
+    "name": "interface.md",
+    "path": "knowledge/interface.md",
+    "description": "Interface production: sticky header, flush footer, hover hit testing, palette remapping, mobile menu, page length."
   },
   {
     "id": "knowledge:light",
     "kind": "knowledge",
     "name": "light.md",
     "path": "knowledge/light.md",
-    "description": "design knowledge note"
+    "description": "Light, form, highlight, and shadow."
   },
   {
     "id": "knowledge:negative-space-example",
@@ -95,7 +102,7 @@
     "kind": "knowledge",
     "name": "proportion.md",
     "path": "knowledge/proportion.md",
-    "description": "design knowledge note"
+    "description": "Scale and proportion."
   },
   {
     "id": "knowledge:readme",
@@ -109,7 +116,7 @@
     "kind": "knowledge",
     "name": "rhythm.md",
     "path": "knowledge/rhythm.md",
-    "description": "design knowledge note"
+    "description": "Repetition, pattern, and rhythm in a layout."
   },
   {
     "id": "knowledge:shadow-theory",
@@ -123,7 +130,7 @@
     "kind": "knowledge",
     "name": "space.md",
     "path": "knowledge/space.md",
-    "description": "design knowledge note"
+    "description": "Negative space, section joins, and ending the page at the footer."
   },
   {
     "id": "knowledge:visual-rhythm",

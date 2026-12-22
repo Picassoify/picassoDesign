@@ -29,6 +29,13 @@ const SYNONYMS = {
   type: ["font"],
   lut: ["grade", "color"],
   ui: ["interface", "control"],
+  interface: ["layout", "page", "header", "footer"],
+  sticky: ["header", "fixed", "nav"],
+  footer: ["page", "end"],
+  hamburger: ["menu", "mobile", "nav"],
+  accordion: ["faq", "disclosure"],
+  palette: ["color", "cycle", "hue"],
+  hover: ["pointer", "label"],
 };
 
 export function tokens(query) {

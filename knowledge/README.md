@@ -11,5 +11,6 @@ Read the markdown note first. Open the image only when you need to see the diagr
 | [space.md](space.md) | `negative-space-example.webp`, `negative-space-example2.webp` | Negative space |
 | [light.md](light.md) | `shadow-theory.webp` | Light, form, shadow |
 | [proportion.md](proportion.md) | `proportion-scale.jpg`, `proportion-theory.jpg` | Scale and proportion |
+| [interface.md](interface.md) | none | Page length, sticky header, hover, palette remapping, mobile menu |
 
 These notes are for agents. They describe what the pictures teach, so a model can work even before opening the file.

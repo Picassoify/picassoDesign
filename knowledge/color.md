@@ -38,3 +38,5 @@ Saturated color next to muted color creates emphasis. If everything is saturated
 - Start from the subject or brand, not from a default purple gradient.
 - Check contrast. Normal text needs 4.5:1. Large text and UI need 3:1.
 - Do not rely on color alone for meaning.
+- If a film, texture, or brand image drives the page color, remap leftover source hues in the art as well as the CSS tokens. Match by hue and chroma, including fringe pixels.
+- Recheck contrast after every palette step.

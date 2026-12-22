@@ -40,6 +40,7 @@ Taste, Curation, Essentials, and Video should read shared assets from here inste
 3. Read `catalog/index.json`
 4. Search: `node scripts/design.mjs search "farm hero" --kind inspiration --limit 6`
    Also search sounds with aliases: `node scripts/design.mjs search "whoosh" --kind sfx --limit 6`
+   For a page that fails in the browser: `node scripts/design.mjs search "interface footer hover" --kind knowledge --limit 4`
 5. Open only the 2 or 3 files you will actually use
 6. Retrieve with `node scripts/design.mjs get <id-or-path>`
 

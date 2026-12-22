@@ -29,6 +29,7 @@ node scripts/design.mjs index
 node scripts/design.mjs search "saas hero" --kind inspiration --limit 6
 node scripts/design.mjs search "toggle" --kind ui --limit 6
 node scripts/design.mjs search "whoosh" --kind sfx --limit 6
+node scripts/design.mjs search "interface footer hover" --kind knowledge --limit 4
 node scripts/design.mjs font manrope
 node scripts/design.mjs spec play
 ```

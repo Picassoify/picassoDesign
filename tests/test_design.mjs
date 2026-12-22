@@ -23,6 +23,14 @@ test("doctor passes", () => {
   assert.equal(payload.ok, true);
   assert.equal(payload.counts.ui, 100);
   assert.equal(payload.counts.svg, 31);
+  assert.ok(payload.counts.knowledge >= 20);
+});
+
+test("search finds the interface production note", () => {
+  const result = run(["search", "interface footer hover", "--kind", "knowledge", "--limit", "4"]);
+  assert.equal(result.status, 0, result.stderr);
+  const payload = JSON.parse(result.stdout);
+  assert.ok(payload.results.some((row) => row.rel === "knowledge/interface.md" || row.path?.endsWith("knowledge/interface.md")));
 });
 
 test("ui and svg kinds stay separate", () => {
@@ -54,6 +62,17 @@ test("get returns an existing inspiration file", () => {
   assert.equal(result.status, 0, result.stderr);
   const payload = JSON.parse(result.stdout);
   assert.equal(payload.exists, true);
+});
+
+test("spec og resolves Open Graph, not Google Play", () => {
+  const og = run(["spec", "og"]);
+  assert.equal(og.status, 0, og.stderr + og.stdout);
+  const ogPayload = JSON.parse(og.stdout);
+  assert.deepEqual(ogPayload.map((row) => row.file), ["open-graph.json"]);
+  const play = JSON.parse(run(["spec", "play"]).stdout);
+  assert.deepEqual(play.map((row) => row.file), ["google-play.json"]);
+  const missing = run(["spec", "zz"]);
+  assert.notEqual(missing.status, 0);
 });
 
 test("search finds food heroes, UI clicks and whoosh aliases", () => {
