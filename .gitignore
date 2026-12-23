@@ -4,6 +4,7 @@ Thumbs.db
 .env
 .env.*
 scratch/
+tests/
 tmp/
 __pycache__/
 *.py[cod]

@@ -8,6 +8,13 @@
     "open": "svgSnippets/svg/a-christmas-loop-in-svg/dist/index.html",
     "source": "https://codepen.io/airnan/pen/WvaYEK",
     "description": "This is an After Effects animation from the amazing Gabriel H Fermanelli. It's an ID for FOX.",
+    "look": "This is an After Effects animation from the amazing Gabriel H Fermanelli. It's an ID for FOX.",
+    "tags": [
+      "christmas",
+      "loop",
+      "in",
+      "svg"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/a-christmas-loop-in-svg/dist/index.html",
@@ -28,6 +35,15 @@
     "open": "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter/dist/index.html",
     "source": "https://codepen.io/natszafraniec/pen/NWdKKKL",
     "description": "This is basically the same thing as my retro poster:",
+    "look": "This is basically the same thing as my retro poster:",
+    "tags": [
+      "generative",
+      "svg",
+      "poster",
+      "with",
+      "turbulence",
+      "filter"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/a-generative-svg-poster-with-a-turbulence-filter/dist/index.html",
@@ -48,6 +64,14 @@
     "open": "svgSnippets/svg/adventure-interactive-time-in-2-75d/dist/index.html",
     "source": "https://codepen.io/airnan/pen/NjayEE",
     "description": "Move your mouse around to change camera's perspective.",
+    "look": "Move your mouse around to change camera's perspective.",
+    "tags": [
+      "adventure",
+      "interactive",
+      "time",
+      "in",
+      "75d"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/adventure-interactive-time-in-2-75d/dist/index.html",
@@ -68,6 +92,13 @@
     "open": "svgSnippets/svg/al-boardman-s-speak-up/dist/index.html",
     "source": "https://codepen.io/airnan/pen/EZeNyX",
     "description": "Exported Al Boardman's GIF to SVG",
+    "look": "Exported Al Boardman's GIF to SVG",
+    "tags": [
+      "al",
+      "boardman",
+      "speak",
+      "up"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/al-boardman-s-speak-up/dist/index.html",
@@ -88,6 +119,13 @@
     "open": "svgSnippets/svg/al-boardman-s-the-machine/dist/index.html",
     "source": "https://codepen.io/airnan/pen/WJBLpJ",
     "description": "[Al boardman's](https://twitter.com/al_boardman) The Machine",
+    "look": "[Al boardman's](https://twitter.com/al_boardman) The Machine",
+    "tags": [
+      "al",
+      "boardman",
+      "the",
+      "machine"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/al-boardman-s-the-machine/dist/index.html",
@@ -108,6 +146,19 @@
     "open": "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie/dist/index.html",
     "source": "https://codepen.io/airnan/pen/gOrwBqm",
     "description": "Full svg animation with audio layers.",
+    "look": "Full svg animation with audio layers.",
+    "tags": [
+      "an",
+      "svg",
+      "animation",
+      "with",
+      "audio",
+      "layers",
+      "exported",
+      "bodymovin",
+      "for",
+      "lottie"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/an-svg-animation-with-audio-layers-exported-with-bodymovin-for-lottie/dist/index.html",
@@ -128,6 +179,15 @@
     "open": "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg/dist/index.html",
     "source": "https://codepen.io/airnan/pen/JbOrbV",
     "description": "Tap on your keyboard.",
+    "look": "Tap on your keyboard.",
+    "tags": [
+      "animography",
+      "mobilo",
+      "text",
+      "editor",
+      "in",
+      "svg"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/animography-s-mobilo-text-editor-in-svg/dist/index.html",
@@ -148,6 +208,14 @@
     "open": "svgSnippets/svg/articulation-pieces-by-al-boardman/dist/index.html",
     "source": "https://codepen.io/airnan/pen/GOvebO",
     "description": "9 Al Boardman's animations exported to svg and arranged in a css grid.",
+    "look": "9 Al Boardman's animations exported to svg and arranged in a css grid.",
+    "tags": [
+      "articulation",
+      "pieces",
+      "by",
+      "al",
+      "boardman"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/articulation-pieces-by-al-boardman/dist/index.html",
@@ -167,7 +235,15 @@
     "path": "svgSnippets/svg/back2school-svg-animation-w-anime-js",
     "open": "svgSnippets/svg/back2school-svg-animation-w-anime-js/dist/index.html",
     "source": "https://codepen.io/Yasio/pen/wEWyLE",
-    "description": "Back2School SVG Animation w/ anime.js",
+    "description": "Back2School SVG Animation w/ anime.js. Reuse the mechanism, not the demo chrome.",
+    "look": "Back2School SVG Animation w/ anime.js. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "back2school",
+      "svg",
+      "animation",
+      "anime",
+      "js"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/back2school-svg-animation-w-anime-js/dist/index.html",
@@ -188,6 +264,11 @@
     "open": "svgSnippets/svg/bacon-pancakes/dist/index.html",
     "source": "https://codepen.io/airnan/pen/RawvLB",
     "description": "Click on Jake to get your unique pancake.",
+    "look": "Click on Jake to get your unique pancake.",
+    "tags": [
+      "bacon",
+      "pancakes"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/bacon-pancakes/dist/index.html",
@@ -208,6 +289,13 @@
     "open": "svgSnippets/svg/bodymovin-editable-text-demo/dist/index.html",
     "source": "https://codepen.io/airnan/pen/ZLVJmq",
     "description": "Dynamic text animated demo",
+    "look": "Dynamic text animated demo",
+    "tags": [
+      "bodymovin",
+      "editable",
+      "text",
+      "demo"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/bodymovin-editable-text-demo/dist/index.html",
@@ -227,7 +315,13 @@
     "path": "svgSnippets/svg/canvas-worker-test",
     "open": "svgSnippets/svg/canvas-worker-test/dist/index.html",
     "source": "https://codepen.io/airnan/pen/GRdzdmb",
-    "description": "canvas worker test",
+    "description": "canvas worker test. Reuse the mechanism, not the demo chrome.",
+    "look": "canvas worker test. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "canvas",
+      "worker",
+      "test"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/canvas-worker-test/dist/index.html",
@@ -248,6 +342,16 @@
     "open": "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg/dist/index.html",
     "source": "https://codepen.io/airnan/pen/JmOqbN",
     "description": "Another epic animation by Markus Magnusson.",
+    "look": "Another epic animation by Markus Magnusson.",
+    "tags": [
+      "channel",
+      "surfing",
+      "by",
+      "markus",
+      "magnusson",
+      "in",
+      "svg"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/channel-surfing-by-markus-magnusson-in-svg/dist/index.html",
@@ -268,6 +372,11 @@
     "open": "svgSnippets/svg/city-illustration/dist/index.html",
     "source": "https://codepen.io/lisilinhart/pen/MoqMQq",
     "description": "Svg Animation in React using GSAP",
+    "look": "Svg Animation in React using GSAP",
+    "tags": [
+      "city",
+      "illustration"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/city-illustration/dist/index.html",
@@ -288,6 +397,15 @@
     "open": "svgSnippets/svg/customizable-walk-cycle-with-duik-basel/dist/index.html",
     "source": "https://codepen.io/airnan/pen/bmvegP",
     "description": "Using Duduf's amazing [Duik Bassel](https://rainboxprod.coop/en/tools/duik/) and lottie-api, I've exported this animation from After Effects and connected all properties to sliders.",
+    "look": "Using Duduf's amazing [Duik Bassel](https://rainboxprod.coop/en/tools/duik/) and lottie-api, I've exported this animation from After Effects and connected all properties to sliders.",
+    "tags": [
+      "customizable",
+      "walk",
+      "cycle",
+      "with",
+      "duik",
+      "basel"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/customizable-walk-cycle-with-duik-basel/dist/index.html",
@@ -308,6 +426,15 @@
     "open": "svgSnippets/svg/generative-svg-animation-w-gsap-and-react/dist/index.html",
     "source": "https://codepen.io/natszafraniec/pen/wvzGXMW",
     "description": "A generative SVG drawing made with React.",
+    "look": "A generative SVG drawing made with React.",
+    "tags": [
+      "generative",
+      "svg",
+      "animation",
+      "gsap",
+      "and",
+      "react"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/generative-svg-animation-w-gsap-and-react/dist/index.html",
@@ -328,6 +455,12 @@
     "open": "svgSnippets/svg/i-design-with-code/dist/index.html",
     "source": "https://codepen.io/chrisgannon/pen/VjWWeO",
     "description": "An SVG animation for my [site](https://gannon.tv)",
+    "look": "An SVG animation for my [site](https://gannon.tv)",
+    "tags": [
+      "design",
+      "with",
+      "code"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/i-design-with-code/dist/index.html",
@@ -348,6 +481,12 @@
     "open": "svgSnippets/svg/interactive-rive-animation/dist/index.html",
     "source": "https://codepen.io/airnan/pen/rNRyoxa",
     "description": "Trying a basic implementation of an interactive Rive animation .",
+    "look": "Trying a basic implementation of an interactive Rive animation .",
+    "tags": [
+      "interactive",
+      "rive",
+      "animation"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/interactive-rive-animation/dist/index.html",
@@ -367,7 +506,14 @@
     "path": "svgSnippets/svg/markus-magnusson-s-halloween-smashdown",
     "open": "svgSnippets/svg/markus-magnusson-s-halloween-smashdown/dist/index.html",
     "source": "https://codepen.io/airnan/pen/MPmQQB",
-    "description": "Exported Markus's awesome animation to svg  with Lottie.",
+    "description": "Exported Markus's awesome animation to svg with Lottie.",
+    "look": "Exported Markus's awesome animation to svg with Lottie.",
+    "tags": [
+      "markus",
+      "magnusson",
+      "halloween",
+      "smashdown"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/markus-magnusson-s-halloween-smashdown/dist/index.html",
@@ -388,6 +534,13 @@
     "open": "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff/dist/index.html",
     "source": "https://codepen.io/airnan/pen/rzwKdX",
     "description": "Exported Matthew Jedrzejewski's Animation to SVG with bodymovin.",
+    "look": "Exported Matthew Jedrzejewski's Animation to SVG with bodymovin.",
+    "tags": [
+      "matthew",
+      "jedrzejewski",
+      "pigeon",
+      "pigeoff"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/matthew-jedrzejewski-s-pigeon-pigeoff/dist/index.html",
@@ -408,6 +561,17 @@
     "open": "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas/dist/index.html",
     "source": "https://codepen.io/rachsmith/pen/ONVQWv",
     "description": "So I really like the countdown on the Google I/O site https://events.google.com/io2016/?gclid=CPSVq9bjo8sCFU1gfgodjmQE6w - so much so I had a burning desire to figure out how they did that! I did a little snooping in the source and it turns out they're",
+    "look": "So I really like the countdown on the Google I/O site https://events.google.com/io2016/?gclid=CPSVq9bjo8sCFU1gfgodjmQE6w - so much so I had a burning desire to figure out how they did that! I did a little snooping in the source and it turns out they're",
+    "tags": [
+      "morphing",
+      "shape",
+      "with",
+      "spinning",
+      "color",
+      "stroke",
+      "svg",
+      "canvas"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/morphing-shape-with-spinning-color-stroke-svg-canvas/dist/index.html",
@@ -428,6 +592,11 @@
     "open": "svgSnippets/svg/movin-bodymovin/dist/index.html",
     "source": "https://codepen.io/airnan/pen/PqjwYM",
     "description": "Toggle between the Canvas and the Svg renders.",
+    "look": "Toggle between the Canvas and the Svg renders.",
+    "tags": [
+      "movin",
+      "bodymovin"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/movin-bodymovin/dist/index.html",
@@ -448,6 +617,10 @@
     "open": "svgSnippets/svg/murally/dist/index.html",
     "source": "https://codepen.io/airnan/pen/KpyYJp",
     "description": "masking strokes",
+    "look": "masking strokes",
+    "tags": [
+      "murally"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/murally/dist/index.html",
@@ -468,6 +641,10 @@
     "open": "svgSnippets/svg/ouroborosvg/dist/index.html",
     "source": "https://codepen.io/airnan/pen/YxwLEg",
     "description": "version 4.10.0 of Bodymovin supporting Sander van Dijk & Remco Janssen's Ouroboros 2.",
+    "look": "version 4.10.0 of Bodymovin supporting Sander van Dijk & Remco Janssen's Ouroboros 2.",
+    "tags": [
+      "ouroborosvg"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/ouroborosvg/dist/index.html",
@@ -487,7 +664,11 @@
     "path": "svgSnippets/svg/repeater",
     "open": "svgSnippets/svg/repeater/dist/index.html",
     "source": "https://codepen.io/airnan/pen/BWXLGo",
-    "description": "Repeater",
+    "description": "Repeater. Reuse the mechanism, not the demo chrome.",
+    "look": "Repeater. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "repeater"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/repeater/dist/index.html",
@@ -508,6 +689,10 @@
     "open": "svgSnippets/svg/shapes/dist/index.html",
     "source": "https://codepen.io/airnan/pen/VLvVbM",
     "description": "Animation made with after effects and exported to svg and javascript",
+    "look": "Animation made with after effects and exported to svg and javascript",
+    "tags": [
+      "shapes"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/shapes/dist/index.html",
@@ -528,6 +713,12 @@
     "open": "svgSnippets/svg/shattering-text-animation/dist/index.html",
     "source": "https://codepen.io/ARS/pen/pjypwd",
     "description": "GSAP text animation. SVG path shattering. Slow motion on hover.",
+    "look": "GSAP text animation. SVG path shattering. Slow motion on hover.",
+    "tags": [
+      "shattering",
+      "text",
+      "animation"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/shattering-text-animation/dist/index.html",
@@ -548,6 +739,12 @@
     "open": "svgSnippets/svg/svg-animated-icons/dist/index.html",
     "source": "https://codepen.io/airnan/pen/RazwzX",
     "description": "A series of animated svg icons we did for a contest on Codecanyon.",
+    "look": "A series of animated svg icons we did for a contest on Codecanyon.",
+    "tags": [
+      "svg",
+      "animated",
+      "icons"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/svg-animated-icons/dist/index.html",
@@ -567,7 +764,13 @@
     "path": "svgSnippets/svg/svg-wave-animation",
     "open": "svgSnippets/svg/svg-wave-animation/dist/index.html",
     "source": "https://codepen.io/elwinvdhazel/pen/yOmezz",
-    "description": "SVG wave animation",
+    "description": "SVG wave animation. Reuse the mechanism, not the demo chrome.",
+    "look": "SVG wave animation. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "svg",
+      "wave",
+      "animation"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/svg-wave-animation/dist/index.html",
@@ -586,6 +789,15 @@
     "open": "svgSnippets/svg/text-masking-and-feturbulencenot-for-production/dist/index.html",
     "source": "https://codepen.io/natszafraniec/pen/abZzaRG",
     "description": "An exercise from the SVG workshops",
+    "look": "An exercise from the SVG workshops",
+    "tags": [
+      "text",
+      "masking",
+      "and",
+      "feturbulencenot",
+      "for",
+      "production"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/text-masking-and-feturbulencenot-for-production/dist/index.html",
@@ -604,6 +816,11 @@
     "open": "svgSnippets/svg/to-loop-a-loop/dist/index.html",
     "source": "https://codepen.io/airnan/pen/qdyxjE",
     "description": "2 ae precomps",
+    "look": "2 ae precomps",
+    "tags": [
+      "to",
+      "loop"
+    ],
     "hasDist": true,
     "files": [
       "svgSnippets/svg/to-loop-a-loop/dist/index.html",

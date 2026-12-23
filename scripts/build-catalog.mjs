@@ -35,9 +35,21 @@ function readJson(file, fallback) {
   return JSON.parse(fs.readFileSync(file, "utf8"));
 }
 
+function usefulSnippetLine(line) {
+  if (!line || line.startsWith("#")) return false;
+  if (/^a pen created/i.test(line)) return false;
+  if (/^original url/i.test(line)) return false;
+  if (/^original source/i.test(line)) return false;
+  if (/unsection block study/i.test(line)) return false;
+  if (/tailwind play cdn/i.test(line)) return false;
+  if (/^downloaded from unsection/i.test(line)) return false;
+  return true;
+}
+
 function snippetMeta(dir) {
   const readme = path.join(dir, "README.md");
-  let title = path.basename(dir);
+  const folderName = path.basename(dir);
+  let title = folderName;
   let source = "";
   let description = title;
   if (fs.existsSync(readme)) {
@@ -49,7 +61,7 @@ function snippetMeta(dir) {
     const body = text
       .split(/\r?\n/)
       .map((line) => line.trim())
-      .filter((line) => line && !line.startsWith("#") && !/^a pen created/i.test(line) && !/^original url/i.test(line));
+      .filter(usefulSnippetLine);
     description = (body[0] || title).slice(0, 280);
   }
   const files = walk(dir).map(rel);
@@ -57,17 +69,25 @@ function snippetMeta(dir) {
   const kind = group === "svg" ? "svg" : "ui";
   const folder = rel(dir);
   const hasDist = fs.existsSync(path.join(dir, "dist", "index.html"));
+  const note = notes.assets?.[folder] || notes.assets?.[`${folder}/dist/index.html`];
+  const look = (note || (description === title ? `${title}. Reuse the mechanism, not the demo chrome.` : description))
+    .replace(/[\u2013\u2014]/g, ", ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const tags = [...new Set(folderName.split(/[-_]+/).filter((tag) => tag.length > 1))];
   return {
-    id: `snippet:${group}:${path.basename(dir)}`,
+    id: `snippet:${group}:${folderName}`,
     kind,
-    name: path.basename(dir),
+    name: folderName,
     title,
     path: folder,
     open: hasDist ? `${folder}/dist/index.html` : folder,
     source,
-    description,
+    description: look,
+    look,
+    tags,
     hasDist,
-    files: files.filter((f) => /\.(html|css|js|scss|svg|json|md)$/i.test(f)).slice(0, 24),
+    files: files.filter((f) => /\.(html|css|js|scss|svg|md)$/i.test(f) && !f.includes("/.codepen/")).slice(0, 24),
   };
 }
 
@@ -248,10 +268,11 @@ if (fs.existsSync(videoRoot)) {
 }
 
 const videoAssets = [];
-for (const folder of ["videoEssentials/videoSfx", "videoEssentials/memes", "videoEssentials/fxpacks"]) {
+for (const folder of ["videoEssentials/videoSfx", "videoEssentials/memes", "videoEssentials/fxpacks", "videoDemo", "curationExamples"]) {
   for (const file of walk(path.join(root, folder))) {
     const ext = path.extname(file).toLowerCase();
-    if (![".mp3", ".wav", ".mp4", ".cube", ".png", ".jpg", ".webp", ".ttf"].includes(ext)) continue;
+    if (![".mp3", ".wav", ".mp4", ".cube", ".png", ".jpg", ".jpeg", ".webp", ".ttf"].includes(ext)) continue;
+    if (fs.statSync(file).size > 25 * 1024 * 1024) continue;
     const r = rel(file);
     const meta = mediaMeta(r);
     videoAssets.push({
@@ -327,8 +348,13 @@ const collections = {
   },
   videoEssentials: {
     path: "videoEssentials",
-    count: videoAssets.length,
+    count: videoAssets.filter((asset) => String(asset.path).startsWith("videoEssentials/")).length,
     use: "SFX, LUTs, memes, and FX packs for video work.",
+  },
+  videoDemo: {
+    path: "videoDemo",
+    count: videoAssets.filter((asset) => String(asset.path).startsWith("videoDemo/")).length,
+    use: "Shared demo stills, plates, poses, and approved films under 25 MiB. Scratch is output only.",
   },
 };
 

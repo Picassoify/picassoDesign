@@ -1,0 +1,5590 @@
+{
+  "root": "../curated-archive",
+  "fps": 25,
+  "score": "archive",
+  "assets": {
+    "paint": {
+      "file": "1665-Girl-with-a-Pearl-Earring.jpg",
+      "width": 1000,
+      "mark": [
+        464,
+        466,
+        27
+      ]
+    },
+    "pearl": {
+      "file": "1665-Girl-with-a-Pearl-Earring.jpg",
+      "width": 1000,
+      "mark": [
+        624,
+        643,
+        48
+      ]
+    },
+    "brush": {
+      "file": "Vincent-van-Gogh---Self-Portrait---Google-Art-Project-454045-.jpg",
+      "width": 1000,
+      "mark": [
+        542,
+        477,
+        40
+      ]
+    },
+    "blue": {
+      "file": "Blue-eye.jpg",
+      "width": 1000,
+      "mark": [
+        266,
+        280,
+        214
+      ]
+    },
+    "hazel": {
+      "file": "Eye-iris.jpg",
+      "width": 1000,
+      "mark": [
+        411,
+        332,
+        165
+      ]
+    },
+    "black": {
+      "file": "Human-eye-iris-2.jpg",
+      "width": 1000,
+      "mark": [
+        499,
+        369,
+        207
+      ]
+    },
+    "gold": {
+      "file": "Iris-Macro-Eye-close-up-11622304153-.jpg",
+      "width": 1000,
+      "mark": [
+        394,
+        273,
+        199
+      ]
+    },
+    "slit": {
+      "file": "PPM-cat-iris-iris.JPG",
+      "width": 1000,
+      "mark": [
+        451,
+        403,
+        247
+      ]
+    },
+    "lime": {
+      "file": "Green-cat-eyes-in-macro-Unsplash-cropped-.jpg",
+      "width": 1000,
+      "mark": [
+        561,
+        516,
+        221
+      ]
+    },
+    "amber": {
+      "file": "Amber-cat-eye-close-up.jpg",
+      "width": 1000,
+      "mark": [
+        533,
+        426,
+        208
+      ]
+    },
+    "total": {
+      "file": "April-8-2024-Solar-Eclipse-Totality.jpg",
+      "width": 1000,
+      "mark": [
+        502,
+        481,
+        574
+      ]
+    },
+    "flare": {
+      "file": "Solar-eclipse-1999-4.jpg",
+      "width": 1000,
+      "mark": [
+        497,
+        497,
+        455
+      ]
+    },
+    "corona": {
+      "file": "Total-solar-eclipse.jpg",
+      "width": 1000,
+      "mark": [
+        498,
+        750,
+        304
+      ]
+    },
+    "sun": {
+      "file": "Full-disk-of-the-Sun-eso1703e-comparisona-.jpg",
+      "width": 1000,
+      "mark": [
+        500,
+        500,
+        866
+      ],
+      "mask": "circle"
+    },
+    "fire": {
+      "file": "Sun-Releases-Two-Strong-Flares-on-February-21-and-22-SVS14533---20240221-230634-.jpg",
+      "width": 1000,
+      "mark": [
+        500,
+        500,
+        806
+      ],
+      "mask": "circle"
+    },
+    "earth": {
+      "file": "Blue-Marble-Western-Hemisphere.jpg",
+      "width": 1000,
+      "mark": [
+        500,
+        500,
+        914
+      ],
+      "mask": "circle"
+    },
+    "day": {
+      "file": "North-America-from-low-orbiting-satellite-Suomi-NPP.jpg",
+      "width": 1000,
+      "mark": [
+        500,
+        500,
+        842
+      ]
+    },
+    "jupiter": {
+      "file": "Jupiter.jpg",
+      "width": 1000,
+      "mark": [
+        501,
+        500,
+        931
+      ]
+    },
+    "moon": {
+      "file": "Full-Moon-Luc-Viatour.jpg",
+      "width": 1000,
+      "mark": [
+        498,
+        504,
+        872
+      ],
+      "mask": "circle"
+    },
+    "gibbous": {
+      "file": "2012-10-25-20-41-01-waxing-gibbous-moon.jpg",
+      "width": 1000,
+      "mark": [
+        462,
+        574,
+        924
+      ]
+    },
+    "quarter": {
+      "file": "The-First-Quarter-Moon.png",
+      "width": 1000,
+      "mark": [
+        239,
+        606,
+        777
+      ]
+    },
+    "crescent": {
+      "file": "Waxing-crescent-moon.jpg",
+      "width": 1000,
+      "mark": [
+        501,
+        324,
+        653
+      ]
+    },
+    "compass": {
+      "file": "Compass-rose-detail-from-1748-Bowen-Mariner-s-Compass-and-Armillary-Sphere---Geo.jpg",
+      "width": 1000,
+      "mark": [
+        499,
+        505,
+        963
+      ],
+      "mask": "circle"
+    },
+    "stone": {
+      "file": "Aztec-Sun-Stone-Replica-cropped.jpg",
+      "width": 1000,
+      "mark": [
+        499,
+        482,
+        943
+      ],
+      "mask": "circle"
+    },
+    "dial": {
+      "file": "Czech-2013-Prague-Astronomical-clock-face.jpg",
+      "width": 1000,
+      "mark": [
+        497,
+        396,
+        606
+      ],
+      "mask": "circle"
+    },
+    "time": {
+      "file": "Roman-numerals-on-alarm-clock-Unsplash-.jpg",
+      "width": 1000,
+      "mark": [
+        500,
+        462,
+        377
+      ],
+      "mask": "circle"
+    },
+    "lens": {
+      "file": "The-front-element-of-a-Zeiss-55mm-F1.8-Sony-lens-on-January-5-2023.jpg",
+      "width": 1000,
+      "mark": [
+        513,
+        340,
+        347
+      ],
+      "mask": "circle"
+    },
+    "seed": {
+      "file": "Dandelion-clock.jpg",
+      "width": 1000,
+      "mark": [
+        507,
+        350,
+        470
+      ]
+    },
+    "vault": {
+      "file": "Interior-oculus-of-the-Rome-Pantheon.jpg",
+      "width": 1000,
+      "mark": [
+        505,
+        260,
+        193
+      ]
+    },
+    "glass": {
+      "file": "Round-stained-glass-rose-window-in-Sacred-Heart-Cathedral-1-.jpg",
+      "width": 1000,
+      "mark": [
+        503,
+        550,
+        770
+      ],
+      "mask": "circle"
+    },
+    "dean": {
+      "file": "Lincoln-Cathedral-Deans-eye-window-38137302184-.jpg",
+      "width": 1000,
+      "mark": [
+        500,
+        438,
+        840
+      ],
+      "mask": "circle"
+    },
+    "spokes": {
+      "file": "Angers-Cathedral-South-Rose-Window-of-Christ-with-Zodiac.jpg",
+      "width": 1000,
+      "mark": [
+        506,
+        404,
+        793
+      ],
+      "mask": "circle"
+    },
+    "boxers": {
+      "file": "The-zoopraxiscope-Athletes-Boxing-LOC-13624696275.jpg",
+      "width": 1000,
+      "mark": [
+        499,
+        496,
+        932
+      ],
+      "mask": "circle"
+    },
+    "wheel": {
+      "file": "The-zoopraxiscope-Horse-galloping-LOC-13624980914.jpg",
+      "width": 1000,
+      "mark": [
+        494,
+        499,
+        931
+      ],
+      "mask": "circle"
+    },
+    "print0": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        138,
+        101,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run0": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        138,
+        101,
+        169
+      ],
+      "crop": [
+        34,
+        38,
+        242,
+        161
+      ],
+      "polygon": [
+        [
+          34,
+          38
+        ],
+        [
+          34,
+          140
+        ],
+        [
+          144,
+          141
+        ],
+        [
+          149,
+          160
+        ],
+        [
+          166,
+          160
+        ],
+        [
+          157,
+          140
+        ],
+        [
+          242,
+          140
+        ],
+        [
+          242,
+          38
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light0": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        138,
+        101,
+        169
+      ],
+      "crop": [
+        34,
+        38,
+        242,
+        161
+      ],
+      "polygon": [
+        [
+          34,
+          38
+        ],
+        [
+          34,
+          140
+        ],
+        [
+          144,
+          141
+        ],
+        [
+          149,
+          160
+        ],
+        [
+          166,
+          160
+        ],
+        [
+          157,
+          140
+        ],
+        [
+          242,
+          140
+        ],
+        [
+          242,
+          38
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print1": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        379,
+        100,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run1": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        379,
+        100,
+        169
+      ],
+      "crop": [
+        279,
+        38,
+        480,
+        161
+      ],
+      "polygon": [
+        [
+          279,
+          38
+        ],
+        [
+          279,
+          140
+        ],
+        [
+          346,
+          140
+        ],
+        [
+          352,
+          144
+        ],
+        [
+          384,
+          144
+        ],
+        [
+          404,
+          140
+        ],
+        [
+          480,
+          140
+        ],
+        [
+          480,
+          38
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light1": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        379,
+        100,
+        169
+      ],
+      "crop": [
+        279,
+        38,
+        480,
+        161
+      ],
+      "polygon": [
+        [
+          279,
+          38
+        ],
+        [
+          279,
+          140
+        ],
+        [
+          346,
+          140
+        ],
+        [
+          352,
+          144
+        ],
+        [
+          384,
+          144
+        ],
+        [
+          404,
+          140
+        ],
+        [
+          480,
+          140
+        ],
+        [
+          480,
+          38
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print2": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        623,
+        101,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run2": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        623,
+        101,
+        169
+      ],
+      "crop": [
+        522,
+        38,
+        722,
+        161
+      ],
+      "polygon": [
+        [
+          522,
+          38
+        ],
+        [
+          522,
+          141
+        ],
+        [
+          722,
+          141
+        ],
+        [
+          722,
+          38
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light2": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        623,
+        101,
+        169
+      ],
+      "crop": [
+        522,
+        38,
+        722,
+        161
+      ],
+      "polygon": [
+        [
+          522,
+          38
+        ],
+        [
+          522,
+          141
+        ],
+        [
+          722,
+          141
+        ],
+        [
+          722,
+          38
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print3": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        864,
+        102,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run3": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        864,
+        102,
+        169
+      ],
+      "crop": [
+        754,
+        38,
+        962,
+        161
+      ],
+      "polygon": [
+        [
+          754,
+          38
+        ],
+        [
+          754,
+          141
+        ],
+        [
+          856,
+          141
+        ],
+        [
+          870,
+          160
+        ],
+        [
+          880,
+          160
+        ],
+        [
+          869,
+          141
+        ],
+        [
+          962,
+          141
+        ],
+        [
+          962,
+          38
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light3": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        864,
+        102,
+        169
+      ],
+      "crop": [
+        754,
+        38,
+        962,
+        161
+      ],
+      "polygon": [
+        [
+          754,
+          38
+        ],
+        [
+          754,
+          141
+        ],
+        [
+          856,
+          141
+        ],
+        [
+          870,
+          160
+        ],
+        [
+          880,
+          160
+        ],
+        [
+          869,
+          141
+        ],
+        [
+          962,
+          141
+        ],
+        [
+          962,
+          38
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print4": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        138,
+        260,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run4": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        138,
+        260,
+        169
+      ],
+      "crop": [
+        34,
+        195,
+        242,
+        320
+      ],
+      "polygon": [
+        [
+          34,
+          195
+        ],
+        [
+          34,
+          299
+        ],
+        [
+          94,
+          299
+        ],
+        [
+          104,
+          316
+        ],
+        [
+          118,
+          316
+        ],
+        [
+          104,
+          299
+        ],
+        [
+          242,
+          299
+        ],
+        [
+          242,
+          195
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light4": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        138,
+        260,
+        169
+      ],
+      "crop": [
+        34,
+        195,
+        242,
+        320
+      ],
+      "polygon": [
+        [
+          34,
+          195
+        ],
+        [
+          34,
+          299
+        ],
+        [
+          94,
+          299
+        ],
+        [
+          104,
+          316
+        ],
+        [
+          118,
+          316
+        ],
+        [
+          104,
+          299
+        ],
+        [
+          242,
+          299
+        ],
+        [
+          242,
+          195
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print5": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        379,
+        262,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run5": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        379,
+        262,
+        169
+      ],
+      "crop": [
+        279,
+        195,
+        480,
+        320
+      ],
+      "polygon": [
+        [
+          279,
+          195
+        ],
+        [
+          279,
+          298
+        ],
+        [
+          312,
+          298
+        ],
+        [
+          307,
+          316
+        ],
+        [
+          327,
+          316
+        ],
+        [
+          321,
+          298
+        ],
+        [
+          354,
+          298
+        ],
+        [
+          363,
+          318
+        ],
+        [
+          376,
+          318
+        ],
+        [
+          361,
+          298
+        ],
+        [
+          480,
+          298
+        ],
+        [
+          480,
+          195
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light5": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        379,
+        262,
+        169
+      ],
+      "crop": [
+        279,
+        195,
+        480,
+        320
+      ],
+      "polygon": [
+        [
+          279,
+          195
+        ],
+        [
+          279,
+          298
+        ],
+        [
+          312,
+          298
+        ],
+        [
+          307,
+          316
+        ],
+        [
+          327,
+          316
+        ],
+        [
+          321,
+          298
+        ],
+        [
+          354,
+          298
+        ],
+        [
+          363,
+          318
+        ],
+        [
+          376,
+          318
+        ],
+        [
+          361,
+          298
+        ],
+        [
+          480,
+          298
+        ],
+        [
+          480,
+          195
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print6": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        624,
+        263,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run6": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        624,
+        263,
+        169
+      ],
+      "crop": [
+        522,
+        195,
+        722,
+        320
+      ],
+      "polygon": [
+        [
+          522,
+          195
+        ],
+        [
+          522,
+          299
+        ],
+        [
+          554,
+          304
+        ],
+        [
+          560,
+          299
+        ],
+        [
+          564,
+          299
+        ],
+        [
+          561,
+          319
+        ],
+        [
+          574,
+          319
+        ],
+        [
+          572,
+          299
+        ],
+        [
+          669,
+          299
+        ],
+        [
+          686,
+          319
+        ],
+        [
+          696,
+          319
+        ],
+        [
+          677,
+          299
+        ],
+        [
+          722,
+          299
+        ],
+        [
+          722,
+          195
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light6": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        624,
+        263,
+        169
+      ],
+      "crop": [
+        522,
+        195,
+        722,
+        320
+      ],
+      "polygon": [
+        [
+          522,
+          195
+        ],
+        [
+          522,
+          299
+        ],
+        [
+          554,
+          304
+        ],
+        [
+          560,
+          299
+        ],
+        [
+          564,
+          299
+        ],
+        [
+          561,
+          319
+        ],
+        [
+          574,
+          319
+        ],
+        [
+          572,
+          299
+        ],
+        [
+          669,
+          299
+        ],
+        [
+          686,
+          319
+        ],
+        [
+          696,
+          319
+        ],
+        [
+          677,
+          299
+        ],
+        [
+          722,
+          299
+        ],
+        [
+          722,
+          195
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print7": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        865,
+        262,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run7": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        865,
+        262,
+        169
+      ],
+      "crop": [
+        754,
+        195,
+        962,
+        320
+      ],
+      "polygon": [
+        [
+          754,
+          195
+        ],
+        [
+          754,
+          299
+        ],
+        [
+          774,
+          299
+        ],
+        [
+          762,
+          313
+        ],
+        [
+          785,
+          313
+        ],
+        [
+          791,
+          299
+        ],
+        [
+          889,
+          299
+        ],
+        [
+          893,
+          318
+        ],
+        [
+          908,
+          318
+        ],
+        [
+          898,
+          299
+        ],
+        [
+          962,
+          299
+        ],
+        [
+          962,
+          195
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light7": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        865,
+        262,
+        169
+      ],
+      "crop": [
+        754,
+        195,
+        962,
+        320
+      ],
+      "polygon": [
+        [
+          754,
+          195
+        ],
+        [
+          754,
+          299
+        ],
+        [
+          774,
+          299
+        ],
+        [
+          762,
+          313
+        ],
+        [
+          785,
+          313
+        ],
+        [
+          791,
+          299
+        ],
+        [
+          889,
+          299
+        ],
+        [
+          893,
+          318
+        ],
+        [
+          908,
+          318
+        ],
+        [
+          898,
+          299
+        ],
+        [
+          962,
+          299
+        ],
+        [
+          962,
+          195
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print8": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        138,
+        418,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run8": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        138,
+        418,
+        169
+      ],
+      "crop": [
+        34,
+        351,
+        242,
+        481
+      ],
+      "polygon": [
+        [
+          34,
+          351
+        ],
+        [
+          34,
+          454
+        ],
+        [
+          144,
+          454
+        ],
+        [
+          138,
+          472
+        ],
+        [
+          158,
+          472
+        ],
+        [
+          153,
+          454
+        ],
+        [
+          196,
+          454
+        ],
+        [
+          210,
+          470
+        ],
+        [
+          226,
+          470
+        ],
+        [
+          210,
+          454
+        ],
+        [
+          242,
+          454
+        ],
+        [
+          242,
+          351
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light8": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        138,
+        418,
+        169
+      ],
+      "crop": [
+        34,
+        351,
+        242,
+        481
+      ],
+      "polygon": [
+        [
+          34,
+          351
+        ],
+        [
+          34,
+          454
+        ],
+        [
+          144,
+          454
+        ],
+        [
+          138,
+          472
+        ],
+        [
+          158,
+          472
+        ],
+        [
+          153,
+          454
+        ],
+        [
+          196,
+          454
+        ],
+        [
+          210,
+          470
+        ],
+        [
+          226,
+          470
+        ],
+        [
+          210,
+          454
+        ],
+        [
+          242,
+          454
+        ],
+        [
+          242,
+          351
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print9": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        379,
+        418,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run9": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        379,
+        418,
+        169
+      ],
+      "crop": [
+        279,
+        351,
+        480,
+        481
+      ],
+      "polygon": [
+        [
+          279,
+          351
+        ],
+        [
+          279,
+          457
+        ],
+        [
+          400,
+          457
+        ],
+        [
+          403,
+          476
+        ],
+        [
+          424,
+          476
+        ],
+        [
+          410,
+          457
+        ],
+        [
+          480,
+          457
+        ],
+        [
+          480,
+          351
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light9": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        379,
+        418,
+        169
+      ],
+      "crop": [
+        279,
+        351,
+        480,
+        481
+      ],
+      "polygon": [
+        [
+          279,
+          351
+        ],
+        [
+          279,
+          457
+        ],
+        [
+          400,
+          457
+        ],
+        [
+          403,
+          476
+        ],
+        [
+          424,
+          476
+        ],
+        [
+          410,
+          457
+        ],
+        [
+          480,
+          457
+        ],
+        [
+          480,
+          351
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "print10": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        623,
+        417,
+        169
+      ],
+      "crop": [
+        19,
+        20,
+        979,
+        491
+      ],
+      "tile": true
+    },
+    "run10": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        623,
+        417,
+        169
+      ],
+      "crop": [
+        522,
+        351,
+        722,
+        481
+      ],
+      "polygon": [
+        [
+          522,
+          351
+        ],
+        [
+          522,
+          456
+        ],
+        [
+          605,
+          456
+        ],
+        [
+          596,
+          473
+        ],
+        [
+          614,
+          473
+        ],
+        [
+          618,
+          456
+        ],
+        [
+          722,
+          456
+        ],
+        [
+          722,
+          351
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ]
+    },
+    "light10": {
+      "file": "The-Horse-in-Motion-high-res.jpg",
+      "width": 1000,
+      "mark": [
+        623,
+        417,
+        169
+      ],
+      "crop": [
+        522,
+        351,
+        722,
+        481
+      ],
+      "polygon": [
+        [
+          522,
+          351
+        ],
+        [
+          522,
+          456
+        ],
+        [
+          605,
+          456
+        ],
+        [
+          596,
+          473
+        ],
+        [
+          614,
+          473
+        ],
+        [
+          618,
+          456
+        ],
+        [
+          722,
+          456
+        ],
+        [
+          722,
+          351
+        ]
+      ],
+      "ink": [
+        41,
+        72
+      ],
+      "color": [
+        255,
+        223,
+        146
+      ]
+    },
+    "sea": {
+      "file": "Edgar-Degas---Promenade-beside-the-Sea-c.-1860-.jpg",
+      "width": 1000,
+      "mark": [
+        500,
+        350,
+        1000
+      ]
+    },
+    "turner": {
+      "file": "The-Fighting-Temeraire-JMW-Turner-National-Gallery.jpg",
+      "width": 1000,
+      "mark": [
+        500,
+        382,
+        1000
+      ]
+    },
+    "stars": {
+      "file": "Van-Gogh---Starry-Night---Google-Art-Project.jpg",
+      "width": 1000,
+      "mark": [
+        500,
+        320,
+        1000
+      ]
+    },
+    "monet": {
+      "file": "Claude-Monet-Impression-soleil-levant.jpg",
+      "width": 1000,
+      "mark": [
+        610,
+        240,
+        32
+      ]
+    },
+    "rider": {
+      "file": "The-zoopraxiscope-Horse-galloping-LOC-13624980914.jpg",
+      "width": 1000,
+      "mark": [
+        524,
+        860,
+        165
+      ],
+      "mask": [
+        494,
+        499,
+        931
+      ]
+    }
+  },
+  "shots": [
+    {
+      "frames": 10,
+      "layers": [
+        {
+          "asset": "paint",
+          "to": [
+            0.4875,
+            0.45151515151515154,
+            0.05454545454545454
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 12,
+      "layers": [
+        {
+          "asset": "paint",
+          "to": [
+            0.4875,
+            0.45151515151515154,
+            0.05454545454545454
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.18,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 4,
+      "layers": [
+        {
+          "asset": "brush",
+          "to": [
+            0.5,
+            0.5,
+            0.18,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.24,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "paint",
+          "to": [
+            0.5,
+            0.5,
+            0.24,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 6,
+      "layers": [
+        {
+          "asset": "black",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.58,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.58,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.7,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 4,
+      "layers": [
+        {
+          "asset": "gold",
+          "to": [
+            0.5,
+            0.5,
+            0.7,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.76,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 4,
+      "layers": [
+        {
+          "asset": "blue",
+          "to": [
+            0.5,
+            0.5,
+            0.76,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "slit",
+          "to": [
+            0.5,
+            0.5,
+            0.76,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 3,
+      "layers": [
+        {
+          "asset": "lime",
+          "to": [
+            0.5,
+            0.5,
+            0.76,
+            -14
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 3,
+      "layers": [
+        {
+          "asset": "amber",
+          "to": [
+            0.5,
+            0.5,
+            0.76,
+            -4
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 4,
+      "layers": [
+        {
+          "asset": "slit",
+          "to": [
+            0.5,
+            0.5,
+            0.76,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 4,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.76,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 4,
+      "layers": [
+        {
+          "asset": "total",
+          "to": [
+            0.5,
+            0.5,
+            0.76,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "flare",
+          "to": [
+            0.5,
+            0.5,
+            0.76,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 9,
+      "layers": [
+        {
+          "asset": "corona",
+          "to": [
+            0.5,
+            0.5,
+            0.76,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.83,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 13,
+      "layers": [
+        {
+          "asset": "sun",
+          "to": [
+            0.5,
+            0.5,
+            0.83,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.91,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "fire",
+          "to": [
+            0.5,
+            0.5,
+            0.91,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "stone",
+          "to": [
+            0.5,
+            0.5,
+            0.91,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "compass",
+          "to": [
+            0.5,
+            0.5,
+            0.91,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "glass",
+          "to": [
+            0.5,
+            0.5,
+            0.91,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "dean",
+          "to": [
+            0.5,
+            0.5,
+            0.91,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "dial",
+          "to": [
+            0.5,
+            0.5,
+            0.91,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "time",
+          "to": [
+            0.5,
+            0.5,
+            0.91,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "boxers",
+          "to": [
+            0.5,
+            0.5,
+            0.91,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 18,
+      "layers": [
+        {
+          "asset": "wheel",
+          "to": [
+            0.5,
+            0.5,
+            0.91,
+            -48
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.91,
+            4
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 17,
+      "layers": [
+        {
+          "asset": "rider",
+          "to": [
+            0.5302995958549934,
+            0.8499521100082066,
+            0.16127819548872183,
+            4
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.94,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print0",
+          "to": [
+            0.5,
+            0.5,
+            0.94,
+            0
+          ]
+        }
+      ],
+      "click": 0.16
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print1",
+          "to": [
+            0.5,
+            0.5,
+            0.8939999999999999,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print2",
+          "to": [
+            0.5,
+            0.5,
+            0.848,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print3",
+          "to": [
+            0.5,
+            0.5,
+            0.8019999999999999,
+            0
+          ]
+        }
+      ],
+      "click": 0.16
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print4",
+          "to": [
+            0.5,
+            0.5,
+            0.756,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print5",
+          "to": [
+            0.5,
+            0.5,
+            0.71,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print6",
+          "to": [
+            0.5,
+            0.5,
+            0.6639999999999999,
+            0
+          ]
+        }
+      ],
+      "click": 0.16
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print7",
+          "to": [
+            0.5,
+            0.5,
+            0.6179999999999999,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print8",
+          "to": [
+            0.5,
+            0.5,
+            0.572,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print9",
+          "to": [
+            0.5,
+            0.5,
+            0.526,
+            0
+          ]
+        }
+      ],
+      "click": 0.16
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print10",
+          "to": [
+            0.5,
+            0.5,
+            0.48,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print0",
+          "to": [
+            0.5,
+            0.5,
+            0.48,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print1",
+          "to": [
+            0.5,
+            0.5,
+            0.526,
+            0
+          ]
+        }
+      ],
+      "click": 0.16
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print2",
+          "to": [
+            0.5,
+            0.5,
+            0.572,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print3",
+          "to": [
+            0.5,
+            0.5,
+            0.618,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print4",
+          "to": [
+            0.5,
+            0.5,
+            0.6639999999999999,
+            0
+          ]
+        }
+      ],
+      "click": 0.16
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print5",
+          "to": [
+            0.5,
+            0.5,
+            0.71,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print6",
+          "to": [
+            0.5,
+            0.5,
+            0.756,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print7",
+          "to": [
+            0.5,
+            0.5,
+            0.802,
+            0
+          ]
+        }
+      ],
+      "click": 0.16
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print8",
+          "to": [
+            0.5,
+            0.5,
+            0.848,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print9",
+          "to": [
+            0.5,
+            0.5,
+            0.8939999999999999,
+            0
+          ]
+        }
+      ],
+      "click": 0.035
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "print10",
+          "to": [
+            0.5,
+            0.5,
+            0.94,
+            0
+          ]
+        }
+      ],
+      "click": 0.16
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.55,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run0",
+          "to": [
+            0.5,
+            0.53,
+            0.94
+          ]
+        }
+      ],
+      "click": 0.23
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.54,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run1",
+          "to": [
+            0.5,
+            0.53,
+            0.9059999999999999
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.53,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run2",
+          "to": [
+            0.5,
+            0.53,
+            0.8719999999999999
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.52,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run3",
+          "to": [
+            0.5,
+            0.53,
+            0.838
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.51,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run4",
+          "to": [
+            0.5,
+            0.53,
+            0.8039999999999999
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.5,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run5",
+          "to": [
+            0.5,
+            0.53,
+            0.7699999999999999
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.49000000000000005,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run6",
+          "to": [
+            0.5,
+            0.53,
+            0.736
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.48000000000000004,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run7",
+          "to": [
+            0.5,
+            0.53,
+            0.702
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.47000000000000003,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run8",
+          "to": [
+            0.5,
+            0.53,
+            0.6679999999999999
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.46,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run9",
+          "to": [
+            0.5,
+            0.53,
+            0.6339999999999999
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "sea",
+          "to": [
+            0.45000000000000007,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run10",
+          "to": [
+            0.5,
+            0.53,
+            0.5999999999999999
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.55,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run0",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0.23
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.54,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run1",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.53,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run2",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.52,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run3",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.51,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run4",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.5,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run5",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.49000000000000005,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run6",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.48000000000000004,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run7",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.47000000000000003,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run8",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.46,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run9",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "turner",
+          "to": [
+            0.45000000000000007,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "run10",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.55,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light0",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0.23
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.5452380952380953,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light1",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.5404761904761906,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light2",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.5357142857142858,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light3",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.530952380952381,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light4",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.5261904761904762,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light5",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.5214285714285715,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light6",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.5166666666666667,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light7",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.511904761904762,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light8",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.5071428571428572,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light9",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.5023809523809524,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light10",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.4976190476190476,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light0",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0.23
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.4928571428571429,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light1",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.48809523809523814,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light2",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.4833333333333334,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light3",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.4785714285714286,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light4",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.47380952380952385,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light5",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.4690476190476191,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light6",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.4642857142857143,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light7",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.45952380952380956,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light8",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.4547619047619048,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light9",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "stars",
+          "to": [
+            0.45000000000000007,
+            0.5,
+            2.05
+          ]
+        },
+        {
+          "asset": "light10",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run0",
+          "to": [
+            0.5,
+            0.53,
+            0.6
+          ]
+        }
+      ],
+      "click": 0.23
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run1",
+          "to": [
+            0.5,
+            0.53,
+            0.584
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run2",
+          "to": [
+            0.5,
+            0.53,
+            0.568
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run3",
+          "to": [
+            0.5,
+            0.53,
+            0.5519999999999999
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run4",
+          "to": [
+            0.5,
+            0.53,
+            0.536
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run5",
+          "to": [
+            0.5,
+            0.53,
+            0.52
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run6",
+          "to": [
+            0.5,
+            0.53,
+            0.504
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run7",
+          "to": [
+            0.5,
+            0.53,
+            0.488
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run8",
+          "to": [
+            0.5,
+            0.53,
+            0.472
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run9",
+          "to": [
+            0.5,
+            0.53,
+            0.45599999999999996
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run10",
+          "to": [
+            0.5,
+            0.53,
+            0.43999999999999995
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run0",
+          "to": [
+            0.5050413223140496,
+            0.53,
+            0.424
+          ]
+        }
+      ],
+      "click": 0.23
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run1",
+          "to": [
+            0.5201652892561983,
+            0.53,
+            0.408
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run2",
+          "to": [
+            0.5453719008264463,
+            0.53,
+            0.39199999999999996
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run3",
+          "to": [
+            0.5806611570247934,
+            0.53,
+            0.376
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run4",
+          "to": [
+            0.6260330578512396,
+            0.53,
+            0.36
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run5",
+          "to": [
+            0.6814876033057851,
+            0.53,
+            0.344
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run6",
+          "to": [
+            0.7470247933884298,
+            0.53,
+            0.32799999999999996
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run7",
+          "to": [
+            0.8226446280991735,
+            0.53,
+            0.31199999999999994
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run8",
+          "to": [
+            0.9083471074380165,
+            0.53,
+            0.296
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run9",
+          "to": [
+            1.0041322314049586,
+            0.53,
+            0.27999999999999997
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ]
+        },
+        {
+          "asset": "run10",
+          "to": [
+            1.1099999999999999,
+            0.53,
+            0.26399999999999996
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 14,
+      "layers": [
+        {
+          "asset": "monet",
+          "to": [
+            0.61,
+            0.26,
+            0.061
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.32,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 10,
+      "layers": [
+        {
+          "asset": "fire",
+          "to": [
+            0.5,
+            0.5,
+            0.32,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.68,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 6,
+      "layers": [
+        {
+          "asset": "sun",
+          "to": [
+            0.5,
+            0.5,
+            0.68,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 6,
+      "layers": [
+        {
+          "asset": "jupiter",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 6,
+      "layers": [
+        {
+          "asset": "day",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 7,
+      "layers": [
+        {
+          "asset": "earth",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "gibbous",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "quarter",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "crescent",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "quarter",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "gibbous",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 12,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.77,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.48,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 8,
+      "layers": [
+        {
+          "asset": "vault",
+          "to": [
+            0.5,
+            0.5,
+            0.48,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "vault",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "vault",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        },
+        {
+          "asset": "lens",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "vault",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        },
+        {
+          "asset": "time",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "vault",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        },
+        {
+          "asset": "compass",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "vault",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        },
+        {
+          "asset": "spokes",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "vault",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        },
+        {
+          "asset": "glass",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 20,
+      "layers": [
+        {
+          "asset": "vault",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ],
+          "ease": true
+        },
+        {
+          "asset": "glass",
+          "to": [
+            0.5,
+            0.5,
+            0.41,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "dean",
+          "to": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "spokes",
+          "to": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "compass",
+          "to": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "seed",
+          "to": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "sun",
+          "to": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "stone",
+          "to": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "dial",
+          "to": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "time",
+          "to": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 10,
+      "layers": [
+        {
+          "asset": "lens",
+          "to": [
+            0.5,
+            0.5,
+            0.97,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.7,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 6,
+      "layers": [
+        {
+          "asset": "flare",
+          "to": [
+            0.5,
+            0.5,
+            0.7,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 6,
+      "layers": [
+        {
+          "asset": "gold",
+          "to": [
+            0.5,
+            0.5,
+            0.7,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 6,
+      "layers": [
+        {
+          "asset": "blue",
+          "to": [
+            0.5,
+            0.5,
+            0.74,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 7,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.74,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        },
+        {
+          "asset": "earth",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        },
+        {
+          "asset": "sun",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        },
+        {
+          "asset": "glass",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        },
+        {
+          "asset": "compass",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 5,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        },
+        {
+          "asset": "wheel",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.64,
+            0
+          ]
+        },
+        {
+          "asset": "run0",
+          "to": [
+            0.5,
+            0.5,
+            0.4864
+          ]
+        }
+      ],
+      "click": 0.2
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.628,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.628,
+            0
+          ]
+        },
+        {
+          "asset": "run1",
+          "to": [
+            0.5,
+            0.5,
+            0.47728
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.616,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.616,
+            0
+          ]
+        },
+        {
+          "asset": "run2",
+          "to": [
+            0.5,
+            0.5,
+            0.46816
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.604,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.604,
+            0
+          ]
+        },
+        {
+          "asset": "run3",
+          "to": [
+            0.5,
+            0.5,
+            0.45904
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.592,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.592,
+            0
+          ]
+        },
+        {
+          "asset": "run4",
+          "to": [
+            0.5,
+            0.5,
+            0.44992
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.5800000000000001,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.5800000000000001,
+            0
+          ]
+        },
+        {
+          "asset": "run5",
+          "to": [
+            0.5,
+            0.5,
+            0.4408000000000001
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.5680000000000001,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.5680000000000001,
+            0
+          ]
+        },
+        {
+          "asset": "run6",
+          "to": [
+            0.5,
+            0.5,
+            0.43168000000000006
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.556,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.556,
+            0
+          ]
+        },
+        {
+          "asset": "run7",
+          "to": [
+            0.5,
+            0.5,
+            0.42256000000000005
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.544,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.544,
+            0
+          ]
+        },
+        {
+          "asset": "run8",
+          "to": [
+            0.5,
+            0.5,
+            0.41344000000000003
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.532,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.532,
+            0
+          ]
+        },
+        {
+          "asset": "run9",
+          "to": [
+            0.5,
+            0.5,
+            0.40432
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "hazel",
+          "to": [
+            0.5,
+            0.5,
+            0.52,
+            0
+          ]
+        },
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.52,
+            0
+          ]
+        },
+        {
+          "asset": "run10",
+          "to": [
+            0.5,
+            0.5,
+            0.3952
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.508,
+            0
+          ]
+        },
+        {
+          "asset": "run0",
+          "to": [
+            0.5,
+            0.5,
+            0.38608000000000003
+          ]
+        }
+      ],
+      "click": 0.2
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.496,
+            0
+          ]
+        },
+        {
+          "asset": "run1",
+          "to": [
+            0.5,
+            0.5,
+            0.37696
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.484,
+            0
+          ]
+        },
+        {
+          "asset": "run2",
+          "to": [
+            0.5,
+            0.5,
+            0.36784
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.472,
+            0
+          ]
+        },
+        {
+          "asset": "run3",
+          "to": [
+            0.5,
+            0.5,
+            0.35872
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.46,
+            0
+          ]
+        },
+        {
+          "asset": "run4",
+          "to": [
+            0.5,
+            0.5,
+            0.3496
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.448,
+            0
+          ]
+        },
+        {
+          "asset": "run5",
+          "to": [
+            0.5,
+            0.5,
+            0.34048
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.436,
+            0
+          ]
+        },
+        {
+          "asset": "run6",
+          "to": [
+            0.5,
+            0.5,
+            0.33136
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.42400000000000004,
+            0
+          ]
+        },
+        {
+          "asset": "run7",
+          "to": [
+            0.5,
+            0.5,
+            0.32224
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.41200000000000003,
+            0
+          ]
+        },
+        {
+          "asset": "run8",
+          "to": [
+            0.5,
+            0.5,
+            0.31312
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.4,
+            0
+          ]
+        },
+        {
+          "asset": "run9",
+          "to": [
+            0.5,
+            0.5,
+            0.30400000000000005
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 2,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.388,
+            0
+          ]
+        },
+        {
+          "asset": "run10",
+          "to": [
+            0.5,
+            0.5,
+            0.29488000000000003
+          ]
+        }
+      ],
+      "click": 0
+    },
+    {
+      "frames": 12,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.388,
+            0
+          ],
+          "end": [
+            0.5,
+            0.5,
+            0.22,
+            0
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 6,
+      "layers": [
+        {
+          "asset": "crescent",
+          "to": [
+            0.5,
+            0.5,
+            0.22,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 6,
+      "layers": [
+        {
+          "asset": "moon",
+          "to": [
+            0.5,
+            0.5,
+            0.22,
+            0
+          ]
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 23,
+      "layers": [
+        {
+          "asset": "pearl",
+          "to": [
+            0.5,
+            0.5,
+            0.22,
+            0
+          ],
+          "end": [
+            0.6693181818181818,
+            0.8090909090909091,
+            0.09696969696969697
+          ],
+          "ease": true
+        }
+      ],
+      "click": 0.22
+    },
+    {
+      "frames": 9,
+      "layers": [
+        {
+          "asset": "pearl",
+          "to": [
+            0.6693181818181818,
+            0.8090909090909091,
+            0.09696969696969697
+          ]
+        }
+      ],
+      "click": 0
+    }
+  ]
+}

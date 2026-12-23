@@ -139,28 +139,6 @@
     ]
   },
   {
-    "id": "motto-player",
-    "file": "motto-player.mp4",
-    "source": "local library",
-    "duration": 15,
-    "width": 1920,
-    "height": 1080,
-    "fps": "30/1",
-    "sheet": "videoInspiration/refs/motto-player/sheet.jpg",
-    "frames": "videoInspiration/refs/motto-player/frames",
-    "notes": "videoInspiration/refs/motto-player/notes.md",
-    "kind": "player",
-    "title": "Motto player capture",
-    "summary": "Dark player UI with a square artwork and transport controls. Useful as a media-player reference, not as a launch film.",
-    "steal": [
-      "Artwork stays the subject",
-      "Controls stay quiet"
-    ],
-    "reject": [
-      "Using this dark player chrome as the default Picasso look"
-    ]
-  },
-  {
     "id": "muse-launch",
     "file": "muse-launch.mp4",
     "source": "local library",

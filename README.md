@@ -30,6 +30,8 @@ Taste, Curation, Essentials, and Video should read shared assets from here inste
 | `specs/` | Platform sizes and formats |
 | `videoInspiration/` | Reference films plus sheets, frames, and notes |
 | `videoEssentials/` | SFX, FX, LUTs, iOS components, memes |
+| `videoDemo/` | Shared demo stills, plates, poses, and approved films |
+| `curationExamples/` | Public OG preview cards |
 | `catalog/` | Machine-readable indexes |
 | `scripts/design.mjs` | Search and retrieve |
 

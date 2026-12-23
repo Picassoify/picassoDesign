@@ -2,7 +2,7 @@
 
 Each folder is a CodePen-style study: `dist/`, `src/`, `README.md`, `LICENSE.txt`.
 
-Read the snippet, extract the mechanism, rebuild it with project tokens and Taste rules.
+Search with `--kind ui`. Read every path in `sources`. Extract the mechanism, rebuild it with project tokens and Taste rules.
 
 Do not copy glow, glitter, rainbow, custom page scrollbars, or colored outline controls.
 

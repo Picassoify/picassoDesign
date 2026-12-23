@@ -154,48 +154,6 @@
     ]
   },
   {
-    "id": "inspiration:inspiration-ip-cute-lotl-logo",
-    "kind": "inspiration",
-    "path": "inspiration/ip/cute/lotl-logo.png",
-    "category": "ip",
-    "group": "ip/cute",
-    "name": "lotl-logo.png",
-    "description": "lotl logo. Icon mark craft references. Do not copy the marks.",
-    "open": "inspiration/ip/cute/lotl-logo.png",
-    "tags": [
-      "ip",
-      "cute"
-    ]
-  },
-  {
-    "id": "inspiration:inspiration-ip-cute-motto-b2",
-    "kind": "inspiration",
-    "path": "inspiration/ip/cute/motto-b2.jpg",
-    "category": "ip",
-    "group": "ip/cute",
-    "name": "motto-b2.jpg",
-    "description": "motto b2. Icon mark craft references. Do not copy the marks.",
-    "open": "inspiration/ip/cute/motto-b2.jpg",
-    "tags": [
-      "ip",
-      "cute"
-    ]
-  },
-  {
-    "id": "inspiration:inspiration-ip-cute-motto-ip",
-    "kind": "inspiration",
-    "path": "inspiration/ip/cute/motto-ip.png",
-    "category": "ip",
-    "group": "ip/cute",
-    "name": "motto-ip.png",
-    "description": "motto ip. Icon mark craft references. Do not copy the marks.",
-    "open": "inspiration/ip/cute/motto-ip.png",
-    "tags": [
-      "ip",
-      "cute"
-    ]
-  },
-  {
     "id": "inspiration:inspiration-ip-simple-images-1",
     "kind": "inspiration",
     "path": "inspiration/ip/simple/images (1).png",
@@ -204,20 +162,6 @@
     "name": "images (1).png",
     "description": "images (1). Icon mark craft references. Do not copy the marks.",
     "open": "inspiration/ip/simple/images (1).png",
-    "tags": [
-      "ip",
-      "simple"
-    ]
-  },
-  {
-    "id": "inspiration:inspiration-ip-simple-starface-logo",
-    "kind": "inspiration",
-    "path": "inspiration/ip/simple/starface-logo.png",
-    "category": "ip",
-    "group": "ip/simple",
-    "name": "starface-logo.png",
-    "description": "starface logo. Icon mark craft references. Do not copy the marks.",
-    "open": "inspiration/ip/simple/starface-logo.png",
     "tags": [
       "ip",
       "simple"
@@ -743,7 +687,7 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/blocks",
     "name": "hp-sell-car.webp",
-    "description": "hp sell car. Corporate and marketplace UI references.",
+    "description": "Cars.com sell-car block: short claim, one action, vehicle photo. A section study, not a full hero.",
     "open": "inspiration/ui/corporate/cars.com/blocks/hp-sell-car.webp",
     "tags": [
       "ui",
@@ -823,7 +767,7 @@
     "category": "ui",
     "group": "ui/corporate/cars.com/ui",
     "name": "02.png",
-    "description": "02. Corporate and marketplace UI references.",
+    "description": "Cars.com listing page: filter rail, result count, vehicle cards. Steal the browse rhythm. Do not copy the brand.",
     "open": "inspiration/ui/corporate/cars.com/ui/02.png",
     "tags": [
       "ui",
@@ -3524,32 +3468,6 @@
     "name": "google-wordmark.webp",
     "description": "google wordmark. Wordmark craft references. Do not copy the marks.",
     "open": "inspiration/wordmark/google-wordmark.webp",
-    "tags": [
-      "wordmark"
-    ]
-  },
-  {
-    "id": "inspiration:inspiration-wordmark-instatools-dark-wordmark",
-    "kind": "inspiration",
-    "path": "inspiration/wordmark/instatools-dark-wordmark.png",
-    "category": "wordmark",
-    "group": "wordmark",
-    "name": "instatools-dark-wordmark.png",
-    "description": "instatools dark wordmark. Wordmark craft references. Do not copy the marks.",
-    "open": "inspiration/wordmark/instatools-dark-wordmark.png",
-    "tags": [
-      "wordmark"
-    ]
-  },
-  {
-    "id": "inspiration:inspiration-wordmark-instatools-wordmark",
-    "kind": "inspiration",
-    "path": "inspiration/wordmark/instatools-wordmark.png",
-    "category": "wordmark",
-    "group": "wordmark",
-    "name": "instatools-wordmark.png",
-    "description": "instatools wordmark. Wordmark craft references. Do not copy the marks.",
-    "open": "inspiration/wordmark/instatools-wordmark.png",
     "tags": [
       "wordmark"
     ]

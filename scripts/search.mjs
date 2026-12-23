@@ -36,6 +36,9 @@ const SYNONYMS = {
   accordion: ["faq", "disclosure"],
   palette: ["color", "cycle", "hue"],
   hover: ["pointer", "label"],
+  car: ["cars", "vehicle", "automotive"],
+  cars: ["car", "vehicle", "automotive"],
+  vehicle: ["car", "cars", "automotive"],
 };
 
 export function tokens(query) {
@@ -43,6 +46,12 @@ export function tokens(query) {
     .toLowerCase()
     .split(/[^a-z0-9+]+/)
     .filter(Boolean);
+}
+
+export function hasTerm(text, term) {
+  if (!text || !term) return false;
+  const escaped = String(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`(?:^|[^a-z0-9+])${escaped}(?:[^a-z0-9+]|$)`, "i").test(String(text));
 }
 
 export function expandTerms(terms) {
@@ -75,6 +84,7 @@ export function haystack(asset, groupOf) {
     asset.group,
     asset.family,
     asset.description,
+    asset.look,
     asset.set,
     asset.source,
     ...(asset.tags || []),
@@ -95,24 +105,24 @@ export function score(asset, terms, groupOf) {
   let hits = 0;
   for (const { term, weight } of expandTerms(terms)) {
     let hit = false;
-    if (text.includes(term)) {
+    if (hasTerm(text, term)) {
       s += 2 * weight;
       hit = true;
     }
     if (name === term || name.startsWith(`${term}.`) || name.startsWith(`${term}-`) || name.startsWith(`${term}_`)) {
       s += 8 * weight;
-    } else if (name.includes(term)) {
+    } else if (hasTerm(name, term)) {
       s += 3 * weight;
     }
-    if (description.includes(term)) s += 4 * weight;
-    if (pathText.includes(term)) s += 2 * weight;
-    if (tags.includes(term) || tags.some((tag) => tag.includes(term))) s += 2 * weight;
+    if (hasTerm(description, term)) s += 4 * weight;
+    if (hasTerm(pathText, term)) s += 2 * weight;
+    if (tags.includes(term) || tags.some((tag) => hasTerm(tag, term))) s += 2 * weight;
     if (hit) hits += weight;
   }
-  if (hits >= Math.min(terms.length, 1) && terms.every((term) => text.includes(term) || (SYNONYMS[term] || []).some((alias) => text.includes(alias)))) {
+  if (hits >= Math.min(terms.length, 1) && terms.every((term) => hasTerm(text, term) || (SYNONYMS[term] || []).some((alias) => hasTerm(text, alias)))) {
     s += 6;
   }
-  const originalHits = terms.filter((term) => text.includes(term) || name.includes(term) || pathText.includes(term)).length;
+  const originalHits = terms.filter((term) => hasTerm(text, term) || hasTerm(name, term) || hasTerm(pathText, term)).length;
   if (terms.length) s += 8 * (originalHits / terms.length);
   if (terms.includes("hero")) {
     const label = `${name} ${pathText}`;
@@ -120,6 +130,9 @@ export function score(asset, terms, groupOf) {
   }
   if (terms.some((term) => ["hero", "menu", "footer", "page"].includes(term)) && /\/assets\//.test(pathText)) {
     s -= 10;
+  }
+  if (!terms.some((term) => ["logo", "mark", "favicon", "icon", "wordmark"].includes(term)) && /(logo|favicon|\/assets\/)/.test(pathText)) {
+    s -= 18;
   }
   if (terms.includes("saas") && pathText.includes("/saas/")) s += 6;
   if (terms.includes("saas") && !pathText.includes("/saas/") && !pathText.includes("sass")) s -= 10;
@@ -156,7 +169,36 @@ export function diversify(ranked, limit) {
   return picked.sort((a, b) => b.score - a.score || String(a.asset.name || "").localeCompare(String(b.asset.name || "")));
 }
 
-export function rank(assets, query, groupOf, limit) {
+export function diversifyKinds(ranked, limit, groupOf) {
+  const buckets = new Map();
+  for (const row of ranked) {
+    const kind = groupOf(row.asset);
+    if (!buckets.has(kind)) buckets.set(kind, []);
+    buckets.get(kind).push(row);
+  }
+  if (buckets.size <= 1) return diversify(ranked, limit);
+  const picked = [];
+  const seen = new Set();
+  while (picked.length < limit) {
+    let added = false;
+    for (const list of buckets.values()) {
+      while (list.length) {
+        const row = list.shift();
+        const key = familyKey(row.asset);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        picked.push(row);
+        added = true;
+        break;
+      }
+      if (picked.length >= limit) break;
+    }
+    if (!added) break;
+  }
+  return picked.sort((a, b) => b.score - a.score || String(a.asset.name || "").localeCompare(String(b.asset.name || "")));
+}
+
+export function rank(assets, query, groupOf, limit, mixKinds = false) {
   const terms = tokens(query);
   let ranked = assets
     .map((asset) => ({ asset, score: score(asset, terms, groupOf) }))
@@ -172,5 +214,5 @@ export function rank(assets, query, groupOf, limit) {
     });
     if (focused.length) ranked = focused;
   }
-  return diversify(ranked, limit);
+  return mixKinds ? diversifyKinds(ranked, limit, groupOf) : diversify(ranked, limit);
 }

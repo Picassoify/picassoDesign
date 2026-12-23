@@ -1,0 +1,153 @@
+{
+  "fps": 60,
+  "canvas": [
+    1280,
+    720
+  ],
+  "assets": {
+    "step1": {
+      "file": "frames/gallop-v8/pose-001.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step2": {
+      "file": "frames/gallop-v8/pose-002.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step3": {
+      "file": "frames/gallop-v8/pose-003.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step4": {
+      "file": "frames/gallop-v8/pose-004.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step5": {
+      "file": "frames/gallop-v8/pose-005.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step6": {
+      "file": "frames/gallop-v8/pose-006.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step7": {
+      "file": "frames/gallop-v8/pose-007.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step8": {
+      "file": "frames/gallop-v8/pose-008.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step9": {
+      "file": "frames/gallop-v8/pose-009.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step10": {
+      "file": "frames/gallop-v8/pose-010.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    },
+    "step11": {
+      "file": "frames/gallop-v8/pose-011.png",
+      "mark": [
+        210,
+        160,
+        320
+      ]
+    }
+  },
+  "sequences": {
+    "stride": {
+      "poses": [
+        "step1",
+        "step2",
+        "step3",
+        "step4",
+        "step5",
+        "step6",
+        "step7",
+        "step8",
+        "step9",
+        "step10",
+        "step11"
+      ],
+      "hold": 5,
+      "canvas": [
+        420,
+        320
+      ],
+      "to": [
+        0.5,
+        0.5,
+        1
+      ]
+    }
+  },
+  "shots": [
+    {
+      "frames": 110,
+      "background": [
+        245,
+        241,
+        228
+      ],
+      "layers": [
+        {
+          "sequence": "stride",
+          "clock": "timeline",
+          "level": "track",
+          "constantSpan": "track",
+          "to": [
+            0.18,
+            0.5,
+            0.52
+          ],
+          "end": [
+            1.18,
+            0.5,
+            0.52
+          ],
+          "ease": false
+        }
+      ]
+    }
+  ]
+}

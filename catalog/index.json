@@ -1,7 +1,7 @@
 {
   "name": "picassoDesign",
   "version": "1.0.0",
-  "generatedAt": "2026-12-22T03:24:52.888Z",
+  "generatedAt": "2026-12-23T17:46:20.147Z",
   "resolve": [
     "PICASSO_DESIGN environment variable",
     "sibling folder named picassoDesign",
@@ -13,7 +13,7 @@
   "collections": {
     "inspiration": {
       "path": "inspiration",
-      "count": 249,
+      "count": 243,
       "use": "Visual references. Study structure, do not copy the skin."
     },
     "uiSnippets": {
@@ -43,7 +43,7 @@
     },
     "knowledge": {
       "path": "knowledge",
-      "count": 20,
+      "count": 21,
       "use": "Read the markdown notes first, then open the image if needed."
     },
     "specs": {
@@ -53,13 +53,18 @@
     },
     "videoInspiration": {
       "path": "videoInspiration/refs",
-      "count": 10,
+      "count": 9,
       "use": "Read notes.md and sheet.jpg. Do not try to watch the MP4."
     },
     "videoEssentials": {
       "path": "videoEssentials",
-      "count": 204,
+      "count": 202,
       "use": "SFX, LUTs, memes, and FX packs for video work."
+    },
+    "videoDemo": {
+      "path": "videoDemo",
+      "count": 134,
+      "use": "Shared demo stills, plates, poses, and approved films under 25 MiB. Scratch is output only."
     }
   }
 }

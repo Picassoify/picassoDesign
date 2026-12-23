@@ -108,10 +108,21 @@ function parseArgs(argv) {
   return args;
 }
 
+function isSnippet(asset) {
+  return asset.kind === "snippet" || asset.kind === "ui" || asset.kind === "svg" || asset.hasDist;
+}
+
+function snippetSources(asset) {
+  const files = (asset.files || []).filter((file) => /\/(src|dist)\/[^/]+\.(js|ts|css|scss|html|svg|jsx|tsx)$/i.test(file));
+  const dist = files.filter((file) => /\/dist\//i.test(file));
+  const src = files.filter((file) => /\/src\//i.test(file));
+  return [...dist, ...src].slice(0, 8);
+}
+
 function openRel(asset) {
   if (asset.open) return asset.open;
   if (asset.notes) return asset.path;
-  if ((asset.kind === "snippet" || asset.kind === "ui" || asset.kind === "svg" || asset.hasDist) && !/\.[a-z0-9]+$/i.test(asset.path || "")) {
+  if (isSnippet(asset) && !/\.[a-z0-9]+$/i.test(asset.path || "")) {
     return `${asset.path}/dist/index.html`;
   }
   return asset.path;
@@ -119,6 +130,7 @@ function openRel(asset) {
 
 function resultRow(root, asset, s) {
   const open = openRel(asset);
+  const look = asset.look || asset.description || asset.title || "";
   const row = {
     score: s,
     id: asset.id,
@@ -128,15 +140,13 @@ function resultRow(root, asset, s) {
     open: path.join(root, open),
     name: asset.name || asset.family || asset.title,
     description: asset.description || asset.title || "",
-    look: asset.description || asset.title || "",
+    look,
     source: asset.source || undefined,
   };
   if (asset.notes) row.notes = path.join(root, asset.notes);
-  if (asset.kind === "snippet") {
-    row.sources = (asset.files || [])
-      .filter((file) => /\/(src|dist)\/[^/]+\.(js|ts|css|scss|html|svg|jsx|tsx)$/i.test(file))
-      .slice(0, 6)
-      .map((file) => path.join(root, file));
+  if (isSnippet(asset)) {
+    row.sources = snippetSources(asset).map((file) => path.join(root, file));
+    row.reuse = "Read sources. Extract the mechanism. Rebuild with this project's copy, type, and color. Do not paste demo chrome.";
   }
   return row;
 }
@@ -201,6 +211,14 @@ function doctor(root) {
   }
   const missing = assets.filter((asset) => !fs.existsSync(path.join(root, asset.path))).slice(0, 8);
   if (missing.length) issues.push(`missing files: ${missing.map((a) => a.path).join(", ")}`);
+  const brokenSnippets = assets
+    .filter((asset) => (asset.kind === "ui" || asset.kind === "svg") && asset.open && !fs.existsSync(path.join(root, asset.open)))
+    .slice(0, 8);
+  if (brokenSnippets.length) issues.push(`snippet open missing: ${brokenSnippets.map((a) => a.open).join(", ")}`);
+  const silentSources = assets.filter((asset) => asset.kind === "ui" || asset.kind === "svg").filter((asset) => snippetSources(asset).length === 0);
+  if (silentSources.length) issues.push(`snippets missing reusable sources: ${silentSources.slice(0, 6).map((a) => a.name).join(", ")}`);
+  const personal = assets.filter((asset) => /instatools|motto-|starface|lotl-logo|motto-player/i.test(`${asset.path} ${asset.name}`));
+  if (personal.length) issues.push(`personal project files still cataloged: ${personal.map((a) => a.path).join(", ")}`);
   const fonts = loadJson(path.join(root, "catalog", "fonts.json"), "catalog/fonts.json missing");
   for (const font of fonts) {
     for (const file of font.files || []) {
@@ -219,6 +237,7 @@ function doctor(root) {
     "fonts/manrope/Manrope[wght].ttf",
     "videoInspiration/refs",
     "videoEssentials/videoSfx",
+    "videoDemo/curated-archive",
   ];
   for (const rel of required) {
     if (!fs.existsSync(path.join(root, rel))) issues.push(`missing ${rel}`);
@@ -285,9 +304,35 @@ try {
       loadAssets(root).filter((asset) => matchesKind(asset, args.kind)),
       query,
       groupOf,
-      args.limit
+      args.limit,
+      !args.kind
     ).map(({ asset, score: s }) => resultRow(root, asset, s));
     print({ query, kind: args.kind, terms: tokens(query), count: ranked.length, results: ranked });
+  } else if (cmd === "reuse") {
+    const key = args._.slice(1).join(" ").trim();
+    if (!key) fail("usage: node scripts/design.mjs reuse <id-or-path>");
+    const assets = loadAssets(root);
+    const normalized = key.replace(/\\/g, "/");
+    const hit =
+      assets.find((a) => a.id === key) ||
+      assets.find((a) => a.path === normalized) ||
+      assets.find((a) => a.name === key);
+    if (!hit) fail(`no asset matched: ${key}`);
+    if (!isSnippet(hit)) fail(`reuse is for ui and svg snippets: ${key}`);
+    const sources = snippetSources(hit).map((file) => {
+      const abs = path.join(root, file);
+      const text = fs.existsSync(abs) ? fs.readFileSync(abs, "utf8") : "";
+      return { file: abs, rel: file, exists: fs.existsSync(abs), excerpt: text.slice(0, 1200) };
+    });
+    print({
+      id: hit.id,
+      kind: groupOf(hit),
+      name: hit.name,
+      look: hit.look || hit.description || hit.title,
+      open: path.join(root, openRel(hit)),
+      reuse: "Read sources. Extract the mechanism. Rebuild with this project's copy, type, and color. Do not paste demo chrome.",
+      sources,
+    });
   } else if (cmd === "get") {
     const key = args._.slice(1).join(" ").trim();
     if (!key) fail("usage: node scripts/design.mjs get <id-or-path>");
@@ -347,6 +392,7 @@ try {
         index: "print catalog index",
         list: "list collections, or list --kind ui",
         search: `search "query" [--kind ${KINDS.join("|")}] [--limit 8]`,
+        reuse: "reuse <ui-or-svg-snippet-id>  print source files and excerpts",
         get: "get <id-or-relative-path>",
         font: "font [family]",
         spec: "spec [platform]",

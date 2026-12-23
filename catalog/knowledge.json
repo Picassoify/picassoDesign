@@ -42,6 +42,13 @@
     "description": "Layout scaffolds and where the eye goes first, second, and last."
   },
   {
+    "id": "knowledge:copy",
+    "kind": "knowledge",
+    "name": "copy.md",
+    "path": "knowledge/copy.md",
+    "description": "Cut AI writing patterns from UI copy, titles, film text, and replies."
+  },
+  {
     "id": "knowledge:gestalt-principles",
     "kind": "knowledge",
     "name": "gestalt-principles.png",

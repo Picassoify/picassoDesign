@@ -8,17 +8,22 @@
     "open": "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a2701b-d051-74bb-8d3f-4b719aa714ea",
     "description": "An interactive 3D card carousel built with React, Three.js, Motion, and custom GLSL shaders. Cards flip 180° around a central focal plane and smoothly bend into refractive liquid-glass portals along the viewport edges, complete with ambient window-edge reflections and weighted fr",
+    "look": "An interactive 3D card carousel built with React, Three.js, Motion, and custom GLSL shaders. Cards flip 180° around a central focal plane and smoothly bend into refractive liquid-glass portals along the viewport edges, complete with ambient window-edge reflections and weighted fr",
+    "tags": [
+      "3d",
+      "optical",
+      "lens",
+      "card",
+      "carousel",
+      "threejs"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/dist/index.html",
       "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/dist/script.js",
       "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/dist/style.css",
       "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/README.md",
-      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/.codepen/pen.config.json",
-      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/babel.config.json",
       "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/index.html",
-      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/package.json",
-      "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/prettier.config.json",
       "uiSnippets/ui/3d-optical-lens-card-carousel-threejs/src/style.css"
     ]
   },
@@ -31,6 +36,14 @@
     "open": "uiSnippets/ui/a-keyboard-key-in-pure-css/dist/index.html",
     "source": "https://codepen.io/diegohaz/pen/EamrLez",
     "description": "One kbd tag and one CSS rule, with no images and no JavaScript. Edit the CSS panel, and the keys change.",
+    "look": "One kbd tag and one CSS rule, with no images and no JavaScript. Edit the CSS panel, and the keys change.",
+    "tags": [
+      "keyboard",
+      "key",
+      "in",
+      "pure",
+      "css"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/a-keyboard-key-in-pure-css/dist/index.html",
@@ -48,16 +61,17 @@
     "path": "uiSnippets/ui/add-to-cart-rainbow-border",
     "open": "uiSnippets/ui/add-to-cart-rainbow-border/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/ByKVWeg",
-    "description": "add to cart rainbow border 🛒",
+    "description": "add to cart rainbow border 🛒. Reuse the mechanism, not the demo chrome.",
+    "look": "add to cart rainbow border 🛒. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "add",
+      "to",
+      "cart",
+      "rainbow",
+      "border"
+    ],
     "hasDist": true,
     "files": [
-      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/dist/index.html",
-      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/dist/script.js",
-      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/dist/style.css",
-      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/README.md",
-      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/src/index.html",
-      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/src/script.js",
-      "uiSnippets/ui/add-to-cart-rainbow-border/add-to-cart-rainbow-border/src/style.css",
       "uiSnippets/ui/add-to-cart-rainbow-border/dist/index.html",
       "uiSnippets/ui/add-to-cart-rainbow-border/dist/script.js",
       "uiSnippets/ui/add-to-cart-rainbow-border/dist/style.css",
@@ -75,7 +89,14 @@
     "path": "uiSnippets/ui/anchor-positioning-hover-cards",
     "open": "uiSnippets/ui/anchor-positioning-hover-cards/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/MWLyGxo",
-    "description": "Anchor Positioning :hover Cards",
+    "description": "Anchor Positioning :hover Cards. Reuse the mechanism, not the demo chrome.",
+    "look": "Anchor Positioning :hover Cards. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "anchor",
+      "positioning",
+      "hover",
+      "cards"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/anchor-positioning-hover-cards/dist/index.html",
@@ -95,7 +116,13 @@
     "path": "uiSnippets/ui/animated-hover-disclosures",
     "open": "uiSnippets/ui/animated-hover-disclosures/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/XJWNMOO",
-    "description": "Animated Hover Disclosures",
+    "description": "Animated Hover Disclosures. Reuse the mechanism, not the demo chrome.",
+    "look": "Animated Hover Disclosures. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "animated",
+      "hover",
+      "disclosures"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/animated-hover-disclosures/dist/index.html",
@@ -115,14 +142,19 @@
     "path": "uiSnippets/ui/ascii-image-loader",
     "open": "uiSnippets/ui/ascii-image-loader/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/019dcda7-adff-79b4-9468-8e84a7d0a7d5",
-    "description": "ASCII Image loading animation",
+    "description": "ASCII image loader: image resolves from characters. Steal the reveal, not the demo page chrome.",
+    "look": "ASCII image loader: image resolves from characters. Steal the reveal, not the demo page chrome.",
+    "tags": [
+      "ascii",
+      "image",
+      "loader"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/ascii-image-loader/dist/index.html",
       "uiSnippets/ui/ascii-image-loader/dist/script.js",
       "uiSnippets/ui/ascii-image-loader/dist/style.css",
       "uiSnippets/ui/ascii-image-loader/README.md",
-      "uiSnippets/ui/ascii-image-loader/src/.codepen/pen.config.json",
       "uiSnippets/ui/ascii-image-loader/src/index.html",
       "uiSnippets/ui/ascii-image-loader/src/script.js",
       "uiSnippets/ui/ascii-image-loader/src/style.css"
@@ -136,7 +168,20 @@
     "path": "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120",
     "open": "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/yLGQwBV",
-    "description": "Auto-resizing text input with form-sizing: content [Chrome 120]",
+    "description": "Auto-resizing text input with form-sizing: content [Chrome 120]. Reuse the mechanism, not the demo chrome.",
+    "look": "Auto-resizing text input with form-sizing: content [Chrome 120]. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "auto",
+      "resizing",
+      "text",
+      "input",
+      "with",
+      "form",
+      "sizing",
+      "content",
+      "chrome",
+      "120"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/auto-resizing-text-input-with-form-sizing-content-chrome-120/dist/index.html",
@@ -156,7 +201,17 @@
     "path": "uiSnippets/ui/booking-button-w-mask-image-and-container-queries",
     "open": "uiSnippets/ui/booking-button-w-mask-image-and-container-queries/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/abMpvzo",
-    "description": "Booking Button w/ mask-image and container queries ⭐️",
+    "description": "Booking Button w/ mask-image and container queries ⭐️. Reuse the mechanism, not the demo chrome.",
+    "look": "Booking Button w/ mask-image and container queries ⭐️. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "booking",
+      "button",
+      "mask",
+      "image",
+      "and",
+      "container",
+      "queries"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/booking-button-w-mask-image-and-container-queries/dist/index.html",
@@ -176,16 +231,17 @@
     "path": "uiSnippets/ui/border-punch-outs-w-mask-composite",
     "open": "uiSnippets/ui/border-punch-outs-w-mask-composite/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/GgJYjXW",
-    "description": "border punch outs w/ mask-composite 👊",
+    "description": "border punch outs w/ mask-composite 👊. Reuse the mechanism, not the demo chrome.",
+    "look": "border punch outs w/ mask-composite 👊. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "border",
+      "punch",
+      "outs",
+      "mask",
+      "composite"
+    ],
     "hasDist": true,
     "files": [
-      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/dist/index.html",
-      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/dist/script.js",
-      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/dist/style.css",
-      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/README.md",
-      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/src/index.html",
-      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/src/script.js",
-      "uiSnippets/ui/border-punch-outs-w-mask-composite/border-punch-outs-w-mask-composite/src/style.css",
       "uiSnippets/ui/border-punch-outs-w-mask-composite/dist/index.html",
       "uiSnippets/ui/border-punch-outs-w-mask-composite/dist/script.js",
       "uiSnippets/ui/border-punch-outs-w-mask-composite/dist/style.css",
@@ -203,7 +259,13 @@
     "path": "uiSnippets/ui/bricks-darkcss-doodle",
     "open": "uiSnippets/ui/bricks-darkcss-doodle/dist/index.html",
     "source": "https://codepen.io/aragakey/pen/YMvPRd",
-    "description": "Bricks(dark) - CSS Doodle",
+    "description": "Bricks(dark) - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "look": "Bricks(dark) - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "bricks",
+      "darkcss",
+      "doodle"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/bricks-darkcss-doodle/dist/index.html",
@@ -224,6 +286,11 @@
     "open": "uiSnippets/ui/bricks-iohomepage/dist/index.html",
     "source": "https://codepen.io/veronicadev/pen/YYvjzO",
     "description": "landing page example with Bootstrap 3",
+    "look": "landing page example with Bootstrap 3",
+    "tags": [
+      "bricks",
+      "iohomepage"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/bricks-iohomepage/dist/index.html",
@@ -243,7 +310,13 @@
     "path": "uiSnippets/ui/bubblegum-on-hover",
     "open": "uiSnippets/ui/bubblegum-on-hover/dist/index.html",
     "source": "https://codepen.io/natszafraniec/pen/oNGmoOa",
-    "description": "Bubblegum on hover",
+    "description": "Bubblegum on hover. Reuse the mechanism, not the demo chrome.",
+    "look": "Bubblegum on hover. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "bubblegum",
+      "on",
+      "hover"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/bubblegum-on-hover/dist/index.html",
@@ -263,7 +336,14 @@
     "path": "uiSnippets/ui/building-text-with-svg",
     "open": "uiSnippets/ui/building-text-with-svg/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/PwYRWRJ",
-    "description": "building text with SVG",
+    "description": "building text with SVG. Reuse the mechanism, not the demo chrome.",
+    "look": "building text with SVG. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "building",
+      "text",
+      "with",
+      "svg"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/building-text-with-svg/dist/index.html",
@@ -283,7 +363,11 @@
     "path": "uiSnippets/ui/buttons",
     "open": "uiSnippets/ui/buttons/dist/index.html",
     "source": "https://codepen.io/nicholasxdavis/pen/ByzRJKa",
-    "description": "Untitled",
+    "description": "Untitled. Reuse the mechanism, not the demo chrome.",
+    "look": "Untitled. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "buttons"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/buttons/dist/index.html",
@@ -299,7 +383,11 @@
     "path": "uiSnippets/ui/cards",
     "open": "uiSnippets/ui/cards/dist/index.html",
     "source": "https://codepen.io/natszafraniec/pen/ExGyGgz",
-    "description": "Cards",
+    "description": "Cards. Reuse the mechanism, not the demo chrome.",
+    "look": "Cards. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "cards"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/cards/dist/index.html",
@@ -317,7 +405,12 @@
     "path": "uiSnippets/ui/cardstack-animation",
     "open": "uiSnippets/ui/cardstack-animation/dist/index.html",
     "source": "https://codepen.io/sumit011/pen/pvoaeMO",
-    "description": "CardStack animation",
+    "description": "CardStack animation. Reuse the mechanism, not the demo chrome.",
+    "look": "CardStack animation. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "cardstack",
+      "animation"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/cardstack-animation/dist/index.html",
@@ -337,7 +430,14 @@
     "path": "uiSnippets/ui/configurable-add-to-cart",
     "open": "uiSnippets/ui/configurable-add-to-cart/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/emJdWYE",
-    "description": "configurable add to cart ☑︎",
+    "description": "configurable add to cart ☑︎. Reuse the mechanism, not the demo chrome.",
+    "look": "configurable add to cart ☑︎. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "configurable",
+      "add",
+      "to",
+      "cart"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/configurable-add-to-cart/dist/index.html",
@@ -357,7 +457,15 @@
     "path": "uiSnippets/ui/configurable-scroll-driven-sine-wave",
     "open": "uiSnippets/ui/configurable-scroll-driven-sine-wave/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/xbRmRWR",
-    "description": "configurable scroll-driven sine wave 🌊",
+    "description": "configurable scroll-driven sine wave 🌊. Reuse the mechanism, not the demo chrome.",
+    "look": "configurable scroll-driven sine wave 🌊. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "configurable",
+      "scroll",
+      "driven",
+      "sine",
+      "wave"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/configurable-scroll-driven-sine-wave/dist/index.html",
@@ -377,7 +485,16 @@
     "path": "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap",
     "open": "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/bNVWoBW",
-    "description": "cross-browser liquid toggle— drag/tap 🤙",
+    "description": "cross-browser liquid toggle, drag/tap 🤙. Reuse the mechanism, not the demo chrome.",
+    "look": "cross-browser liquid toggle, drag/tap 🤙. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "cross",
+      "browser",
+      "liquid",
+      "toggle",
+      "drag",
+      "tap"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/cross-browser-liquid-toggle-drag-tap/dist/index.html",
@@ -397,7 +514,14 @@
     "path": "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome",
     "open": "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/LERgZQQ",
-    "description": "css crossfade carousel w/ scroll-* [Chrome]",
+    "description": "css crossfade carousel w/ scroll-* [Chrome]. Reuse the mechanism, not the demo chrome.",
+    "look": "css crossfade carousel w/ scroll-* [Chrome]. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "css",
+      "crossfade",
+      "carousel",
+      "scrollchrome"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/css-crossfade-carousel-w-scrollchrome/dist/index.html",
@@ -416,7 +540,12 @@
     "path": "uiSnippets/ui/css-doodle",
     "open": "uiSnippets/ui/css-doodle/dist/index.html",
     "source": "https://codepen.io/aragakey/pen/EzaePe",
-    "description": "日本·中国の文樣事典 - CSS Doodle",
+    "description": "日本·中国の文樣事典 - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "look": "日本·中国の文樣事典 - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "css",
+      "doodle"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/css-doodle/dist/index.html",
@@ -436,14 +565,18 @@
     "path": "uiSnippets/ui/css-doodlestarlight",
     "open": "uiSnippets/ui/css-doodlestarlight/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a27ce2-7ec1-77ce-ac96-aaf0bc529cca",
-    "description": "CSS Doodle - Starlight",
+    "description": "CSS Doodle - Starlight. Reuse the mechanism, not the demo chrome.",
+    "look": "CSS Doodle - Starlight. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "css",
+      "doodlestarlight"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/css-doodlestarlight/dist/index.html",
       "uiSnippets/ui/css-doodlestarlight/dist/script.js",
       "uiSnippets/ui/css-doodlestarlight/dist/style.css",
       "uiSnippets/ui/css-doodlestarlight/README.md",
-      "uiSnippets/ui/css-doodlestarlight/src/.codepen/pen.config.json",
       "uiSnippets/ui/css-doodlestarlight/src/index.html",
       "uiSnippets/ui/css-doodlestarlight/src/script.js",
       "uiSnippets/ui/css-doodlestarlight/src/style.css"
@@ -458,6 +591,11 @@
     "open": "uiSnippets/ui/css-loaders/dist/index.html",
     "source": "https://codepen.io/RRoberts/pen/pEXWEp",
     "description": "8 CSS loaders",
+    "look": "8 CSS loaders",
+    "tags": [
+      "css",
+      "loaders"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/css-loaders/dist/index.html",
@@ -475,7 +613,16 @@
     "path": "uiSnippets/ui/css-scoped-custom-property-trail-grid",
     "open": "uiSnippets/ui/css-scoped-custom-property-trail-grid/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/wBMXOVz",
-    "description": "CSS scoped custom property trail grid 👨‍🍳",
+    "description": "CSS scoped custom property trail grid 👨‍🍳. Reuse the mechanism, not the demo chrome.",
+    "look": "CSS scoped custom property trail grid 👨‍🍳. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "css",
+      "scoped",
+      "custom",
+      "property",
+      "trail",
+      "grid"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/css-scoped-custom-property-trail-grid/dist/index.html",
@@ -495,7 +642,15 @@
     "path": "uiSnippets/ui/css-scroll-driven-knockout-text",
     "open": "uiSnippets/ui/css-scroll-driven-knockout-text/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/WNVbGmM",
-    "description": "CSS Scroll Driven Knockout Text",
+    "description": "CSS Scroll Driven Knockout Text. Reuse the mechanism, not the demo chrome.",
+    "look": "CSS Scroll Driven Knockout Text. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "css",
+      "scroll",
+      "driven",
+      "knockout",
+      "text"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/css-scroll-driven-knockout-text/dist/index.html",
@@ -515,7 +670,16 @@
     "path": "uiSnippets/ui/css-sticky-progressive-blur-on-scroll",
     "open": "uiSnippets/ui/css-sticky-progressive-blur-on-scroll/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/wBBYprw",
-    "description": "CSS Sticky Progressive Blur on Scroll 🤙",
+    "description": "CSS Sticky Progressive Blur on Scroll 🤙. Reuse the mechanism, not the demo chrome.",
+    "look": "CSS Sticky Progressive Blur on Scroll 🤙. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "css",
+      "sticky",
+      "progressive",
+      "blur",
+      "on",
+      "scroll"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/css-sticky-progressive-blur-on-scroll/dist/index.html",
@@ -535,18 +699,20 @@
     "path": "uiSnippets/ui/depth-perception-transition",
     "open": "uiSnippets/ui/depth-perception-transition/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a264fb-d6ca-7c45-8e2e-0d2f8620d02e",
-    "description": "Depth Perception Transition",
+    "description": "Depth Perception Transition. Reuse the mechanism, not the demo chrome.",
+    "look": "Depth Perception Transition. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "depth",
+      "perception",
+      "transition"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/depth-perception-transition/dist/index.html",
       "uiSnippets/ui/depth-perception-transition/dist/script.js",
       "uiSnippets/ui/depth-perception-transition/dist/style.css",
       "uiSnippets/ui/depth-perception-transition/README.md",
-      "uiSnippets/ui/depth-perception-transition/src/.codepen/pen.config.json",
-      "uiSnippets/ui/depth-perception-transition/src/babel.config.json",
       "uiSnippets/ui/depth-perception-transition/src/index.html",
-      "uiSnippets/ui/depth-perception-transition/src/package.json",
-      "uiSnippets/ui/depth-perception-transition/src/prettier.config.json",
       "uiSnippets/ui/depth-perception-transition/src/style.css"
     ]
   },
@@ -558,16 +724,19 @@
     "path": "uiSnippets/ui/don-t-touch",
     "open": "uiSnippets/ui/don-t-touch/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a049a2-78e7-7ce7-a06e-2c2b6dc33f48",
-    "description": "don't touch",
+    "description": "don't touch. Reuse the mechanism, not the demo chrome.",
+    "look": "don't touch. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "don",
+      "touch"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/don-t-touch/dist/index.html",
       "uiSnippets/ui/don-t-touch/dist/script.js",
       "uiSnippets/ui/don-t-touch/dist/style.css",
       "uiSnippets/ui/don-t-touch/README.md",
-      "uiSnippets/ui/don-t-touch/src/.codepen/pen.config.json",
       "uiSnippets/ui/don-t-touch/src/index.html",
-      "uiSnippets/ui/don-t-touch/src/package.json",
       "uiSnippets/ui/don-t-touch/src/script.js",
       "uiSnippets/ui/don-t-touch/src/style.css"
     ]
@@ -580,7 +749,16 @@
     "path": "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode",
     "open": "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/gbPgbqd",
-    "description": "dynamic anchor links [anchor + mix-blend-mode]",
+    "description": "dynamic anchor links [anchor + mix-blend-mode]. Reuse the mechanism, not the demo chrome.",
+    "look": "dynamic anchor links [anchor + mix-blend-mode]. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "dynamic",
+      "anchor",
+      "links",
+      "mix",
+      "blend",
+      "mode"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/dynamic-anchor-links-anchor-mix-blend-mode/dist/index.html",
@@ -600,7 +778,16 @@
     "path": "uiSnippets/ui/dynamic-toggle-with-type-radio-has",
     "open": "uiSnippets/ui/dynamic-toggle-with-type-radio-has/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/vEEZxOM",
-    "description": "Dynamic Toggle with [type=radio] + :has()",
+    "description": "CSS toggle using radio inputs and :has(). Steal the no-JS state. Rebuild colors, radius, and focus.",
+    "look": "CSS toggle using radio inputs and :has(). Steal the no-JS state. Rebuild colors, radius, and focus.",
+    "tags": [
+      "dynamic",
+      "toggle",
+      "with",
+      "type",
+      "radio",
+      "has"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/dynamic-toggle-with-type-radio-has/dist/index.html",
@@ -620,14 +807,18 @@
     "path": "uiSnippets/ui/elastic-carousel",
     "open": "uiSnippets/ui/elastic-carousel/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a1f4e9-f9a6-7ede-bb49-7797751400a7",
-    "description": "An infinite, physics-driven image carousel built with vanilla JS, SVG filters, and GSAP. Features elastic spring physics, velocity-based multi-slide flicking, dynamic gap expansion, and directional horizontal motion blur while sliding—paired with smooth masked title and counter t",
+    "description": "Elastic carousel with drag, hold, and snap. Steal the mechanism. Rebuild with project media.",
+    "look": "Elastic carousel with drag, hold, and snap. Steal the mechanism. Rebuild with project media.",
+    "tags": [
+      "elastic",
+      "carousel"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/elastic-carousel/dist/index.html",
       "uiSnippets/ui/elastic-carousel/dist/script.js",
       "uiSnippets/ui/elastic-carousel/dist/style.css",
       "uiSnippets/ui/elastic-carousel/README.md",
-      "uiSnippets/ui/elastic-carousel/src/.codepen/pen.config.json",
       "uiSnippets/ui/elastic-carousel/src/index.html",
       "uiSnippets/ui/elastic-carousel/src/script.js",
       "uiSnippets/ui/elastic-carousel/src/style.css"
@@ -641,7 +832,13 @@
     "path": "uiSnippets/ui/enable-disable-toggle",
     "open": "uiSnippets/ui/enable-disable-toggle/dist/index.html",
     "source": "https://codepen.io/nicholasxdavis/pen/xbObZLM",
-    "description": "Enable/Disable Toggle",
+    "description": "Enable/disable toggle: two large hit targets change state together. Steal the state change and labels. Rebuild the visuals.",
+    "look": "Enable/disable toggle: two large hit targets change state together. Steal the state change and labels. Rebuild the visuals.",
+    "tags": [
+      "enable",
+      "disable",
+      "toggle"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/enable-disable-toggle/dist/index.html",
@@ -661,7 +858,14 @@
     "path": "uiSnippets/ui/exclusive-morphing-disclosure-w-details",
     "open": "uiSnippets/ui/exclusive-morphing-disclosure-w-details/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/QwyYoVr",
-    "description": "exclusive morphing disclosure w/ <details> 🧑‍🍳",
+    "description": "Exclusive accordion using details. Steal the native disclosure. Style it plainly.",
+    "look": "Exclusive accordion using details. Steal the native disclosure. Style it plainly.",
+    "tags": [
+      "exclusive",
+      "morphing",
+      "disclosure",
+      "details"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/exclusive-morphing-disclosure-w-details/dist/index.html",
@@ -681,7 +885,13 @@
     "path": "uiSnippets/ui/falling-flowerscss-doodle",
     "open": "uiSnippets/ui/falling-flowerscss-doodle/dist/index.html",
     "source": "https://codepen.io/aragakey/pen/gOJYwEq",
-    "description": "Falling Flowers - CSS Doodle",
+    "description": "Falling Flowers - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "look": "Falling Flowers - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "falling",
+      "flowerscss",
+      "doodle"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/falling-flowerscss-doodle/dist/index.html",
@@ -701,7 +911,16 @@
     "path": "uiSnippets/ui/faq-two-column-accordion-color-panel",
     "open": "uiSnippets/ui/faq-two-column-accordion-color-panel/dist/index.html",
     "source": "https://www.unsection.com/blocks",
-    "description": "Unsection block study. Tailwind Play CDN is for preview only.",
+    "description": "Two-column FAQ accordion with a contact card. Steal the disclosure layout. Keep one open item if the brief needs it.",
+    "look": "Two-column FAQ accordion with a contact card. Steal the disclosure layout. Keep one open item if the brief needs it.",
+    "tags": [
+      "faq",
+      "two",
+      "column",
+      "accordion",
+      "color",
+      "panel"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/faq-two-column-accordion-color-panel/dist/index.html",
@@ -716,7 +935,12 @@
     "path": "uiSnippets/ui/feature-projects",
     "open": "uiSnippets/ui/feature-projects/dist/index.html",
     "source": "https://codepen.io/sumit011/pen/VYmvdeG",
-    "description": "Feature Projects",
+    "description": "Feature Projects. Reuse the mechanism, not the demo chrome.",
+    "look": "Feature Projects. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "feature",
+      "projects"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/feature-projects/dist/index.html",
@@ -736,7 +960,13 @@
     "path": "uiSnippets/ui/flip-flap-cards",
     "open": "uiSnippets/ui/flip-flap-cards/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/rNQQjBV",
-    "description": "Flip Flap Cards",
+    "description": "Flip Flap Cards. Reuse the mechanism, not the demo chrome.",
+    "look": "Flip Flap Cards. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "flip",
+      "flap",
+      "cards"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/flip-flap-cards/dist/index.html",
@@ -754,7 +984,14 @@
     "path": "uiSnippets/ui/flower-of-heartscss-doodle",
     "open": "uiSnippets/ui/flower-of-heartscss-doodle/dist/index.html",
     "source": "https://codepen.io/aragakey/pen/dyxWBzZ",
-    "description": "Flower of Hearts - CSS Doodle",
+    "description": "Flower of Hearts - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "look": "Flower of Hearts - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "flower",
+      "of",
+      "heartscss",
+      "doodle"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/flower-of-heartscss-doodle/dist/index.html",
@@ -774,7 +1011,15 @@
     "path": "uiSnippets/ui/folder-tabs-in-plain-css",
     "open": "uiSnippets/ui/folder-tabs-in-plain-css/dist/index.html",
     "source": "https://codepen.io/diegohaz/pen/vEmPKzv",
-    "description": "Folder tabs in plain CSS",
+    "description": "Folder tabs joined to the panel. Steal the selected-tab structure. Square the corners unless the theme needs curves.",
+    "look": "Folder tabs joined to the panel. Steal the selected-tab structure. Square the corners unless the theme needs curves.",
+    "tags": [
+      "folder",
+      "tabs",
+      "in",
+      "plain",
+      "css"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/folder-tabs-in-plain-css/dist/index.html",
@@ -794,7 +1039,14 @@
     "path": "uiSnippets/ui/footer-dark-oversized-brand",
     "open": "uiSnippets/ui/footer-dark-oversized-brand/dist/index.html",
     "source": "https://www.unsection.com/blocks",
-    "description": "Unsection block study. Tailwind Play CDN is for preview only.",
+    "description": "Footer study: newsletter panel, link columns, oversized wordmark. The page ends here. Rebuild with this project's copy.",
+    "look": "Footer study: newsletter panel, link columns, oversized wordmark. The page ends here. Rebuild with this project's copy.",
+    "tags": [
+      "footer",
+      "dark",
+      "oversized",
+      "brand"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/footer-dark-oversized-brand/dist/index.html",
@@ -809,7 +1061,12 @@
     "path": "uiSnippets/ui/glitter-mix",
     "open": "uiSnippets/ui/glitter-mix/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/gOZEzpV",
-    "description": "Glitter Mix",
+    "description": "Glitter Mix. Reuse the mechanism, not the demo chrome.",
+    "look": "Glitter Mix. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "glitter",
+      "mix"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/glitter-mix/dist/index.html",
@@ -829,7 +1086,12 @@
     "path": "uiSnippets/ui/glitter-thumb",
     "open": "uiSnippets/ui/glitter-thumb/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/QWzoQEr",
-    "description": "Glitter Thumb!",
+    "description": "Glitter Thumb!. Reuse the mechanism, not the demo chrome.",
+    "look": "Glitter Thumb!. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "glitter",
+      "thumb"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/glitter-thumb/dist/index.html",
@@ -849,7 +1111,16 @@
     "path": "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries",
     "open": "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/vYbyKeL",
-    "description": "Glowy Border Shimmer Button? 😅 (w/ Container Queries)",
+    "description": "Glowy Border Shimmer Button? 😅 (w/ Container Queries). Reuse the mechanism, not the demo chrome.",
+    "look": "Glowy Border Shimmer Button? 😅 (w/ Container Queries). Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "glowy",
+      "border",
+      "shimmer",
+      "button",
+      "container",
+      "queries"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/glowy-border-shimmer-button-w-container-queries/dist/index.html",
@@ -869,7 +1140,12 @@
     "path": "uiSnippets/ui/gridscss-doodle",
     "open": "uiSnippets/ui/gridscss-doodle/dist/index.html",
     "source": "https://codepen.io/aragakey/pen/RwjegqQ",
-    "description": "Grids - CSS Doodle",
+    "description": "Grids - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "look": "Grids - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "gridscss",
+      "doodle"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/gridscss-doodle/dist/index.html",
@@ -887,7 +1163,14 @@
     "path": "uiSnippets/ui/hero-centered-oversized-dark",
     "open": "uiSnippets/ui/hero-centered-oversized-dark/dist/index.html",
     "source": "https://www.unsection.com/blocks",
-    "description": "Unsection block study. Tailwind Play CDN is for preview only.",
+    "description": "Centered hero: oversized headline, short support, stat row. Steal the claim hierarchy. Do not copy the dark demo skin.",
+    "look": "Centered hero: oversized headline, short support, stat row. Steal the claim hierarchy. Do not copy the dark demo skin.",
+    "tags": [
+      "hero",
+      "centered",
+      "oversized",
+      "dark"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/hero-centered-oversized-dark/dist/index.html",
@@ -902,14 +1185,18 @@
     "path": "uiSnippets/ui/image-scrolling",
     "open": "uiSnippets/ui/image-scrolling/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a2180d-d5b7-7767-be17-d2a984759dca",
-    "description": "Image Scrolling",
+    "description": "Image Scrolling. Reuse the mechanism, not the demo chrome.",
+    "look": "Image Scrolling. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "image",
+      "scrolling"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/image-scrolling/dist/index.html",
       "uiSnippets/ui/image-scrolling/dist/script.js",
       "uiSnippets/ui/image-scrolling/dist/style.css",
       "uiSnippets/ui/image-scrolling/README.md",
-      "uiSnippets/ui/image-scrolling/src/.codepen/pen.config.json",
       "uiSnippets/ui/image-scrolling/src/index.html",
       "uiSnippets/ui/image-scrolling/src/script.js",
       "uiSnippets/ui/image-scrolling/src/style.css"
@@ -923,14 +1210,19 @@
     "path": "uiSnippets/ui/images-scroll-effect",
     "open": "uiSnippets/ui/images-scroll-effect/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a187aa-c88f-72f4-98ce-dd6dc38e8955",
-    "description": "Images Scroll Effect",
+    "description": "Images Scroll Effect. Reuse the mechanism, not the demo chrome.",
+    "look": "Images Scroll Effect. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "images",
+      "scroll",
+      "effect"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/images-scroll-effect/dist/index.html",
       "uiSnippets/ui/images-scroll-effect/dist/script.js",
       "uiSnippets/ui/images-scroll-effect/dist/style.css",
       "uiSnippets/ui/images-scroll-effect/README.md",
-      "uiSnippets/ui/images-scroll-effect/src/.codepen/pen.config.json",
       "uiSnippets/ui/images-scroll-effect/src/index.html",
       "uiSnippets/ui/images-scroll-effect/src/script.js",
       "uiSnippets/ui/images-scroll-effect/src/style.css"
@@ -945,6 +1237,12 @@
     "open": "uiSnippets/ui/impossible-checkbox-v2/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/LYNZwGm",
     "description": "Revisiting one of my favorite pens to update the React side of it and add sound",
+    "look": "Revisiting one of my favorite pens to update the React side of it and add sound",
+    "tags": [
+      "impossible",
+      "checkbox",
+      "v2"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/impossible-checkbox-v2/dist/index.html",
@@ -962,7 +1260,14 @@
     "path": "uiSnippets/ui/infinite-css-logo-marquee",
     "open": "uiSnippets/ui/infinite-css-logo-marquee/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/RNwyqpL",
-    "description": "Infinite CSS Logo Marquee",
+    "description": "Infinite CSS Logo Marquee. Reuse the mechanism, not the demo chrome.",
+    "look": "Infinite CSS Logo Marquee. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "infinite",
+      "css",
+      "logo",
+      "marquee"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/infinite-css-logo-marquee/dist/index.html",
@@ -982,14 +1287,20 @@
     "path": "uiSnippets/ui/infinite-perspective-image-slider",
     "open": "uiSnippets/ui/infinite-perspective-image-slider/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a1f422-b113-7aca-9097-d4c255bf9501",
-    "description": "A continuous 3D perspective image conveyor built with CSS 3D transforms and GSAP. Instead of a conventional carousel, every card is mapped along a continuous arc-length track—entering from a distant horizontal rail, curving smoothly around a corner fillet, and rushing toward the ",
+    "description": "A continuous 3D perspective image conveyor built with CSS 3D transforms and GSAP. Instead of a conventional carousel, every card is mapped along a continuous arc-length track, entering from a distant horizontal rail, curving smoothly around a corner fillet, and rushing toward the",
+    "look": "A continuous 3D perspective image conveyor built with CSS 3D transforms and GSAP. Instead of a conventional carousel, every card is mapped along a continuous arc-length track, entering from a distant horizontal rail, curving smoothly around a corner fillet, and rushing toward the",
+    "tags": [
+      "infinite",
+      "perspective",
+      "image",
+      "slider"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/infinite-perspective-image-slider/dist/index.html",
       "uiSnippets/ui/infinite-perspective-image-slider/dist/script.js",
       "uiSnippets/ui/infinite-perspective-image-slider/dist/style.css",
       "uiSnippets/ui/infinite-perspective-image-slider/README.md",
-      "uiSnippets/ui/infinite-perspective-image-slider/src/.codepen/pen.config.json",
       "uiSnippets/ui/infinite-perspective-image-slider/src/index.html",
       "uiSnippets/ui/infinite-perspective-image-slider/src/script.js",
       "uiSnippets/ui/infinite-perspective-image-slider/src/style.css"
@@ -1003,7 +1314,13 @@
     "path": "uiSnippets/ui/inifinite-circlescss-doodle",
     "open": "uiSnippets/ui/inifinite-circlescss-doodle/dist/index.html",
     "source": "https://codepen.io/aragakey/pen/LowQdY",
-    "description": "Inifinite Circles - CSS Doodle",
+    "description": "Inifinite Circles - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "look": "Inifinite Circles - CSS Doodle. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "inifinite",
+      "circlescss",
+      "doodle"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/inifinite-circlescss-doodle/dist/index.html",
@@ -1022,17 +1339,23 @@
     "open": "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a2668b-2482-7048-a0e0-7dc76b813782",
     "description": "An interactive 3D character avatar built with React, Three.js, custom GLSL shaders, and GPU-instanced surface bristles. Switch between 8 expressive emotions (Calm, Warm, Listening, Curious, Startled, Angry, Deflated, Delighted) with dynamic eye animations, cursor tracking, color-",
+    "look": "An interactive 3D character avatar built with React, Three.js, custom GLSL shaders, and GPU-instanced surface bristles. Switch between 8 expressive emotions (Calm, Warm, Listening, Curious, Startled, Angry, Deflated, Delighted) with dynamic eye animations, cursor tracking, color-",
+    "tags": [
+      "interactive",
+      "3d",
+      "expressive",
+      "avatarreact",
+      "three",
+      "js",
+      "shaders"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/dist/index.html",
       "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/dist/script.js",
       "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/dist/style.css",
       "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/README.md",
-      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/.codepen/pen.config.json",
-      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/babel.config.json",
       "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/index.html",
-      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/package.json",
-      "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/prettier.config.json",
       "uiSnippets/ui/interactive-3d-expressive-avatarreact-three-js-shaders/src/style.css"
     ]
   },
@@ -1045,6 +1368,12 @@
     "open": "uiSnippets/ui/interactive-image-gallery/dist/index.html",
     "source": "https://codepen.io/sumit011/pen/jEPWGXE",
     "description": "interactive image gallery made using gsap animation",
+    "look": "interactive image gallery made using gsap animation",
+    "tags": [
+      "interactive",
+      "image",
+      "gallery"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/interactive-image-gallery/dist/index.html",
@@ -1065,6 +1394,14 @@
     "open": "uiSnippets/ui/ios-alarm-barrel-time-input/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/zxrGKEX",
     "description": "i mean, the web could solve this: https://x.com/skydotcs/status/1962160670134444283",
+    "look": "i mean, the web could solve this: https://x.com/skydotcs/status/1962160670134444283",
+    "tags": [
+      "ios",
+      "alarm",
+      "barrel",
+      "time",
+      "input"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/ios-alarm-barrel-time-input/dist/index.html",
@@ -1084,7 +1421,16 @@
     "path": "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium",
     "open": "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/EajLxJV",
-    "description": "\"liquid glass\" — scroll, drag, configure [Chromium]",
+    "description": "\"liquid glass\" , scroll, drag, configure [Chromium]. Reuse the mechanism, not the demo chrome.",
+    "look": "\"liquid glass\" , scroll, drag, configure [Chromium]. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "liquid",
+      "glass",
+      "scroll",
+      "drag",
+      "configure",
+      "chromium"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/liquid-glass-scroll-drag-configure-chromium/dist/index.html",
@@ -1104,7 +1450,13 @@
     "path": "uiSnippets/ui/make-it-pop",
     "open": "uiSnippets/ui/make-it-pop/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/YzgroZO",
-    "description": "make it pop™",
+    "description": "make it pop™. Reuse the mechanism, not the demo chrome.",
+    "look": "make it pop™. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "make",
+      "it",
+      "pop"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/make-it-pop/dist/index.html",
@@ -1124,7 +1476,14 @@
     "path": "uiSnippets/ui/masked-glitter-icons-w-canvas",
     "open": "uiSnippets/ui/masked-glitter-icons-w-canvas/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/RwEdgQe",
-    "description": "Masked Glitter Icons w/ canvas",
+    "description": "Masked Glitter Icons w/ canvas. Reuse the mechanism, not the demo chrome.",
+    "look": "Masked Glitter Icons w/ canvas. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "masked",
+      "glitter",
+      "icons",
+      "canvas"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/masked-glitter-icons-w-canvas/dist/index.html",
@@ -1144,7 +1503,14 @@
     "path": "uiSnippets/ui/masked-svg-loader-w-css",
     "open": "uiSnippets/ui/masked-svg-loader-w-css/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/xxvVoXK",
-    "description": "Masked SVG Loader w/ CSS",
+    "description": "Masked SVG Loader w/ CSS. Reuse the mechanism, not the demo chrome.",
+    "look": "Masked SVG Loader w/ CSS. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "masked",
+      "svg",
+      "loader",
+      "css"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/masked-svg-loader-w-css/dist/index.html",
@@ -1164,7 +1530,15 @@
     "path": "uiSnippets/ui/matter-js-responsive-navigation-links",
     "open": "uiSnippets/ui/matter-js-responsive-navigation-links/dist/index.html",
     "source": "https://codepen.io/natszafraniec/pen/yLmoKMw",
-    "description": "Matter.js responsive navigation links",
+    "description": "Matter.js responsive navigation links. Reuse the mechanism, not the demo chrome.",
+    "look": "Matter.js responsive navigation links. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "matter",
+      "js",
+      "responsive",
+      "navigation",
+      "links"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/matter-js-responsive-navigation-links/dist/index.html",
@@ -1184,14 +1558,17 @@
     "path": "uiSnippets/ui/melancholy",
     "open": "uiSnippets/ui/melancholy/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a27b47-8324-7a2d-9cc9-1b3102695d70",
-    "description": "Melancholy",
+    "description": "Melancholy. Reuse the mechanism, not the demo chrome.",
+    "look": "Melancholy. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "melancholy"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/melancholy/dist/index.html",
       "uiSnippets/ui/melancholy/dist/script.js",
       "uiSnippets/ui/melancholy/dist/style.css",
       "uiSnippets/ui/melancholy/README.md",
-      "uiSnippets/ui/melancholy/src/.codepen/pen.config.json",
       "uiSnippets/ui/melancholy/src/index.html",
       "uiSnippets/ui/melancholy/src/script.js",
       "uiSnippets/ui/melancholy/src/style.css"
@@ -1205,15 +1582,23 @@
     "path": "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel",
     "open": "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a27fbf-82d4-7036-98fb-5fab54ff0993",
-    "description": "mi fa cacare un attimo (code: moonymel)",
+    "description": "mi fa cacare un attimo (code: moonymel). Reuse the mechanism, not the demo chrome.",
+    "look": "mi fa cacare un attimo (code: moonymel). Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "mi",
+      "fa",
+      "cacare",
+      "un",
+      "attimo",
+      "code",
+      "moonymel"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/dist/index.html",
       "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/dist/script.js",
       "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/dist/style.css",
       "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/README.md",
-      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/.codepen/classic.config.json",
-      "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/.codepen/pen.config.json",
       "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/index.pen.html",
       "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/script.js",
       "uiSnippets/ui/mi-fa-cacare-un-attimo-code-moonymel/src/style.css"
@@ -1228,6 +1613,13 @@
     "open": "uiSnippets/ui/mobile-menu-icon-animations/dist/index.html",
     "source": "https://codepen.io/pedrocampos/pen/nKRKLW",
     "description": "This works on hover as an example, the idea: works on click with toogle...",
+    "look": "This works on hover as an example, the idea: works on click with toogle...",
+    "tags": [
+      "mobile",
+      "menu",
+      "icon",
+      "animations"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/mobile-menu-icon-animations/dist/index.html",
@@ -1248,6 +1640,12 @@
     "open": "uiSnippets/ui/mobile-navigation-concept/dist/index.html",
     "source": "https://codepen.io/tobiasglaus/pen/qQLjYZ",
     "description": "Inspired by that awesome shot: https://dribbble.com/shots/5619509-Animated-Tab-Bar",
+    "look": "Inspired by that awesome shot: https://dribbble.com/shots/5619509-Animated-Tab-Bar",
+    "tags": [
+      "mobile",
+      "navigation",
+      "concept"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/mobile-navigation-concept/dist/index.html",
@@ -1267,7 +1665,13 @@
     "path": "uiSnippets/ui/navbar-megamenu-dropdown",
     "open": "uiSnippets/ui/navbar-megamenu-dropdown/dist/index.html",
     "source": "https://www.unsection.com/blocks",
-    "description": "Unsection block study. Tailwind Play CDN is for preview only.",
+    "description": "Navbar with an open mega menu, product links, and a featured card. Steal the open-state layout.",
+    "look": "Navbar with an open mega menu, product links, and a featured card. Steal the open-state layout.",
+    "tags": [
+      "navbar",
+      "megamenu",
+      "dropdown"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/navbar-megamenu-dropdown/dist/index.html",
@@ -1283,6 +1687,14 @@
     "open": "uiSnippets/ui/noise-webgl-button-for-web/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/PwzeRwy",
     "description": "was tagged to do this one for web: https://x.com/realvjy/status/1744313436182380722?s=20",
+    "look": "was tagged to do this one for web: https://x.com/realvjy/status/1744313436182380722?s=20",
+    "tags": [
+      "noise",
+      "webgl",
+      "button",
+      "for",
+      "web"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/noise-webgl-button-for-web/dist/index.html",
@@ -1303,13 +1715,18 @@
     "open": "uiSnippets/ui/partial-distortion-logo/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a1d888-1134-7367-914c-f9ea4e4a8b98",
     "description": "PNG logo into an interactive fluid particle animation using WebGL and JavaScript.",
+    "look": "PNG logo into an interactive fluid particle animation using WebGL and JavaScript.",
+    "tags": [
+      "partial",
+      "distortion",
+      "logo"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/partial-distortion-logo/dist/index.html",
       "uiSnippets/ui/partial-distortion-logo/dist/script.js",
       "uiSnippets/ui/partial-distortion-logo/dist/style.css",
       "uiSnippets/ui/partial-distortion-logo/README.md",
-      "uiSnippets/ui/partial-distortion-logo/src/.codepen/pen.config.json",
       "uiSnippets/ui/partial-distortion-logo/src/index.html",
       "uiSnippets/ui/partial-distortion-logo/src/script.js",
       "uiSnippets/ui/partial-distortion-logo/src/style.css"
@@ -1323,7 +1740,13 @@
     "path": "uiSnippets/ui/pen-export-MWRegye",
     "open": "uiSnippets/ui/pen-export-MWRegye/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/MWRegye",
-    "description": "A Pen created on CodePen.",
+    "description": "A Pen created on CodePen.. Reuse the mechanism, not the demo chrome.",
+    "look": "A Pen created on CodePen.. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "pen",
+      "export",
+      "MWRegye"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/pen-export-MWRegye/dist/index.html",
@@ -1341,7 +1764,14 @@
     "path": "uiSnippets/ui/pricing-table-full-dark",
     "open": "uiSnippets/ui/pricing-table-full-dark/dist/index.html",
     "source": "https://www.unsection.com/blocks",
-    "description": "Unsection block study. Tailwind Play CDN is for preview only.",
+    "description": "Three-plan pricing with a feature table. Steal the comparison structure. Use real prices only.",
+    "look": "Three-plan pricing with a feature table. Steal the comparison structure. Use real prices only.",
+    "tags": [
+      "pricing",
+      "table",
+      "full",
+      "dark"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/pricing-table-full-dark/dist/index.html",
@@ -1356,7 +1786,13 @@
     "path": "uiSnippets/ui/product-spotlight-cards",
     "open": "uiSnippets/ui/product-spotlight-cards/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/gbLMWYv",
-    "description": "product spotlight cards 💎",
+    "description": "product spotlight cards 💎. Reuse the mechanism, not the demo chrome.",
+    "look": "product spotlight cards 💎. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "product",
+      "spotlight",
+      "cards"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/product-spotlight-cards/dist/index.html",
@@ -1376,7 +1812,13 @@
     "path": "uiSnippets/ui/progressive-scroll-tricks",
     "open": "uiSnippets/ui/progressive-scroll-tricks/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/EaavNVr",
-    "description": "progressive scroll tricks 🤙",
+    "description": "progressive scroll tricks 🤙. Reuse the mechanism, not the demo chrome.",
+    "look": "progressive scroll tricks 🤙. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "progressive",
+      "scroll",
+      "tricks"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/progressive-scroll-tricks/dist/index.html",
@@ -1397,6 +1839,14 @@
     "open": "uiSnippets/ui/pure-css-radio-button-tiles/dist/index.html",
     "source": "https://codepen.io/caseycallow/pen/yaGQMo",
     "description": "A visual card-based alternative to traditional radio inputs - no JS required. Accessible, cross-browser compatible, and mobile-friendly.",
+    "look": "A visual card-based alternative to traditional radio inputs - no JS required. Accessible, cross-browser compatible, and mobile-friendly.",
+    "tags": [
+      "pure",
+      "css",
+      "radio",
+      "button",
+      "tiles"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/pure-css-radio-button-tiles/dist/index.html",
@@ -1415,6 +1865,13 @@
     "open": "uiSnippets/ui/pure-svg-loader-animation/dist/index.html",
     "source": "https://codepen.io/nikhil8krishnan/pen/rVoXJa",
     "description": "All loaders are animated with pure SVG animation.",
+    "look": "All loaders are animated with pure SVG animation.",
+    "tags": [
+      "pure",
+      "svg",
+      "loader",
+      "animation"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/pure-svg-loader-animation/dist/index.html",
@@ -1432,7 +1889,14 @@
     "path": "uiSnippets/ui/quantity-picker-w-type-number",
     "open": "uiSnippets/ui/quantity-picker-w-type-number/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/vEGobqb",
-    "description": "quantity picker w/ [type=number] 👨‍🍳",
+    "description": "Quantity picker with a number input and step buttons. Keep labels and keyboard support.",
+    "look": "Quantity picker with a number input and step buttons. Keep labels and keyboard support.",
+    "tags": [
+      "quantity",
+      "picker",
+      "type",
+      "number"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/quantity-picker-w-type-number/dist/index.html",
@@ -1452,7 +1916,16 @@
     "path": "uiSnippets/ui/rainbow-button-longer-hue-animation-composition",
     "open": "uiSnippets/ui/rainbow-button-longer-hue-animation-composition/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/GgKdeZJ",
-    "description": "Rainbow button [longer hue + animation-composition]",
+    "description": "Rainbow button [longer hue + animation-composition]. Reuse the mechanism, not the demo chrome.",
+    "look": "Rainbow button [longer hue + animation-composition]. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "rainbow",
+      "button",
+      "longer",
+      "hue",
+      "animation",
+      "composition"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/rainbow-button-longer-hue-animation-composition/dist/index.html",
@@ -1473,6 +1946,12 @@
     "open": "uiSnippets/ui/react-dailyui003landing-page/dist/index.html",
     "source": "https://codepen.io/studiojvla/pen/zBQrWo",
     "description": "Day 3 of the ReactJS DailyUI project. I'm going to be making 100 different React pens over the next 100 days, in order to get better.",
+    "look": "Day 3 of the ReactJS DailyUI project. I'm going to be making 100 different React pens over the next 100 days, in order to get better.",
+    "tags": [
+      "react",
+      "dailyui003landing",
+      "page"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/react-dailyui003landing-page/dist/index.html",
@@ -1492,7 +1971,13 @@
     "path": "uiSnippets/ui/resizable-slide-panels",
     "open": "uiSnippets/ui/resizable-slide-panels/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/NPxxawM",
-    "description": "resizable slide panels 🤙",
+    "description": "resizable slide panels 🤙. Reuse the mechanism, not the demo chrome.",
+    "look": "resizable slide panels 🤙. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "resizable",
+      "slide",
+      "panels"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/resizable-slide-panels/dist/index.html",
@@ -1513,6 +1998,13 @@
     "open": "uiSnippets/ui/responsive-youtube-video-background/dist/index.html",
     "source": "https://codepen.io/ccrch/pen/GgPLVW",
     "description": "This is fully responsive & mobile friendly YouTube video background scaled with 16/9 aspect ratio. Actually bunch of videos - js loads 1 of 4 with different start/end times, then it loops through all the vids.",
+    "look": "This is fully responsive & mobile friendly YouTube video background scaled with 16/9 aspect ratio. Actually bunch of videos - js loads 1 of 4 with different start/end times, then it loops through all the vids.",
+    "tags": [
+      "responsive",
+      "youtube",
+      "video",
+      "background"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/responsive-youtube-video-background/dist/index.html",
@@ -1532,7 +2024,12 @@
     "path": "uiSnippets/ui/reveal-loader",
     "open": "uiSnippets/ui/reveal-loader/dist/index.html",
     "source": "https://codepen.io/sumit011/pen/MYbeabm",
-    "description": "Reveal Loader",
+    "description": "Reveal loader that uncovers the next view. Steal the timing. Keep it short.",
+    "look": "Reveal loader that uncovers the next view. Steal the timing. Keep it short.",
+    "tags": [
+      "reveal",
+      "loader"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/reveal-loader/dist/index.html",
@@ -1551,6 +2048,18 @@
     "open": "uiSnippets/ui/rotating-links-buttons-with-text-placed-on-a-circular-path/dist/index.html",
     "source": "https://codepen.io/natszafraniec/pen/eYMPEaM",
     "description": "I've been seeing this trend quite a lot. A light, uppercase text placed on a circular path with some additional decorative elements - simple shapes, or arrows suggesting it's a call to action. And on top of that, a slow rotation animation, and maybe a little hover state. Cute!",
+    "look": "I've been seeing this trend quite a lot. A light, uppercase text placed on a circular path with some additional decorative elements - simple shapes, or arrows suggesting it's a call to action. And on top of that, a slow rotation animation, and maybe a little hover state. Cute!",
+    "tags": [
+      "rotating",
+      "links",
+      "buttons",
+      "with",
+      "text",
+      "placed",
+      "on",
+      "circular",
+      "path"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/rotating-links-buttons-with-text-placed-on-a-circular-path/dist/index.html",
@@ -1568,7 +2077,15 @@
     "path": "uiSnippets/ui/scroll-driven-layouts-w-shape-outside",
     "open": "uiSnippets/ui/scroll-driven-layouts-w-shape-outside/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/MWRpOva",
-    "description": "Scroll-Driven Layouts w/ shape-outside 🎈",
+    "description": "Scroll-Driven Layouts w/ shape-outside 🎈. Reuse the mechanism, not the demo chrome.",
+    "look": "Scroll-Driven Layouts w/ shape-outside 🎈. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "scroll",
+      "driven",
+      "layouts",
+      "shape",
+      "outside"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/scroll-driven-layouts-w-shape-outside/dist/index.html",
@@ -1588,14 +2105,22 @@
     "path": "uiSnippets/ui/section-color-crossfade-with-opacity-sda",
     "open": "uiSnippets/ui/section-color-crossfade-with-opacity-sda/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a10c28-ad7b-7b25-8f78-364cdaab683c",
-    "description": "section color crossfade with opacity + SDA",
+    "description": "section color crossfade with opacity + SDA. Reuse the mechanism, not the demo chrome.",
+    "look": "section color crossfade with opacity + SDA. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "section",
+      "color",
+      "crossfade",
+      "with",
+      "opacity",
+      "sda"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/section-color-crossfade-with-opacity-sda/dist/index.html",
       "uiSnippets/ui/section-color-crossfade-with-opacity-sda/dist/script.js",
       "uiSnippets/ui/section-color-crossfade-with-opacity-sda/dist/style.css",
       "uiSnippets/ui/section-color-crossfade-with-opacity-sda/README.md",
-      "uiSnippets/ui/section-color-crossfade-with-opacity-sda/src/.codepen/pen.config.json",
       "uiSnippets/ui/section-color-crossfade-with-opacity-sda/src/index.html",
       "uiSnippets/ui/section-color-crossfade-with-opacity-sda/src/script.js",
       "uiSnippets/ui/section-color-crossfade-with-opacity-sda/src/style.css"
@@ -1609,7 +2134,12 @@
     "path": "uiSnippets/ui/share-widget",
     "open": "uiSnippets/ui/share-widget/dist/index.html",
     "source": "https://codepen.io/quinlo/pen/NWdMGmq",
-    "description": "Share Widget",
+    "description": "Share Widget. Reuse the mechanism, not the demo chrome.",
+    "look": "Share Widget. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "share",
+      "widget"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/share-widget/dist/index.html",
@@ -1629,7 +2159,13 @@
     "path": "uiSnippets/ui/simple-404-page",
     "open": "uiSnippets/ui/simple-404-page/dist/index.html",
     "source": "https://codepen.io/akashrajendra/pen/JKKRvQ",
-    "description": "A simple 404 error page with CSS3 Animation",
+    "description": "Simple 404 page with a clear recovery action. Steal the empty-state structure.",
+    "look": "Simple 404 page with a clear recovery action. Steal the empty-state structure.",
+    "tags": [
+      "simple",
+      "404",
+      "page"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/simple-404-page/dist/index.html",
@@ -1650,6 +2186,15 @@
     "open": "uiSnippets/ui/simple-css-waves-mobile-full-width/dist/index.html",
     "source": "https://codepen.io/goodkatz/pen/LYPGxQz",
     "description": "Lightweight animation between header & content. Easy to customize and apply into any website! Works with all devices and screen sizes.",
+    "look": "Lightweight animation between header & content. Easy to customize and apply into any website! Works with all devices and screen sizes.",
+    "tags": [
+      "simple",
+      "css",
+      "waves",
+      "mobile",
+      "full",
+      "width"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/simple-css-waves-mobile-full-width/dist/index.html",
@@ -1667,7 +2212,16 @@
     "path": "uiSnippets/ui/slicecraft_material_pattern_pie_chart_studio",
     "open": "uiSnippets/ui/slicecraft_material_pattern_pie_chart_studio/dist/index.html",
     "source": "https://www.unsection.com/blocks",
-    "description": "Unsection block study. Tailwind Play CDN is for preview only.",
+    "description": "Pie chart studio with material and pattern controls. Use only when the product needs a real chart.",
+    "look": "Pie chart studio with material and pattern controls. Use only when the product needs a real chart.",
+    "tags": [
+      "slicecraft",
+      "material",
+      "pattern",
+      "pie",
+      "chart",
+      "studio"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/slicecraft_material_pattern_pie_chart_studio/dist/index.html",
@@ -1682,7 +2236,19 @@
     "path": "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only",
     "open": "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only/dist/index.html",
     "source": "https://codepen.io/abdelrhmansaid/pen/OJRNOpQ",
-    "description": "Social Media Icons with Popups (HTML + Pure  CSS Only)",
+    "description": "Social Media Icons with Popups (HTML + Pure CSS Only). Reuse the mechanism, not the demo chrome.",
+    "look": "Social Media Icons with Popups (HTML + Pure CSS Only). Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "social",
+      "media",
+      "icons",
+      "with",
+      "popups",
+      "html",
+      "pure",
+      "css",
+      "only"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/social-media-icons-with-popups-html-pure-css-only/dist/index.html",
@@ -1702,7 +2268,15 @@
     "path": "uiSnippets/ui/sticky-window-scroller-w-3d-view",
     "open": "uiSnippets/ui/sticky-window-scroller-w-3d-view/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/bNpjYar",
-    "description": "sticky window scroller w/ 3D view 🧑‍🍳",
+    "description": "sticky window scroller w/ 3D view 🧑‍🍳. Reuse the mechanism, not the demo chrome.",
+    "look": "sticky window scroller w/ 3D view 🧑‍🍳. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "sticky",
+      "window",
+      "scroller",
+      "3d",
+      "view"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/sticky-window-scroller-w-3d-view/dist/index.html",
@@ -1722,7 +2296,16 @@
     "path": "uiSnippets/ui/stripe-landing-page-with-css-grid",
     "open": "uiSnippets/ui/stripe-landing-page-with-css-grid/dist/index.html",
     "source": "https://codepen.io/deadcoder0904/pen/MrLBwG",
-    "description": "Stripe Landing Page with CSS Grid",
+    "description": "Stripe Landing Page with CSS Grid. Reuse the mechanism, not the demo chrome.",
+    "look": "Stripe Landing Page with CSS Grid. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "stripe",
+      "landing",
+      "page",
+      "with",
+      "css",
+      "grid"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/stripe-landing-page-with-css-grid/dist/index.html",
@@ -1740,7 +2323,16 @@
     "path": "uiSnippets/ui/stripe-s-testimonial-widget-in-tailwind-css",
     "open": "uiSnippets/ui/stripe-s-testimonial-widget-in-tailwind-css/dist/index.html",
     "source": "https://codepen.io/adamwathan/pen/QWLEJGr",
-    "description": "Stripe's Testimonial Widget in Tailwind CSS",
+    "description": "Stripe's Testimonial Widget in Tailwind CSS. Reuse the mechanism, not the demo chrome.",
+    "look": "Stripe's Testimonial Widget in Tailwind CSS. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "stripe",
+      "testimonial",
+      "widget",
+      "in",
+      "tailwind",
+      "css"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/stripe-s-testimonial-widget-in-tailwind-css/dist/index.html",
@@ -1756,7 +2348,14 @@
     "path": "uiSnippets/ui/sunrise-to-starry-night",
     "open": "uiSnippets/ui/sunrise-to-starry-night/dist/index.html",
     "source": "https://codepen.io/-ljf/pen/VYbNzvV",
-    "description": "Sunrise to Starry Night",
+    "description": "Sunrise to Starry Night. Reuse the mechanism, not the demo chrome.",
+    "look": "Sunrise to Starry Night. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "sunrise",
+      "to",
+      "starry",
+      "night"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/sunrise-to-starry-night/dist/index.html",
@@ -1774,7 +2373,22 @@
     "path": "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties",
     "open": "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/poGJowE",
-    "description": "SVG Menu Toggle Button with linear(), stroke-box, and individual transform properties 🚀",
+    "description": "SVG Menu Toggle Button with linear(), stroke-box, and individual transform properties 🚀. Reuse the mechanism, not the demo chrome.",
+    "look": "SVG Menu Toggle Button with linear(), stroke-box, and individual transform properties 🚀. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "svg",
+      "menu",
+      "toggle",
+      "button",
+      "with",
+      "linear",
+      "stroke",
+      "box",
+      "and",
+      "individual",
+      "transform",
+      "properties"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/svg-menu-toggle-button-with-linear-stroke-box-and-individual-transform-properties/dist/index.html",
@@ -1795,6 +2409,13 @@
     "open": "uiSnippets/ui/swatch-hover-w-css-gsap/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/mybQbMW",
     "description": "design originally seen on the Dropbox rebrand: https://brand.dropbox.com/color",
+    "look": "design originally seen on the Dropbox rebrand: https://brand.dropbox.com/color",
+    "tags": [
+      "swatch",
+      "hover",
+      "css",
+      "gsap"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/swatch-hover-w-css-gsap/dist/index.html",
@@ -1815,6 +2436,12 @@
     "open": "uiSnippets/ui/tab-bar-navigation/dist/index.html",
     "source": "https://codepen.io/borntofrappe/pen/qwqPwq",
     "description": "Replicate [this particular design](https://dribbble.com/shots/5925052-Google-Bottom-Bar-Navigation-Pattern) for a mobile, or close to mobile, navigation bar.",
+    "look": "Replicate [this particular design](https://dribbble.com/shots/5925052-Google-Bottom-Bar-Navigation-Pattern) for a mobile, or close to mobile, navigation bar.",
+    "tags": [
+      "tab",
+      "bar",
+      "navigation"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/tab-bar-navigation/dist/index.html",
@@ -1834,7 +2461,13 @@
     "path": "uiSnippets/ui/text-intro-animation",
     "open": "uiSnippets/ui/text-intro-animation/dist/index.html",
     "source": "https://codepen.io/natszafraniec/pen/poeMNMM",
-    "description": "A text intro animation with Greensock. Based on the text animation on Superlist - https://superlistapp.com/",
+    "description": "Text intro: lines rise into place. Steal the timing and stagger. Keep copy readable with reduced motion.",
+    "look": "Text intro: lines rise into place. Steal the timing and stagger. Keep copy readable with reduced motion.",
+    "tags": [
+      "text",
+      "intro",
+      "animation"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/text-intro-animation/dist/index.html",
@@ -1854,14 +2487,19 @@
     "path": "uiSnippets/ui/trail-magnet-effect",
     "open": "uiSnippets/ui/trail-magnet-effect/dist/index.html",
     "source": "https://codepen.io/editor/nicholasxdavis/pen/01a173eb-214a-7ede-8435-aba0a2e5918d",
-    "description": "Trail magnet effect",
+    "description": "Trail magnet effect. Reuse the mechanism, not the demo chrome.",
+    "look": "Trail magnet effect. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "trail",
+      "magnet",
+      "effect"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/trail-magnet-effect/dist/index.html",
       "uiSnippets/ui/trail-magnet-effect/dist/script.js",
       "uiSnippets/ui/trail-magnet-effect/dist/style.css",
       "uiSnippets/ui/trail-magnet-effect/README.md",
-      "uiSnippets/ui/trail-magnet-effect/src/.codepen/pen.config.json",
       "uiSnippets/ui/trail-magnet-effect/src/index.html",
       "uiSnippets/ui/trail-magnet-effect/src/script.js",
       "uiSnippets/ui/trail-magnet-effect/src/style.css"
@@ -1876,6 +2514,10 @@
     "open": "uiSnippets/ui/travel/dist/index.html",
     "source": "https://codepen.io/kathykato/pen/MqYVOq",
     "description": "Travel landing page made with Flexbox and CSS Grid.",
+    "look": "Travel landing page made with Flexbox and CSS Grid.",
+    "tags": [
+      "travel"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/travel/dist/index.html",
@@ -1895,7 +2537,11 @@
     "path": "uiSnippets/ui/untitled",
     "open": "uiSnippets/ui/untitled/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/RNGbwWG",
-    "description": "Untitled",
+    "description": "Untitled. Reuse the mechanism, not the demo chrome.",
+    "look": "Untitled. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "untitled"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/untitled/dist/index.html",
@@ -1915,7 +2561,12 @@
     "path": "uiSnippets/ui/waapi-looping",
     "open": "uiSnippets/ui/waapi-looping/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/EaxJwZr",
-    "description": "WAAPI Looping",
+    "description": "WAAPI Looping. Reuse the mechanism, not the demo chrome.",
+    "look": "WAAPI Looping. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "waapi",
+      "looping"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/waapi-looping/dist/index.html",
@@ -1936,6 +2587,14 @@
     "open": "uiSnippets/ui/webkit-animated-text-shadow-pattern/dist/index.html",
     "source": "https://codepen.io/carpenumidium/pen/nVgdez",
     "description": "Uses `-webkit-background-clip: text` & `linear-gradient` to simulate striped text shadow.",
+    "look": "Uses `-webkit-background-clip: text` & `linear-gradient` to simulate striped text shadow.",
+    "tags": [
+      "webkit",
+      "animated",
+      "text",
+      "shadow",
+      "pattern"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/webkit-animated-text-shadow-pattern/dist/index.html",
@@ -1953,7 +2612,13 @@
     "path": "uiSnippets/ui/you-can-scroll",
     "open": "uiSnippets/ui/you-can-scroll/dist/index.html",
     "source": "https://codepen.io/jh3y/pen/MYgaaem",
-    "description": "you can scroll.",
+    "description": "you can scroll.. Reuse the mechanism, not the demo chrome.",
+    "look": "you can scroll.. Reuse the mechanism, not the demo chrome.",
+    "tags": [
+      "you",
+      "can",
+      "scroll"
+    ],
     "hasDist": true,
     "files": [
       "uiSnippets/ui/you-can-scroll/dist/index.html",

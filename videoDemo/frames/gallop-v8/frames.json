@@ -1,0 +1,157 @@
+{
+  "fps": 60,
+  "mode": "cutout",
+  "canvas": [
+    420,
+    320
+  ],
+  "mark": [
+    210.0,
+    160.0,
+    320
+  ],
+  "cycleFrames": 55,
+  "poses": [
+    {
+      "asset": "step1",
+      "file": "pose-001.png",
+      "start": 0,
+      "hold": 5,
+      "bounds": [
+        40,
+        41,
+        354,
+        270
+      ]
+    },
+    {
+      "asset": "step2",
+      "file": "pose-002.png",
+      "start": 5,
+      "hold": 5,
+      "bounds": [
+        48,
+        43,
+        355,
+        246
+      ]
+    },
+    {
+      "asset": "step3",
+      "file": "pose-003.png",
+      "start": 10,
+      "hold": 5,
+      "bounds": [
+        49,
+        41,
+        355,
+        239
+      ]
+    },
+    {
+      "asset": "step4",
+      "file": "pose-004.png",
+      "start": 15,
+      "hold": 5,
+      "bounds": [
+        39,
+        42,
+        358,
+        271
+      ]
+    },
+    {
+      "asset": "step5",
+      "file": "pose-005.png",
+      "start": 20,
+      "hold": 5,
+      "bounds": [
+        40,
+        39,
+        361,
+        270
+      ]
+    },
+    {
+      "asset": "step6",
+      "file": "pose-006.png",
+      "start": 25,
+      "hold": 5,
+      "bounds": [
+        39,
+        40,
+        372,
+        270
+      ]
+    },
+    {
+      "asset": "step7",
+      "file": "pose-007.png",
+      "start": 30,
+      "hold": 5,
+      "bounds": [
+        26,
+        37,
+        373,
+        269
+      ]
+    },
+    {
+      "asset": "step8",
+      "file": "pose-008.png",
+      "start": 35,
+      "hold": 5,
+      "bounds": [
+        18,
+        40,
+        376,
+        269
+      ]
+    },
+    {
+      "asset": "step9",
+      "file": "pose-009.png",
+      "start": 40,
+      "hold": 5,
+      "bounds": [
+        33,
+        37,
+        375,
+        269
+      ]
+    },
+    {
+      "asset": "step10",
+      "file": "pose-010.png",
+      "start": 45,
+      "hold": 5,
+      "bounds": [
+        49,
+        43,
+        367,
+        270
+      ]
+    },
+    {
+      "asset": "step11",
+      "file": "pose-011.png",
+      "start": 50,
+      "hold": 5,
+      "bounds": [
+        48,
+        45,
+        359,
+        271
+      ]
+    }
+  ],
+  "credits": [
+    {
+      "source": "The-Horse-in-Motion-high-res.jpg",
+      "title": "The Horse in Motion high res.jpg",
+      "artist": "Eadweard Muybridge",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File%3AThe%20Horse%20in%20Motion%20high%20res.jpg"
+    }
+  ]
+}

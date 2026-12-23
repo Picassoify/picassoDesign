@@ -1,6 +1,6 @@
 # Counterexamples only
 
-These seven small review copies are **not** style references, templates, source footage or training data. Never pick them in a normal inspiration search. Inspect just the relevant failure and compare it with the approved `picassoVideo/scratch/renders/picasso-launch-v8.mp4`. Use original timing, not compression artifacts, for judgments. All seven keep the full sequence and audio at 640 px wide. Do not distribute them.
+These seven small review copies are **not** style references, templates, source footage or training data. Never pick them in a normal inspiration search. Inspect just the relevant failure and compare it with the approved `videoDemo/renders/picasso-launch-v8.mp4`. Use original timing, not compression artifacts, for judgments. All seven keep the full sequence and audio at 640 px wide. Do not distribute them.
 
 1. [Product proof](avoid-01-product-proof.mp4): Does the first beat show a real action? A generic announcement is weaker than showing the input and what changed.
 2. [Visual noise](avoid-02-visual-noise.mp4): Review the decorative type, palette, reactions and cat handoff. Extra effects cannot repair a contour mismatch. Keep a reference's mechanism only when it helps the viewer follow this edit.
