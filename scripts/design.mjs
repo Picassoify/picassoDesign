@@ -1,26 +1,13 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { taste } from "./taste.mjs";
 import { fileURLToPath } from "node:url";
-import { rank, tokens } from "./search.mjs";
+import { KINDS, groupOf, matchesKind, isSnippet, snippetSources } from "./search.mjs";
+import { loadAssets as loadCatalog, localSources, openCatalog, openRel } from "./catalog.mjs";
+import {price,validMeasurement} from "./bills.mjs";
 
 const scriptRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const KINDS = [
-  "inspiration",
-  "snippet",
-  "ui",
-  "svg",
-  "font",
-  "icon",
-  "texture",
-  "knowledge",
-  "spec",
-  "video",
-  "sfx",
-  "lut",
-  "video-asset",
-];
-
 function existsDir(p) {
   try {
     return fs.statSync(p).isDirectory();
@@ -67,22 +54,30 @@ function loadJson(file, missing) {
 }
 
 function loadAssets(root) {
-  return loadJson(
-    path.join(root, "catalog", "assets.json"),
-    "catalog/assets.json missing. Run: node scripts/build-catalog.mjs"
-  );
+  const file = path.join(root, "catalog", "assets.json");
+  if (!fs.existsSync(file)) fail("catalog/assets.json missing. Run: node scripts/build-catalog.mjs");
+  return loadCatalog(root);
 }
 
-function groupOf(asset) {
-  if (asset.kind === "ui" || asset.kind === "svg") return asset.kind;
-  if (asset.kind === "snippet") return String(asset.id || "").split(":")[1] || "snippet";
-  return asset.kind;
-}
-
-function matchesKind(asset, kind) {
-  if (!kind) return true;
-  if (kind === "snippet") return groupOf(asset) === "ui" || groupOf(asset) === "svg" || asset.kind === "snippet";
-  return groupOf(asset) === kind || asset.kind === kind;
+function existingFiles(root) {
+  const set = new Set();
+  function walk(dir) {
+    let entries;
+    try {
+      entries = fs.readdirSync(dir, { withFileTypes: true });
+    } catch {
+      return;
+    }
+    for (const entry of entries) {
+      if (entry.name === "node_modules" || entry.name === ".git" || entry.name === "scratch") continue;
+      const full = path.join(dir, entry.name);
+      const rel = path.relative(root, full).split(path.sep).join("/");
+      set.add(rel);
+      if (entry.isDirectory()) walk(full);
+    }
+  }
+  walk(root);
+  return set;
 }
 
 function print(data) {
@@ -108,78 +103,6 @@ function parseArgs(argv) {
   return args;
 }
 
-function isSnippet(asset) {
-  return asset.kind === "snippet" || asset.kind === "ui" || asset.kind === "svg" || asset.hasDist;
-}
-
-function snippetSources(asset) {
-  const files = (asset.files || []).filter((file) => /\/(src|dist)\/[^/]+\.(js|ts|css|scss|html|svg|jsx|tsx)$/i.test(file));
-  const dist = files.filter((file) => /\/dist\//i.test(file));
-  const src = files.filter((file) => /\/src\//i.test(file));
-  return [...dist, ...src].slice(0, 8);
-}
-
-function openRel(asset) {
-  if (asset.open) return asset.open;
-  if (asset.notes) return asset.path;
-  if (isSnippet(asset) && !/\.[a-z0-9]+$/i.test(asset.path || "")) {
-    return `${asset.path}/dist/index.html`;
-  }
-  return asset.path;
-}
-
-function resultRow(root, asset, s) {
-  const open = openRel(asset);
-  const look = asset.look || asset.description || asset.title || "";
-  const row = {
-    score: s,
-    id: asset.id,
-    kind: groupOf(asset),
-    path: path.join(root, asset.path),
-    rel: asset.path,
-    open: path.join(root, open),
-    name: asset.name || asset.family || asset.title,
-    description: asset.description || asset.title || "",
-    look,
-    source: asset.source || undefined,
-  };
-  if (asset.notes) row.notes = path.join(root, asset.notes);
-  if (isSnippet(asset)) {
-    row.sources = snippetSources(asset).map((file) => path.join(root, file));
-    row.reuse = "Read sources. Extract the mechanism. Rebuild with this project's copy, type, and color. Do not paste demo chrome.";
-  }
-  return row;
-}
-
-const SPEC_ALIASES = {
-  og: "open-graph",
-  opengraph: "open-graph",
-  "open-graph": "open-graph",
-  play: "google-play",
-  google: "google-play",
-  "google-play": "google-play",
-  favicon: "favicon",
-  youtube: "youtube",
-  apple: "apple-app-store",
-  ios: "apple-app-store",
-  "app-store": "apple-app-store",
-  chrome: "chrome-web-store",
-  cws: "chrome-web-store",
-  social: "social",
-};
-
-function matchSpecs(files, key) {
-  if (!key) return files;
-  const alias = SPEC_ALIASES[key] || key;
-  const stemOf = (file) => file.toLowerCase().replace(/\.json$/i, "");
-  const exact = files.filter((file) => stemOf(file) === alias || file.toLowerCase() === alias);
-  if (exact.length) return exact;
-  const prefix = files.filter((file) => stemOf(file).startsWith(alias) || file.toLowerCase().startsWith(alias));
-  if (prefix.length) return prefix;
-  if (alias.length >= 4) return files.filter((file) => file.toLowerCase().includes(alias));
-  return [];
-}
-
 function doctor(root) {
   const issues = [];
   const indexFile = path.join(root, "catalog", "index.json");
@@ -187,7 +110,8 @@ function doctor(root) {
   if (!fs.existsSync(indexFile)) issues.push("catalog/index.json missing");
   if (!fs.existsSync(assetsFile)) issues.push("catalog/assets.json missing");
   const index = fs.existsSync(indexFile) ? JSON.parse(fs.readFileSync(indexFile, "utf8")) : { collections: {} };
-  const assets = fs.existsSync(assetsFile) ? JSON.parse(fs.readFileSync(assetsFile, "utf8")) : [];
+  const assets = fs.existsSync(assetsFile) ? loadAssets(root) : [];
+  const files = existingFiles(root);
   const counts = {};
   for (const asset of assets) {
     const kind = groupOf(asset);
@@ -201,7 +125,6 @@ function doctor(root) {
     icon: index.collections?.icons?.count,
     texture: index.collections?.textures?.count,
     knowledge: index.collections?.knowledge?.count,
-    spec: index.collections?.specs?.count,
     video: index.collections?.videoInspiration?.count,
   };
   for (const [kind, count] of Object.entries(expected)) {
@@ -209,10 +132,30 @@ function doctor(root) {
       issues.push(`catalog ${kind} count ${counts[kind] || 0} != index ${count}`);
     }
   }
-  const missing = assets.filter((asset) => !fs.existsSync(path.join(root, asset.path))).slice(0, 8);
+  const collections = {
+    "inspiration.json": counts.inspiration,
+    "ui-snippets.json": counts.ui,
+    "svg-snippets.json": counts.svg,
+    "fonts.json": counts.font,
+    "icons.json": counts.icon,
+    "textures.json": counts.texture,
+    "knowledge.json": counts.knowledge,
+  };
+  for (const [name, count] of Object.entries(collections)) {
+    const file = path.join(root, "catalog", name);
+    if (!fs.existsSync(file)) {
+      issues.push(`catalog/${name} missing`);
+      continue;
+    }
+    const rows = JSON.parse(fs.readFileSync(file, "utf8"));
+    if (!Array.isArray(rows) || rows.length !== count) {
+      issues.push(`catalog/${name} count ${Array.isArray(rows) ? rows.length : "invalid"} != ${count}`);
+    }
+  }
+  const missing = assets.filter((asset) => !files.has(asset.path)).slice(0, 8);
   if (missing.length) issues.push(`missing files: ${missing.map((a) => a.path).join(", ")}`);
   const brokenSnippets = assets
-    .filter((asset) => (asset.kind === "ui" || asset.kind === "svg") && asset.open && !fs.existsSync(path.join(root, asset.open)))
+    .filter((asset) => (asset.kind === "ui" || asset.kind === "svg") && asset.open && !files.has(asset.open))
     .slice(0, 8);
   if (brokenSnippets.length) issues.push(`snippet open missing: ${brokenSnippets.map((a) => a.open).join(", ")}`);
   const silentSources = assets.filter((asset) => asset.kind === "ui" || asset.kind === "svg").filter((asset) => snippetSources(asset).length === 0);
@@ -222,18 +165,32 @@ function doctor(root) {
   const fonts = loadJson(path.join(root, "catalog", "fonts.json"), "catalog/fonts.json missing");
   for (const font of fonts) {
     for (const file of font.files || []) {
-      if (!fs.existsSync(path.join(root, file))) issues.push(`missing font file ${file}`);
+      if (!files.has(file)) issues.push(`missing font file ${file}`);
     }
-    if (!font.license || !fs.existsSync(path.join(root, font.license))) {
+    if (!font.license || !files.has(font.license)) {
       issues.push(`missing font license for ${font.family}`);
     }
   }
+  const weak = assets.filter(asset=>!["look","use","avoid","fits","verdict"].every(k=>asset[k]));
+  if (weak.length) issues.push(`incomplete cards: ${weak.slice(0,8).map(a=>a.path).join(", ")}`);
+  const unpriced = assets.filter(asset=>!validMeasurement(asset) || asset.read && !files.has(asset.read.path));
+  if (unpriced.length) issues.push(`invalid bills: ${unpriced.slice(0,8).map(a=>a.path).join(", ")}`);
+  if (new Set(assets.map(a=>a.id)).size !== assets.length) issues.push("Duplicate catalog IDs");
+  const placeholders = assets.filter((asset) => /Shared video or demo asset\.|color grade LUT\./i.test(`${asset.look || ""} ${asset.description || ""} ${asset.use || ""}`));
+  if (placeholders.length) issues.push(`placeholder catalog cards: ${placeholders.slice(0, 8).map((a) => a.path).join(", ")}`);
   if (assets.some((asset) => String(asset.path || "").includes("discouragement"))) {
     issues.push("discouragement copies must stay out of the searchable catalog");
   }
   const required = [
     "scripts/build-catalog.mjs",
+    "scripts/write-cards.mjs",
+    "scripts/write-looks.mjs",
+    "scripts/parse-phosphor.mjs",
     "skills/picasso-design/SKILL.md",
+    "catalog/cards.json",
+    "catalog/looks.json",
+    "catalog/media-looks.json",
+    "catalog/phosphor.json",
     "fonts/manrope/Manrope[wght].ttf",
     "videoInspiration/refs",
     "videoEssentials/videoSfx",
@@ -286,28 +243,24 @@ try {
     const collections = loadJson(path.join(root, "catalog", "index.json"), "catalog/index.json missing");
     if (!kind) print(collections);
     else {
-      const assets = loadAssets(root).filter((a) => matchesKind(a, kind));
+      const assets = kind==="spec" ? (await taste(root)).specSearch("",args.limit).results :
+        loadAssets(root).filter((a) => matchesKind(a, kind));
       print(
         assets.slice(0, args.limit).map((a) => ({
           id: a.id,
           kind: groupOf(a),
           path: a.path,
           name: a.name || a.family || a.title,
-          description: a.description || a.title || "",
+          look: a.look || a.description || a.title || "",
+          use: a.use,
+          verdict: a.verdict,
         }))
       );
     }
   } else if (cmd === "search") {
     const query = args._.slice(1).join(" ").trim();
     if (!query) fail('usage: node scripts/design.mjs search "food hero"');
-    const ranked = rank(
-      loadAssets(root).filter((asset) => matchesKind(asset, args.kind)),
-      query,
-      groupOf,
-      args.limit,
-      !args.kind
-    ).map(({ asset, score: s }) => resultRow(root, asset, s));
-    print({ query, kind: args.kind, terms: tokens(query), count: ranked.length, results: ranked });
+    print(args.kind==="spec" ? (await taste(root)).specSearch(query,args.limit) : openCatalog(root)(query, args.kind, args.limit));
   } else if (cmd === "reuse") {
     const key = args._.slice(1).join(" ").trim();
     if (!key) fail("usage: node scripts/design.mjs reuse <id-or-path>");
@@ -319,8 +272,8 @@ try {
       assets.find((a) => a.name === key);
     if (!hit) fail(`no asset matched: ${key}`);
     if (!isSnippet(hit)) fail(`reuse is for ui and svg snippets: ${key}`);
-    const sources = snippetSources(hit).map((file) => {
-      const abs = path.join(root, file);
+    const sources = localSources(root, hit).map((abs) => {
+      const file = path.relative(root, abs).split(path.sep).join("/");
       const text = fs.existsSync(abs) ? fs.readFileSync(abs, "utf8") : "";
       return { file: abs, rel: file, exists: fs.existsSync(abs), excerpt: text.slice(0, 1200) };
     });
@@ -336,15 +289,19 @@ try {
   } else if (cmd === "get") {
     const key = args._.slice(1).join(" ").trim();
     if (!key) fail("usage: node scripts/design.mjs get <id-or-path>");
-    const assets = loadAssets(root);
     const normalized = key.replace(/\\/g, "/");
-    const hit =
-      assets.find((a) => a.id === key) ||
-      assets.find((a) => a.path === normalized) ||
+    if (/^spec[:/]/.test(normalized)) {
+      const hit = (await taste(root)).specSearch(normalized.slice(5)).results[0];
+      if (!hit) fail("Unknown Taste spec: "+key);
+      print({...hit,abs:hit.open,exists:true});
+      process.exit(0);
+    }
+    const assets = loadAssets(root);
+    const hit = assets.find((a) => a.id === key) || assets.find((a) => a.path === normalized) ||
       assets.find((a) => a.name === key || a.family === key);
     if (!hit) fail(`no asset matched: ${key}`);
     const abs = path.join(root, hit.path);
-    print({ ...hit, kind: groupOf(hit), abs, exists: fs.existsSync(abs) });
+    print(price({ ...hit, kind: groupOf(hit), abs, exists: fs.existsSync(abs) },hit,file=>path.join(root,file)));
   } else if (cmd === "font") {
     const key = (args._[1] || "").toLowerCase();
     const fonts = loadJson(path.join(root, "catalog", "fonts.json"), "catalog/fonts.json missing");
@@ -356,18 +313,7 @@ try {
       }))
     );
   } else if (cmd === "spec") {
-    const key = (args._[1] || "").toLowerCase();
-    const dir = path.join(root, "specs");
-    const files = fs.readdirSync(dir).filter((f) => f.endsWith(".json"));
-    const hits = matchSpecs(files, key);
-    if (key && !hits.length) fail(`no spec matched: ${key}`);
-    print(
-      hits.map((f) => ({
-        file: f,
-        abs: path.join(dir, f),
-        spec: JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")),
-      }))
-    );
+    print((await taste(root)).specs(args._.slice(1).join(" ")));
   } else if (cmd === "doctor") {
     const report = doctor(root);
     print(report);

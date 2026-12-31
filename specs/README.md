@@ -1,21 +1,3 @@
-# Platform specs
+# Platform sizes
 
-Machine-readable sizes live in the JSON files next to this note.
-
-Each file records:
-
-- platform
-- asset type
-- required or recommended size
-- format
-- source URL
-- verified date
-
-If a platform page and this file disagree, the platform page wins. Recheck before a store submission.
-
-Search:
-
-```bash
-node scripts/design.mjs spec chrome
-node scripts/design.mjs spec og
-```
+Taste owns the [platform data](https://github.com/Picassoify/picassoTaste/tree/main/skills/picasso-taste/specs). Run `node projectPicasso spec og` for an offline lookup from the installed bundle. With a sibling Taste checkout, `node scripts/design.mjs spec og` still works. Check the source and verification date before submitting store art.

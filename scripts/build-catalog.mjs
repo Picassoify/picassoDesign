@@ -2,6 +2,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { spawnSync } from "node:child_process";
+import { localSources, optionalMaster } from "./catalog.mjs";
+import { imagePath, validMeasurement, visionRule, visionTokens } from "./bills.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const catalogDir = path.join(root, "catalog");
@@ -109,6 +112,25 @@ function collectionNote(relPath) {
 }
 
 const notes = readJson(path.join(catalogDir, "notes.json"), { collections: {}, assets: {} });
+const cards = readJson(path.join(catalogDir, "cards.json"), null);
+const phosphor = readJson(path.join(catalogDir, "phosphor.json"), {});
+if (!cards) throw new Error("catalog/cards.json missing. Run: node scripts/write-looks.mjs && node scripts/parse-phosphor.mjs && node scripts/write-cards.mjs");
+
+function applyCard(asset) {
+  const card = cards[asset.path] || cards[asset.open] || null;
+  if (!card) return asset;
+  asset.look = card.look;
+  asset.description = card.look;
+  asset.use = card.use;
+  asset.avoid = card.avoid;
+  asset.fits = card.fits;
+  asset.verdict = card.verdict;
+  return asset;
+}
+
+function writeJson(file, data) {
+  fs.writeFileSync(file, JSON.stringify(data));
+}
 
 function describe(relPath, fallback) {
   if (notes.assets?.[relPath]) return notes.assets[relPath];
@@ -135,10 +157,10 @@ function mediaMeta(relPath) {
   else if (parts.includes("fxpacks")) family = "video fx pack";
   else if (parts.includes("memes")) family = "meme clip";
   const aliases = [];
-  if (/click|button|tap|select/.test(words)) aliases.push("click tap button ui");
-  if (/swipe|transition|riser/.test(words)) aliases.push("whoosh swipe transition");
-  if (/toggle/.test(words)) aliases.push("toggle switch");
-  if (/type/.test(words)) aliases.push("keyboard type");
+  if (/\b(click|button|tap|select)\b/.test(words)) aliases.push("click tap button ui");
+  if (/\b(swipe|transition|riser)\b/.test(words)) aliases.push("whoosh swipe transition");
+  if (/\btoggle\b/.test(words)) aliases.push("toggle switch");
+  if (/\btype\b/.test(words)) aliases.push("keyboard type");
   if (/\.cube$/i.test(relPath)) aliases.push("lut color grade");
   return {
     description: describe(relPath, `${family}: ${words}. ${aliases.join(" ")}`.trim()),
@@ -165,20 +187,20 @@ const inspiration = inspirationFiles.map((file) => {
     open: r,
     tags: parts.slice(1, -1),
   };
-});
+}).map(applyCard);
 
 const uiSnippets = fs.existsSync(path.join(root, "uiSnippets", "ui"))
   ? fs
       .readdirSync(path.join(root, "uiSnippets", "ui"), { withFileTypes: true })
       .filter((d) => d.isDirectory())
-      .map((d) => snippetMeta(path.join(root, "uiSnippets", "ui", d.name)))
+      .map((d) => applyCard(snippetMeta(path.join(root, "uiSnippets", "ui", d.name))))
   : [];
 
 const svgSnippets = fs.existsSync(path.join(root, "svgSnippets", "svg"))
   ? fs
       .readdirSync(path.join(root, "svgSnippets", "svg"), { withFileTypes: true })
       .filter((d) => d.isDirectory())
-      .map((d) => snippetMeta(path.join(root, "svgSnippets", "svg", d.name)))
+      .map((d) => applyCard(snippetMeta(path.join(root, "svgSnippets", "svg", d.name))))
   : [];
 
 const fonts = [];
@@ -199,6 +221,7 @@ if (fs.existsSync(path.join(root, "fonts"))) {
       licenseName: license ? "OFL-1.1" : "unknown",
       description: describe(`fonts/${family.name}`, `${family.name} font family`),
     });
+    applyCard(fonts.at(-1));
   }
 }
 
@@ -207,14 +230,16 @@ const icons = walk(path.join(root, "icons"))
   .map((file) => {
     const r = rel(file);
     const name = path.basename(file, ".svg");
-    return {
+    const stem = name.replace(/-thin$/, "");
+    const meta = phosphor[stem] || {};
+    return applyCard({
       id: `icon:${name}`,
       kind: "icon",
       name,
       path: r,
       set: r.split("/")[1] || "icons",
-      tags: name.split("-"),
-    };
+      tags: [...new Set([...(meta.tags || []), ...(meta.categories || []), ...name.split("-")])],
+    });
   });
 
 const textures = walk(path.join(root, "textures"))
@@ -228,7 +253,7 @@ const textures = walk(path.join(root, "textures"))
       path: r,
       description: describe(r, "tileable or overlay texture"),
     };
-  });
+  }).map(applyCard);
 
 const knowledge = walk(path.join(root, "knowledge")).map((file) => {
   const r = rel(file);
@@ -244,7 +269,7 @@ const knowledge = walk(path.join(root, "knowledge")).map((file) => {
         : "design knowledge diagram"
     ),
   };
-});
+}).map(applyCard);
 
 const videoRefs = [];
 const videoRoot = path.join(root, "videoInspiration", "refs");
@@ -264,39 +289,43 @@ if (fs.existsSync(videoRoot)) {
       open: `videoInspiration/refs/${dir.name}/sheet.jpg`,
       tags: [meta.kind, "video", "inspiration"].filter(Boolean),
     });
+    applyCard(videoRefs.at(-1));
   }
 }
 
+const mediaLooks = readJson(path.join(catalogDir, "media-looks.json"), {});
 const videoAssets = [];
+function addVideoAsset(file) {
+  const r = rel(file);
+  const ext = path.extname(file).toLowerCase();
+  const meta = mediaMeta(r);
+  const asset = {
+    id: `video-asset:${slug(r)}`,
+    kind: ext === ".cube" ? "lut" : r.startsWith("videoEssentials/videoSfx/") && [".mp3", ".wav"].includes(ext) ? "sfx" : "video-asset",
+    name: path.basename(file),
+    path: r,
+    description: meta.description,
+    tags: meta.tags,
+  };
+  if (fs.statSync(file).size > 25 * 1024 * 1024) asset.localOnly = true;
+  videoAssets.push(asset);
+  applyCard(asset);
+}
 for (const folder of ["videoEssentials/videoSfx", "videoEssentials/memes", "videoEssentials/fxpacks", "videoDemo", "curationExamples"]) {
   for (const file of walk(path.join(root, folder))) {
     const ext = path.extname(file).toLowerCase();
     if (![".mp3", ".wav", ".mp4", ".cube", ".png", ".jpg", ".jpeg", ".webp", ".ttf"].includes(ext)) continue;
-    if (fs.statSync(file).size > 25 * 1024 * 1024) continue;
-    const r = rel(file);
-    const meta = mediaMeta(r);
-    videoAssets.push({
-      id: `video-asset:${slug(r)}`,
-      kind: ext === ".cube" ? "lut" : [".mp3", ".wav"].includes(ext) ? "sfx" : "video-asset",
-      name: path.basename(file),
-      path: r,
-      description: meta.description,
-      tags: meta.tags,
-    });
+    addVideoAsset(file);
   }
 }
-
-const specs = walk(path.join(root, "specs"))
-  .filter((f) => f.endsWith(".json") || f.endsWith(".md"))
-  .map((file) => {
-    const r = rel(file);
-    return {
-      id: `spec:${slug(path.basename(file, path.extname(file)))}`,
-      kind: "spec",
-      name: path.basename(file),
-      path: r,
-    };
-  });
+const cataloged = new Set(videoAssets.map((asset) => asset.path));
+for (const r of Object.keys(mediaLooks)) {
+  if (cataloged.has(r)) continue;
+  const file = path.join(root, r);
+  if (optionalMaster(r) && !fs.existsSync(file)) continue;
+  if (!fs.existsSync(file)) throw new Error(`media look file missing: ${r}`);
+  addVideoAsset(file);
+}
 
 fs.mkdirSync(catalogDir, { recursive: true });
 
@@ -336,11 +365,6 @@ const collections = {
     count: knowledge.length,
     use: "Read the markdown notes first, then open the image if needed.",
   },
-  specs: {
-    path: "specs",
-    count: specs.length,
-    use: "Platform sizes and formats. Check verified date before shipping.",
-  },
   videoInspiration: {
     path: "videoInspiration/refs",
     count: videoRefs.length,
@@ -354,7 +378,7 @@ const collections = {
   videoDemo: {
     path: "videoDemo",
     count: videoAssets.filter((asset) => String(asset.path).startsWith("videoDemo/")).length,
-    use: "Shared demo stills, plates, poses, and approved films under 25 MiB. Scratch is output only.",
+    use: "Shared demo stills, plates, poses, and approved films. Files over 25 MiB stay local-only. Scratch is output only.",
   },
 };
 
@@ -381,20 +405,78 @@ const assets = [
   ...icons,
   ...textures,
   ...knowledge,
-  ...specs,
   ...videoRefs,
   ...videoAssets,
 ];
 
-fs.writeFileSync(path.join(catalogDir, "index.json"), JSON.stringify(index, null, 2));
-fs.writeFileSync(path.join(catalogDir, "inspiration.json"), JSON.stringify(inspiration, null, 2));
-fs.writeFileSync(path.join(catalogDir, "ui-snippets.json"), JSON.stringify(uiSnippets, null, 2));
-fs.writeFileSync(path.join(catalogDir, "svg-snippets.json"), JSON.stringify(svgSnippets, null, 2));
-fs.writeFileSync(path.join(catalogDir, "fonts.json"), JSON.stringify(fonts, null, 2));
-fs.writeFileSync(path.join(catalogDir, "icons.json"), JSON.stringify(icons, null, 2));
-fs.writeFileSync(path.join(catalogDir, "textures.json"), JSON.stringify(textures, null, 2));
-fs.writeFileSync(path.join(catalogDir, "knowledge.json"), JSON.stringify(knowledge, null, 2));
-fs.writeFileSync(path.join(catalogDir, "assets.json"), JSON.stringify(assets, null, 2));
+const missingCards = assets.filter(asset => !["look","use","avoid","fits","verdict"].every(key => asset[key]));
+if (missingCards.length) {
+  throw new Error(`Missing cards for ${missingCards.length} assets: ${missingCards.slice(0, 8).map((a) => a.path).join(", ")}`);
+}
+const placeholders = assets.filter((asset) => /Shared video or demo asset\.|color grade LUT\./i.test(`${asset.look || ""} ${asset.description || ""}`));
+if (placeholders.length) {
+  throw new Error(`Placeholder cards for ${placeholders.length} assets: ${placeholders.slice(0, 8).map((a) => a.path).join(", ")}`);
+}
+
+// Keep measurement and source deduplication off the search path, including the Worker.
+const requests = new Map();
+// Prefer a real state change over an empty demo entry point. Never execute a snippet.
+function evidence(file) {
+  const full = path.join(root,file);
+  if (fs.statSync(full).size > 256*1024) return {};
+  const rules = /addEventListener\s*\(|classList\.|aria-(?:expanded|checked|selected)|:checked|:has\(|:focus-visible|:hover|rotate\(|translate[XY]?\(|scroll-snap|@keyframes|pointer(?:down|move|up)|requestAnimationFrame|prefers-reduced-motion/gi;
+  const hits = new Map();
+  for (const [i,line] of fs.readFileSync(full,"utf8").split(/\r?\n/).entries()) {
+    for (const match of line.match(rules) || []) {
+      if (!hits.has(match)) hits.set(match,i+1);
+      if (hits.size === 4) return Object.fromEntries(hits);
+    }
+  }
+  return Object.fromEntries(hits);
+}
+for (const asset of assets) {
+  const file = asset.open || asset.path;
+  if (imagePath(file)) requests.set(file, true);
+  if (asset.kind === "ui" || asset.kind === "svg") {
+    asset.sourceFiles = localSources(root,asset).map(rel);
+    if (!asset.sourceFiles.length) throw new Error("Missing sources: " + file);
+  }
+  const sources = asset.sourceFiles?.map(path => ({path, lines:evidence(path)}));
+  const source = sources?.find(item => Object.keys(item.lines).length);
+  const read = asset.notes || asset.license || source?.path || (/\.(md|html)$/i.test(file) ? file : null);
+  if (read) {
+    requests.set(read,false);
+    asset.read = source || {path:read};
+  }
+}
+const win = process.platform === "win32";
+const measured = spawnSync(win ? "py" : "python3", [...(win ? ["-3"] : []), path.join(root,"scripts","measure.py")], {
+  input:JSON.stringify([...requests].map(([path,image]) => ({path,image}))), encoding:"utf8", maxBuffer:8*1024*1024,
+});
+if (measured.error || measured.status !== 0) {
+  throw new Error("Catalog measurements require Python, Pillow and tiktoken. " + (measured.error || measured.stderr));
+}
+const metrics = JSON.parse(measured.stdout);
+for (const asset of assets) {
+  const file = asset.open || asset.path;
+  if (imagePath(file)) {
+    Object.assign(asset,metrics[file]);
+    asset.visionTokens = visionTokens(asset.width,asset.height);
+  }
+  if (asset.read) Object.assign(asset.read, metrics[asset.read.path]);
+  if (!validMeasurement(asset)) throw new Error("Invalid measurement: " + file);
+}
+index.billing = {vision:visionRule, text:"o200k_base", images:assets.filter(a=>a.visionTokens).length};
+index.publicAssets = assets.filter(a=>!a.localOnly).length;
+writeJson(path.join(catalogDir, "index.json"), index);
+writeJson(path.join(catalogDir, "inspiration.json"), inspiration);
+writeJson(path.join(catalogDir, "ui-snippets.json"), uiSnippets);
+writeJson(path.join(catalogDir, "svg-snippets.json"), svgSnippets);
+writeJson(path.join(catalogDir, "fonts.json"), fonts);
+writeJson(path.join(catalogDir, "icons.json"), icons);
+writeJson(path.join(catalogDir, "textures.json"), textures);
+writeJson(path.join(catalogDir, "knowledge.json"), knowledge);
+writeJson(path.join(catalogDir, "assets.json"), assets);
 
 console.log(
   JSON.stringify(
@@ -406,7 +488,6 @@ console.log(
       icons: icons.length,
       textures: textures.length,
       knowledge: knowledge.length,
-      specs: specs.length,
       videoRefs: videoRefs.length,
       videoAssets: videoAssets.length,
       assets: assets.length,

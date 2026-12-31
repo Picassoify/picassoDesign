@@ -1,6 +1,6 @@
 # Agents working in picassoDesign
 
-First install is [projectPicasso](https://github.com/Picassoify/projectPicasso): `npx picassoify setup`. This library is read-only during generation.
+From the workspace, clone [projectPicasso](https://github.com/Picassoify/projectPicasso) once with `git clone https://github.com/Picassoify/projectPicasso.git`, then run `node projectPicasso setup`. This library is read-only during generation.
 
 ## Start here
 
@@ -21,7 +21,7 @@ First install is [projectPicasso](https://github.com/Picassoify/projectPicasso):
 - Need a design principle: `knowledge`
 - Need a page production check: `knowledge/interface.md`, then Taste `interface-production.md`
 - Need copy that does not sound generated: `knowledge/copy.md`, then Taste `unslop.md`
-- Need a store or social size: `specs`
+- Use Taste for a store or social size with `node projectPicasso spec social`
 - Need a video reference: `videoInspiration/refs`, then `notes.md` and `sheet.jpg`
 - Need a sound, LUT, or FX: `videoEssentials`
 

@@ -1,3 +1,43 @@
+export const KINDS = [
+  "inspiration",
+  "snippet",
+  "ui",
+  "svg",
+  "font",
+  "icon",
+  "texture",
+  "knowledge",
+  "spec",
+  "video",
+  "sfx",
+  "lut",
+  "video-asset",
+];
+
+export function groupOf(asset) {
+  if (asset.kind === "ui" || asset.kind === "svg") return asset.kind;
+  if (asset.kind === "snippet") return String(asset.id || "").split(":")[1] || "snippet";
+  return asset.kind;
+}
+
+export function matchesKind(asset, kind) {
+  if (!kind) return true;
+  if (kind === "snippet") return groupOf(asset) === "ui" || groupOf(asset) === "svg" || asset.kind === "snippet";
+  return groupOf(asset) === kind || asset.kind === kind;
+}
+
+export function isSnippet(asset) {
+  return asset.kind === "snippet" || asset.kind === "ui" || asset.kind === "svg" || asset.hasDist;
+}
+
+export function snippetSources(asset) {
+  if (asset.sourceFiles) return asset.sourceFiles;
+  const files = (asset.files || []).filter((file) => /\/(src|dist)\/[^/]+\.(js|ts|css|scss|html|svg|jsx|tsx)$/i.test(file));
+  const dist = files.filter((file) => /\/dist\//i.test(file));
+  const src = files.filter((file) => /\/src\//i.test(file));
+  return [...dist, ...src].slice(0, 8);
+}
+
 const SYNONYMS = {
   whoosh: ["swipe", "transition", "riser", "swoosh"],
   swoosh: ["swipe", "transition", "whoosh"],
@@ -44,29 +84,22 @@ const SYNONYMS = {
 export function tokens(query) {
   return query
     .toLowerCase()
-    .split(/[^a-z0-9+]+/)
+    .split(/[^\p{L}\p{N}+]+/u)
     .filter(Boolean);
 }
 
 export function hasTerm(text, term) {
-  if (!text || !term) return false;
-  const escaped = String(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  return new RegExp(`(?:^|[^a-z0-9+])${escaped}(?:[^a-z0-9+]|$)`, "i").test(String(text));
+  return Boolean(text && term && tokens(String(text)).includes(term.toLowerCase()));
 }
 
 export function expandTerms(terms) {
-  const expanded = [];
-  const seen = new Set();
+  const seen = new Set(terms);
+  const expanded = [...seen].map(term => ({ term, weight: 1, source: term }));
   for (const term of terms) {
-    if (!seen.has(term)) {
-      expanded.push({ term, weight: 1, source: term });
-      seen.add(term);
-    }
-    for (const alias of SYNONYMS[term] || []) {
-      if (!seen.has(alias)) {
-        expanded.push({ term: alias, weight: 0.45, source: term });
-        seen.add(alias);
-      }
+    const synonyms = Object.hasOwn(SYNONYMS, term) ? SYNONYMS[term] : [];
+    for (const alias of synonyms) {
+      if (!seen.has(alias)) expanded.push({ term: alias, weight: .45, source: term });
+      seen.add(alias);
     }
   }
   return expanded;
@@ -85,6 +118,10 @@ export function haystack(asset, groupOf) {
     asset.family,
     asset.description,
     asset.look,
+    asset.use,
+    asset.avoid,
+    asset.fits,
+    asset.verdict,
     asset.set,
     asset.source,
     ...(asset.tags || []),
@@ -95,35 +132,48 @@ export function haystack(asset, groupOf) {
     .toLowerCase();
 }
 
-export function score(asset, terms, groupOf) {
-  const text = haystack(asset, groupOf);
+function covered(words, term) {
+  return words.has(term) || (Object.hasOwn(SYNONYMS, term) && SYNONYMS[term].some(alias => words.has(alias)));
+}
+
+export function missingTerms(asset, terms) {
+  const words = new Set(tokens(haystack(asset, groupOf)));
+  return terms.filter(term => !covered(words, term));
+}
+
+export function score(asset, terms, groupOf, expanded = expandTerms(terms)) {
+  if (!terms.length || /(?:^|[\\/])discouragement(?:[\\/]|$)/i.test(asset.path || "")) return 0;
+  const words = new Set(tokens(haystack(asset, groupOf)));
+  // Collection bonuses and penalties only break ties between actual matches.
+  if (!expanded.some(({term}) => words.has(term))) return 0;
   const name = (asset.name || asset.family || asset.title || "").toLowerCase();
-  const description = (asset.description || "").toLowerCase();
   const pathText = (asset.path || "").toLowerCase();
-  const tags = (asset.tags || []).map((tag) => String(tag).toLowerCase());
+  const names = new Set(tokens(name));
+  const description = new Set(tokens([asset.description, asset.look, asset.use, asset.fits].filter(Boolean).join(" ")));
+  const paths = new Set(tokens(pathText));
+  const tags = new Set(tokens((asset.tags || []).join(" ")));
   let s = 0;
-  let hits = 0;
-  for (const { term, weight } of expandTerms(terms)) {
-    let hit = false;
-    if (hasTerm(text, term)) {
-      s += 2 * weight;
-      hit = true;
-    }
-    if (name === term || name.startsWith(`${term}.`) || name.startsWith(`${term}-`) || name.startsWith(`${term}_`)) {
-      s += 8 * weight;
-    } else if (hasTerm(name, term)) {
-      s += 3 * weight;
-    }
-    if (hasTerm(description, term)) s += 4 * weight;
-    if (hasTerm(pathText, term)) s += 2 * weight;
-    if (tags.includes(term) || tags.some((tag) => hasTerm(tag, term))) s += 2 * weight;
-    if (hit) hits += weight;
+  for (const { term, weight } of expanded) {
+    if (!words.has(term)) continue;
+    s += 2 * weight;
+    if (name === term || [".","-","_"].some(sep => name.startsWith(term + sep))) s += 8 * weight;
+    else if (names.has(term)) s += 3 * weight;
+    if (description.has(term)) s += 4 * weight;
+    if (paths.has(term)) s += 2 * weight;
+    if (tags.has(term)) s += 2 * weight;
   }
-  if (hits >= Math.min(terms.length, 1) && terms.every((term) => hasTerm(text, term) || (SYNONYMS[term] || []).some((alias) => hasTerm(text, alias)))) {
-    s += 6;
+  // A named interaction is stronger evidence than an incidental verb in demo copy.
+  if (groupOf(asset)==="ui") {
+    const signals=new Set([...names,...tags]);
+    s += 10 * terms.filter(term=>covered(signals,term)).length / terms.length;
   }
-  const originalHits = terms.filter((term) => hasTerm(text, term) || hasTerm(name, term) || hasTerm(pathText, term)).length;
-  if (terms.length) s += 8 * (originalHits / terms.length);
+  if (groupOf(asset)==="icon") {
+    const primary = String((asset.tags || [])[0] || "").toLowerCase();
+    if (terms.includes(primary)) s += 10;
+  }
+  const originalHits = terms.filter(term => words.has(term)).length;
+  if (terms.every(term => covered(words,term))) s += 6;
+  s += 8 * originalHits / terms.length;
   if (terms.includes("hero")) {
     const label = `${name} ${pathText}`;
     if (!label.includes("hero") && /(section|menu|nav|footer|cards?|logo|\/assets\/)/.test(label)) s -= 14;
@@ -139,6 +189,12 @@ export function score(asset, terms, groupOf) {
   if (terms.includes("food") && pathText.includes("/food/")) s += 6;
   if (terms.includes("food") && !pathText.includes("/food/")) s -= 10;
   if (asset.kind === "knowledge" && String(asset.path || "").endsWith(".md")) s += 8;
+  if (asset.verdict === "REJECT") s -= 4;
+  else if (asset.verdict === "USE") s += 2;
+  else if (asset.verdict === "ADAPT") s += 1;
+  if (/ios theme only|genuinely ios/i.test(`${asset.look || ""} ${asset.fits || ""} ${asset.description || ""}`) && !terms.some((term) => ["ios", "iphone", "swift", "apple"].includes(term))) {
+    s -= 8;
+  }
   s -= Math.min(name.length, 40) / 40;
   return s;
 }
@@ -198,21 +254,23 @@ export function diversifyKinds(ranked, limit, groupOf) {
   return picked.sort((a, b) => b.score - a.score || String(a.asset.name || "").localeCompare(String(b.asset.name || "")));
 }
 
-export function rank(assets, query, groupOf, limit, mixKinds = false) {
-  const terms = tokens(query);
+export function rank(assets, query, groupOf, limit, mixKinds = false, stats = {}) {
+  const terms = [...new Set(tokens(query))];
+  const expanded = expandTerms(terms);
   let ranked = assets
-    .map((asset) => ({ asset, score: score(asset, terms, groupOf) }))
+    .map((asset) => ({ asset, score: score(asset, terms, groupOf, expanded) }))
     .filter((row) => row.score > 0)
     .sort((a, b) => b.score - a.score || String(a.asset.name || "").localeCompare(String(b.asset.name || "")));
   if (terms.includes("hero")) {
     const focused = ranked.filter((row) => {
       const file = `${row.asset.name || ""} ${row.asset.path || ""}`;
-      const label = `${file} ${row.asset.description || ""}`;
+      const label = `${file} ${row.asset.description || ""} ${row.asset.look || ""}`;
       if (/hero/i.test(file)) return true;
       if (/button/i.test(file)) return false;
       return !/(menu|nav|section|footer|logo|\/assets\/|not a hero)/i.test(label);
     });
     if (focused.length) ranked = focused;
   }
+  stats.matches = ranked.length;
   return mixKinds ? diversifyKinds(ranked, limit, groupOf) : diversify(ranked, limit);
 }
