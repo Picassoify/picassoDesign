@@ -30,14 +30,16 @@ def measure(root, request, encoding):
     if request["image"]:
         if file.suffix.lower() == ".svg":
             width, height = svg_size(file)
+            # Git may convert XML line endings on checkout. Match text receipts.
+            digest = hashlib.sha256(file.read_text(encoding="utf-8").encode("utf-8"))
         else:
             with Image.open(file) as image:
                 width, height = image.size
+            digest = hashlib.sha256()
+            with file.open("rb") as stream:
+                for block in iter(lambda: stream.read(1024 * 1024), b""):
+                    digest.update(block)
         result = dict(width=width, height=height)
-        digest = hashlib.sha256()
-        with file.open("rb") as stream:
-            for block in iter(lambda: stream.read(1024 * 1024), b""):
-                digest.update(block)
     else:
         text = file.read_text(encoding="utf-8")
         result = dict(tokens=len(encoding.encode_ordinary(text)))

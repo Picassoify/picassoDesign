@@ -1,6 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import {createHash} from "node:crypto";
+import path from "node:path";
 import {fileURLToPath} from "node:url";
 import {openCatalog} from "../scripts/catalog.mjs";
 import {rank,groupOf,matchesKind} from "../scripts/search.mjs";
@@ -25,6 +27,10 @@ test("every image and source has a measurement, independent of file size",()=>{
   assert.ok(images.length>1900);
   for (const asset of assets) assert.ok(validMeasurement(asset),asset.id);
   for (const asset of images) assert.equal(asset.visionTokens,visionTokens(asset.width,asset.height));
+  for (const asset of images.filter(a=>a.path.endsWith(".svg"))) {
+    const xml=fs.readFileSync(path.join(root,asset.path),"utf8").replace(/\r\n?/g,"\n");
+    assert.equal(asset.hash,createHash("sha256").update(xml).digest("hex").slice(0,20),asset.path);
+  }
   const sepia=query("food hero","inspiration",1);
   assert.equal(sepia.receipt.next,sepia.results[0].open);
   assert.equal(sepia.receipt.bill.tokens,2448);
